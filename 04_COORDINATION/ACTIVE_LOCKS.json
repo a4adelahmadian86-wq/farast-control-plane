@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5551,
+  "revision": 5552,
   "next_fencing_token": 243,
   "locks": [
     {
@@ -21469,6 +21469,13 @@
       "branch": "work/GH-151-RUN-PR07-BACKUP-REPAIR-20261128-06",
       "target_repository": "a4adelahmadian86-wq/non",
       "at_utc": "2026-11-28T16:01:00.203Z"
+    },
+    {
+      "event": "DEPENDENCY_AUTO_UNBLOCKED",
+      "issue_number": 151,
+      "work_item_id": "WI-NON-BACKUP-PREFLIGHT-RETENTION-RECOVERY-001",
+      "preserved_steps": 0,
+      "at_utc": "2026-11-28T16:01:23.910Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -58097,7 +58104,7 @@
         "EXP-02",
         "EXP-22"
       ],
-      "status": "BLOCKED",
+      "status": "READY",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:storage-backup-preflight-retention",
