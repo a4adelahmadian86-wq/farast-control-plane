@@ -1,57 +1,8 @@
 {
   "schema_version": "1.0",
-  "revision": 5568,
+  "revision": 5569,
   "next_fencing_token": 244,
-  "locks": [
-    {
-      "resource_key": "file:public/js/editor-core.js",
-      "issue_number": 150,
-      "task_id": "GH-150",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261128-02",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-02",
-      "acquired_at_utc": "2026-11-28T15:43:28.518Z",
-      "heartbeat_at_utc": "2026-11-28T16:14:42.749Z",
-      "lease_expires_at_utc": "2026-11-28T16:44:42.749Z",
-      "fencing_token": 239,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "file:tests/browser/editor-kernel-position-selection.spec.js",
-      "issue_number": 150,
-      "task_id": "GH-150",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261128-02",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-02",
-      "acquired_at_utc": "2026-11-28T15:43:28.518Z",
-      "heartbeat_at_utc": "2026-11-28T16:14:42.749Z",
-      "lease_expires_at_utc": "2026-11-28T16:44:42.749Z",
-      "fencing_token": 239,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "module:editor-kernel-position-selection",
-      "issue_number": 150,
-      "task_id": "GH-150",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261128-02",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-02",
-      "acquired_at_utc": "2026-11-28T15:43:28.518Z",
-      "heartbeat_at_utc": "2026-11-28T16:14:42.749Z",
-      "lease_expires_at_utc": "2026-11-28T16:44:42.749Z",
-      "fencing_token": 239,
-      "status": "ACTIVE"
-    }
-  ],
+  "locks": [],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -21552,6 +21503,45 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-11-28T16:44:42.749Z",
       "at_utc": "2026-11-28T16:14:42.749Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 150,
+      "resource_key": "file:public/js/editor-core.js",
+      "task_id": "GH-150",
+      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261128-02",
+      "fencing_token": 239,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-02",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-11-28T20:58:17.502Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 150,
+      "resource_key": "file:tests/browser/editor-kernel-position-selection.spec.js",
+      "task_id": "GH-150",
+      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261128-02",
+      "fencing_token": 239,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-02",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-11-28T20:58:17.502Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 150,
+      "resource_key": "module:editor-kernel-position-selection",
+      "task_id": "GH-150",
+      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261128-02",
+      "fencing_token": 239,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-02",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-11-28T20:58:17.502Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
