@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5469,
+  "revision": 5470,
   "next_fencing_token": 239,
   "locks": [
     {
@@ -44201,7 +44201,7 @@
     },
     "7239263314": {
       "response": "CLAIM GRANTED. TASK=GH-150; WORK_ITEM_ID=WI-EDITOR-KERNEL-POSITION-SELECTION-001; verified_steps=; remaining_steps=S0_BASELINE,S1_CONTRACT,S2_POSITION_RESOLUTION,S3_SELECTION_ADAPTER,S4_REGRESSION,S5_QUALITY,S6_HANDOFF; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=chat-2b973395dc16471e8ddaadf2b609dab5; run=RUN-EDITOR-KERNEL-POSITION-20261128-01; resource_keys=file:public/js/editor-core.js,file:tests/browser/editor-kernel-position-selection.spec.js,module:editor-kernel-position-selection; target_repository=a4adelahmadian86-wq/non; write_policy=WRITE_ALLOWED; branch=work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-01; previous_run=none; fencing_token=238; lease_expires=2026-11-28T12:59:45.996Z. این Work Item با سیاست WRITE_ALLOWED است؛ branch را فقط در target_repository ثبت‌شده بساز و قبل از هر write heartbeat/token را دوباره تأیید کن. اگر previous_branch وجود دارد، branch جدید را از آخرین commit تأییدشده آن بساز و branch قبلی را تغییر نده.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 150,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
