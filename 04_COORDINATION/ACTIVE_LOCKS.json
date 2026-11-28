@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5557,
+  "revision": 5558,
   "next_fencing_token": 244,
   "locks": [
     {
@@ -44968,7 +44968,7 @@
     },
     "7241928477": {
       "response": "CLAIM GRANTED. TASK=GH-149; WORK_ITEM_ID=WI-EXP07-GAP-DELTA-REVALIDATION-20261128-001; verified_steps=S0_BASELINE,S1_FINDING_MAP,S2_REMEDIATION_STATUS,S3_LOCAL_AI_REASSESSMENT,S4_ROOT_CAUSE_AND_RISK,S5_REMEDIATION_ROUTING,S6_REPORT_VERIFY; remaining_steps=; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; actor=@a4adelahmadian86-wq; chat=farast-pr07-revalidation-20261128-c; run=RUN-PR07-EXP07-DELTA-REVIEW-20261128-07; resource_keys=analysis:exp-07-delta-20261128; target_repository=a4adelahmadian86-wq/non; write_policy=READ_ONLY; branch=none; previous_run=none; fencing_token=243; lease_expires=2026-11-28T16:32:51.577Z. این Work Item با سیاست READ_ONLY است؛ در target_repository هیچ branch، file، commit یا PR ایجاد/تغییر نده. شواهد را فقط در Issue thread یا محل مجاز control-plane ثبت کن؛ برای WRITE_REQUIRES_OWNER_APPROVAL فقط proposal ارائه بده.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 149,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
