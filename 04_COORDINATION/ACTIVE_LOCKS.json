@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5521,
+  "revision": 5522,
   "next_fencing_token": 242,
   "locks": [
     {
@@ -44679,7 +44679,7 @@
     },
     "7241812041": {
       "response": "فقط وظیفه review/done قابل بازگشایی است.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 151,
       "actor": "a4adelahmadian86-wq",
       "command": "reopen",
