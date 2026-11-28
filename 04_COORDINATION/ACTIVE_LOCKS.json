@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5558,
+  "revision": 5559,
   "next_fencing_token": 244,
   "locks": [
     {
@@ -49,22 +49,6 @@
       "heartbeat_at_utc": "2026-11-28T16:02:27.459Z",
       "lease_expires_at_utc": "2026-11-28T16:32:27.459Z",
       "fencing_token": 239,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "analysis:exp-07-delta-20261128",
-      "issue_number": 149,
-      "task_id": "GH-149",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "farast-pr07-revalidation-20261128-c",
-      "chat_id": "farast-pr07-revalidation-20261128-c",
-      "run_id": "RUN-PR07-EXP07-DELTA-REVIEW-20261128-07",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": null,
-      "acquired_at_utc": "2026-11-28T16:02:51.577Z",
-      "heartbeat_at_utc": "2026-11-28T16:02:51.577Z",
-      "lease_expires_at_utc": "2026-11-28T16:32:51.577Z",
-      "fencing_token": 243,
       "status": "ACTIVE"
     }
   ],
@@ -21521,6 +21505,17 @@
       "previous_run_id": null,
       "fencing_token": 243,
       "at_utc": "2026-11-28T16:02:51.577Z"
+    },
+    {
+      "event": "REVIEW",
+      "issue_number": 149,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "farast-pr07-revalidation-20261128-c",
+      "run_id": "RUN-PR07-EXP07-DELTA-REVIEW-20261128-07",
+      "fencing_token": 243,
+      "branch": null,
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-11-28T16:03:45.463Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -44974,6 +44969,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-11-28T16:02:51.578Z"
+    },
+    "7241936931": {
+      "response": "پیاده‌سازی برای اجرای گیت‌های ماشینی و پذیرش خودکار تحویل شد؛ این فرمان به‌تنهایی پذیرش نیست.",
+      "response_posted": false,
+      "issue_number": 149,
+      "actor": "a4adelahmadian86-wq",
+      "command": "review",
+      "next_status": "review",
+      "at_utc": "2026-11-28T16:03:45.465Z"
     }
   },
   "work_items": {
@@ -57735,7 +57739,7 @@
       "parent_exp_ids": [
         "EXP-07"
       ],
-      "status": "CLAIMED",
+      "status": "REVIEW_REQUIRED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "analysis:exp-07-delta-20261128"
