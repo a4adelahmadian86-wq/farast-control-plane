@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5537,
+  "revision": 5538,
   "next_fencing_token": 243,
   "locks": [
     {
@@ -44870,6 +44870,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-11-28T15:57:39.506Z"
+    },
+    "7241865175": {
+      "response": "وضعیت: LOCKED؛ مالک @a4adelahmadian86-wq؛ chat=farast-pr07-revalidation-20261128-c؛ run=RUN-PR07-BACKUP-REPAIR-20261128-06؛ token=242؛ expiry=2026-11-28T16:27:39.505Z",
+      "response_posted": false,
+      "issue_number": 151,
+      "actor": "a4adelahmadian86-wq",
+      "command": "status",
+      "next_status": null,
+      "at_utc": "2026-11-28T15:57:49.005Z"
     }
   },
   "work_items": {
