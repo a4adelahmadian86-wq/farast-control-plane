@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5552,
+  "revision": 5553,
   "next_fencing_token": 243,
   "locks": [
     {
@@ -44905,7 +44905,7 @@
     },
     "7241907167": {
       "response": "وظیفه مسدود شد و lease آزاد شد.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 151,
       "actor": "a4adelahmadian86-wq",
       "command": "block",
