@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5543,
+  "revision": 5544,
   "next_fencing_token": 243,
   "locks": [
     {
@@ -44909,6 +44909,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-11-28T15:58:19.085Z"
+    },
+    "7241878913": {
+      "response": "STEP ثبت شد: S2_POSITION_RESOLUTION; EXECUTION_PROGRESS=42.85%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=3/7.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-11-28T15:58:47.064Z"
     }
   },
   "work_items": {
@@ -57958,7 +57967,15 @@
           "required": true,
           "weight": 1,
           "expected_output": "Pure helpers for position validation, endpoint ordering and range normalization",
-          "evidence_requirement": "Exact source diff and tests for paragraph/list-item/table-cell locations"
+          "evidence_requirement": "Exact source diff and tests for paragraph/list-item/table-cell locations",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/2eeaaa7128ea5bc105c1b8e2263af93700cea3b4/public/js/editor-core.js",
+            "https://github.com/a4adelahmadian86-wq/non/blob/2eeaaa7128ea5bc105c1b8e2263af93700cea3b4/tests/browser/editor-kernel-position-selection.spec.js"
+          ],
+          "validated_at_utc": "2026-11-28T15:58:47.063Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S3_SELECTION_ADAPTER",
