@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5457,
+  "revision": 5458,
   "next_fencing_token": 238,
   "locks": [
     {
@@ -21021,6 +21021,13 @@
       "target_repository": "a4adelahmadian86-wq/farast-control-plane",
       "lease_expires_at_utc": "2026-11-28T12:56:02.416Z",
       "at_utc": "2026-11-28T12:26:02.416Z"
+    },
+    {
+      "event": "DEPENDENCY_AUTO_UNBLOCKED",
+      "issue_number": 150,
+      "work_item_id": "WI-EDITOR-KERNEL-POSITION-SELECTION-001",
+      "preserved_steps": 0,
+      "at_utc": "2026-11-28T12:26:34.418Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -57045,6 +57052,164 @@
         "branch": null,
         "allocated_at_utc": "2026-11-28T11:08:08.339Z"
       }
+    },
+    "150": {
+      "schema_version": "1.0",
+      "work_item_id": "WI-EDITOR-KERNEL-POSITION-SELECTION-001",
+      "title": "Implement canonical Editor DocumentPosition, DocumentRange and Selection contract",
+      "parent_goal_ids": [
+        "G-00",
+        "G-03",
+        "G-05"
+      ],
+      "parent_exp_ids": [
+        "EXP-22",
+        "EXP-15"
+      ],
+      "status": "READY",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "resource_keys": [
+        "module:editor-kernel-position-selection",
+        "file:public/js/editor-core.js",
+        "file:tests/browser/editor-kernel-position-selection.spec.js"
+      ],
+      "dependencies": [],
+      "steps": [
+        {
+          "step_id": "S0_BASELINE",
+          "title": "Re-read exact product main, current selection functions, active PR file lists and browser test conventions",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Exact baseline and non-overlap evidence",
+          "evidence_requirement": "Product main SHA, relevant source excerpts, active PR changed-file list and test entry point"
+        },
+        {
+          "step_id": "S1_CONTRACT",
+          "title": "Specify canonical DocumentPosition, DocumentRange, Selection direction, affinity and offset semantics",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Explicit contract and legacy adapter mapping",
+          "evidence_requirement": "Contract documented in code comments/types and focused assertions for all position fields"
+        },
+        {
+          "step_id": "S2_POSITION_RESOLUTION",
+          "title": "Implement stable model-addressed position validation, normalization and comparison helpers",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Pure helpers for position validation, endpoint ordering and range normalization",
+          "evidence_requirement": "Exact source diff and tests for paragraph/list-item/table-cell locations"
+        },
+        {
+          "step_id": "S3_SELECTION_ADAPTER",
+          "title": "Integrate DOM capture/restore as an adapter while preserving semantic anchor/focus direction",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Selection capture and restoration driven by canonical endpoints, with no DOM Range in canonical state",
+          "evidence_requirement": "Diff and browser assertions for forward, backward, collapsed and nested-container selections"
+        },
+        {
+          "step_id": "S4_REGRESSION",
+          "title": "Add an isolated Playwright regression suite for RTL/LTR, Persian text, nested containers and cross-block boundaries",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Independent browser test file without edits to active workers' test files",
+          "evidence_requirement": "New tests/browser/editor-kernel-position-selection.spec.js and exact test output"
+        },
+        {
+          "step_id": "S5_QUALITY",
+          "title": "Run syntax, focused browser and relevant Editor checks; review compatibility and scope",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Exact-head validation and rollback note",
+          "evidence_requirement": "Commands, exit codes, exact SHA CI run, changed-file list and risk review"
+        },
+        {
+          "step_id": "S6_HANDOFF",
+          "title": "Open review-ready PR and checkpoint the implementation without merging or deploying",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Dedicated branch and PR linked to this Work Item",
+          "evidence_requirement": "PR URL, head SHA, required checks, rollback instructions and durable checkpoint"
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "criterion_id": "AC_POSITION_CONTRACT",
+          "title": "DocumentPosition identifies a stable section/block/nested-container location with explicit offset unit and affinity",
+          "required": true,
+          "evidence_requirement": "Source contract and unit/browser assertions for paragraph, list item and table cell"
+        },
+        {
+          "criterion_id": "AC_RANGE_DIRECTION",
+          "title": "DocumentRange preserves anchor/focus direction, backward selection, collapsed selection and ordered endpoints",
+          "required": true,
+          "evidence_requirement": "Browser tests proving forward/backward/collapsed selections retain semantic direction"
+        },
+        {
+          "criterion_id": "AC_DOM_ADAPTER",
+          "title": "DOM Range is only a transient adapter and is not required for semantic selection comparison or canonical state",
+          "required": true,
+          "evidence_requirement": "Source diff and tests demonstrating capture/restore through canonical endpoints"
+        },
+        {
+          "criterion_id": "AC_PERSIAN_NESTED_TEXT",
+          "title": "RTL/LTR, Persian ZWNJ, combining sequences, surrogate pairs and nested list/table text remain correctly addressable",
+          "required": true,
+          "evidence_requirement": "Focused regression cases with exact offsets and restored selection text"
+        },
+        {
+          "criterion_id": "AC_SCOPE_AND_CI",
+          "title": "Only declared resource keys change and all focused required checks pass on the exact PR head",
+          "required": true,
+          "evidence_requirement": "PR changed-file list, exact-head CI run and diff review"
+        }
+      ],
+      "priority": 50,
+      "created_at_utc": "2026-11-28T12:10:59Z",
+      "write_policy": "WRITE_ALLOWED",
+      "priority_source": "DEFAULT_POLICY",
+      "owner_approval_ref": "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/150",
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+        "run_id": "RUN-EDITOR-KERNEL-ALLOC-20261128-01",
+        "fencing_token": 237,
+        "branch": null,
+        "allocated_at_utc": "2026-11-28T12:07:52.727Z"
+      },
+      "effort_estimate_minutes": 25,
+      "effort_rationale": "A focused first Editor Kernel increment: formalize semantic positions/ranges, integrate existing selection adapters and add deterministic browser regression coverage.",
+      "depth_profile": {
+        "profile_version": "2.0.0",
+        "min_substantive_steps": 6,
+        "min_acceptance_criteria": 4,
+        "min_deliverables": 3,
+        "target_effort_minutes": 25
+      },
+      "deliverables": [
+        {
+          "deliverable_id": "D1",
+          "description": "Canonical DocumentPosition / DocumentRange / Selection contract and helpers",
+          "evidence_requirement": "Exact source diff and contract-level assertions"
+        },
+        {
+          "deliverable_id": "D2",
+          "description": "DOM selection adapter integrated with semantic Editor selection",
+          "evidence_requirement": "Forward/backward/collapsed and nested-container browser tests"
+        },
+        {
+          "deliverable_id": "D3",
+          "description": "Isolated regression suite and review-ready implementation PR",
+          "evidence_requirement": "Playwright results, exact-head CI, PR URL and checkpoint"
+        }
+      ],
+      "operation_scope_version": "1.0",
+      "requested_operations": [
+        "product_implementation",
+        "architecture_implementation"
+      ]
     }
   },
   "checkpoints": {
