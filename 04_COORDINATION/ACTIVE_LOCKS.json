@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5483,
+  "revision": 5484,
   "next_fencing_token": 239,
   "locks": [],
   "history": [
@@ -44266,6 +44266,15 @@
       "command": "claim",
       "next_status": null,
       "at_utc": "2026-11-28T15:41:40.227Z"
+    },
+    "7241668318": {
+      "response": "وظیفه به ready بازگشت؛ گیت‌های سخت پاس شده‌اند و برای شروع دوباره claim لازم است.",
+      "response_posted": false,
+      "issue_number": 149,
+      "actor": "a4adelahmadian86-wq",
+      "command": "reopen",
+      "next_status": "ready",
+      "at_utc": "2026-11-28T15:42:19.392Z"
     }
   },
   "work_items": {
@@ -57027,7 +57036,7 @@
       "parent_exp_ids": [
         "EXP-07"
       ],
-      "status": "REVIEW_REQUIRED",
+      "status": "READY",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "analysis:exp-07-delta-20261128"
