@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5528,
+  "revision": 5529,
   "next_fencing_token": 242,
   "locks": [
     {
@@ -21400,6 +21400,13 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-11-28T16:25:04.200Z",
       "at_utc": "2026-11-28T15:55:04.200Z"
+    },
+    {
+      "event": "DEPENDENCY_AUTO_UNBLOCKED",
+      "issue_number": 151,
+      "work_item_id": "WI-NON-BACKUP-PREFLIGHT-RETENTION-RECOVERY-001",
+      "preserved_steps": 0,
+      "at_utc": "2026-11-28T15:55:22.176Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -57889,6 +57896,178 @@
       "requested_operations": [
         "product_implementation",
         "architecture_implementation"
+      ]
+    },
+    "151": {
+      "schema_version": "1.0",
+      "operation_scope_version": "1.0",
+      "requested_operations": [
+        "product_implementation"
+      ],
+      "write_policy": "WRITE_ALLOWED",
+      "priority_source": "DEFAULT_POLICY",
+      "priority": 50,
+      "created_at_utc": "2026-11-28T15:52:35.361Z",
+      "work_item_id": "WI-NON-BACKUP-PREFLIGHT-RETENTION-RECOVERY-001",
+      "title": "Repair backup destination preflight and retention recovery consistency",
+      "description": "Implement a bounded, code-only repair for late destination-capacity preflight and the remote-delete/DB-finalization recovery window, with focused regression tests and a review-ready PR; no merge, deployment, migration or production operation.",
+      "parent_goal_ids": [
+        "G-00",
+        "G-01",
+        "G-07"
+      ],
+      "parent_exp_ids": [
+        "EXP-02",
+        "EXP-22"
+      ],
+      "status": "READY",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "resource_keys": [
+        "module:storage-backup-preflight-retention",
+        "file:app/Services/Storage/StorageBackupService.php",
+        "file:tests/Feature/StorageBackupPreflightTest.php",
+        "file:tests/Feature/StorageBackupRetentionTest.php"
+      ],
+      "dependencies": [
+        {
+          "work_item_id": "WI-EXP21-CHANGE-PACKAGE-001",
+          "status": "ACCEPTED"
+        },
+        {
+          "work_item_id": "WI-EXP22-CONTROLLED-IMPLEMENTATION-001",
+          "status": "ACCEPTED"
+        },
+        {
+          "work_item_id": "WI-EXP23-REGRESSION-001",
+          "status": "ACCEPTED"
+        }
+      ],
+      "steps": [
+        {
+          "step_id": "S0_AUTH_AND_BASELINE",
+          "title": "Verify exact owner authorization, active claim/lease/fencing token, product baseline and active PR overlap",
+          "required": true,
+          "expected_output": "Exact baseline, authorization and non-overlap manifest",
+          "evidence_requirement": "Owner-created Issue, CLAIM GRANTED, status/registry read-back, main SHA and active PR file lists",
+          "estimate_minutes": 3
+        },
+        {
+          "step_id": "S1_PREFLIGHT_DESIGN",
+          "title": "Define conservative pre-read size feasibility and fail-closed behavior",
+          "required": true,
+          "expected_output": "Deterministic pre-read destination suitability rule",
+          "evidence_requirement": "Sizing rationale and insufficient-capacity/max-file-size test cases",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S2_PREFLIGHT_IMPLEMENTATION",
+          "title": "Implement pre-read destination feasibility in the existing backup service",
+          "required": true,
+          "expected_output": "Unsuitable destinations rejected before bulk managed-source reads",
+          "evidence_requirement": "Exact source diff and tests asserting no source download on rejection",
+          "estimate_minutes": 5
+        },
+        {
+          "step_id": "S3_RETENTION_RECOVERY",
+          "title": "Implement durable pruning intent and idempotent recovery after remote-delete/DB-finalization failure",
+          "required": true,
+          "expected_output": "Retryable state and exactly-once counter reconciliation",
+          "evidence_requirement": "Exact diff and injected failure/retry tests",
+          "estimate_minutes": 5
+        },
+        {
+          "step_id": "S4_REGRESSION",
+          "title": "Add focused preflight, delete-success/DB-failure, retry, counter and current-backup preservation tests",
+          "required": true,
+          "expected_output": "Deterministic feature regression suite",
+          "evidence_requirement": "Named tests and exact command output",
+          "estimate_minutes": 5
+        },
+        {
+          "step_id": "S5_VERIFY_SCOPE",
+          "title": "Run focused and existing backup tests, inspect scope and rollback, and verify exact-head CI",
+          "required": true,
+          "expected_output": "Reproducible test report and bounded rollback plan",
+          "evidence_requirement": "Commands, exit codes, exact-head CI and changed-file list",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S6_HANDOFF",
+          "title": "Open review-ready PR and checkpoint without merge or deployment",
+          "required": true,
+          "expected_output": "PR URL, exact head SHA and rollback handoff",
+          "evidence_requirement": "PR URL, exact-head checks and durable checkpoint",
+          "estimate_minutes": 4
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "criterion_id": "AC_PREFLIGHT_BEFORE_READ",
+          "title": "Insufficient capacity/max-file-size is rejected before managed source downloads",
+          "required": true,
+          "evidence_requirement": "Feature assertions proving no source download/archive source read occurs"
+        },
+        {
+          "criterion_id": "AC_PRUNE_RECOVERY",
+          "title": "Remote-delete success followed by DB finalization failure leaves a durable recoverable state",
+          "required": true,
+          "evidence_requirement": "Failure-injection and successful retry/reconciliation test"
+        },
+        {
+          "criterion_id": "AC_COUNTER_IDEMPOTENCY",
+          "title": "Repeated recovery never double-decrements counters or prunes the current verified backup",
+          "required": true,
+          "evidence_requirement": "Repeated reconciliation tests and exact counter assertions"
+        },
+        {
+          "criterion_id": "AC_COMPATIBILITY",
+          "title": "Existing encryption, checksum, Arvan exclusion and iran_primary safeguards remain intact",
+          "required": true,
+          "evidence_requirement": "Relevant existing backup tests pass on exact PR head"
+        },
+        {
+          "criterion_id": "AC_SCOPE_AND_HANDOFF",
+          "title": "Only declared resource keys change and a review-ready PR with passing exact-head checks is delivered",
+          "required": true,
+          "evidence_requirement": "PR file list, exact-head CI and rollback note"
+        }
+      ],
+      "owner_approval_ref": "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/151",
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "farast-pr07-revalidation-20261128-c",
+        "run_id": "RUN-PR07-BACKUP-ALLOCATOR-20261128-05",
+        "fencing_token": 241,
+        "branch": null,
+        "allocated_at_utc": "2026-11-28T15:52:35.361Z"
+      },
+      "effort_estimate_minutes": 30,
+      "effort_rationale": "A bounded, code-only repair to two evidenced failure paths, with focused failure-injection regression tests and a review-ready PR.",
+      "depth_profile": {
+        "profile_version": "2.0.0",
+        "min_substantive_steps": 6,
+        "min_acceptance_criteria": 4,
+        "min_deliverables": 3,
+        "target_effort_minutes": 30
+      },
+      "deliverables": [
+        {
+          "deliverable_id": "D1",
+          "description": "Updated backup preflight and retention-recovery implementation",
+          "evidence_requirement": "Exact source diff, paths and commit SHA"
+        },
+        {
+          "deliverable_id": "D2",
+          "description": "Regression tests for pre-read capacity rejection and remote-delete/DB-finalization recovery",
+          "evidence_requirement": "Named tests and reproducible command output"
+        },
+        {
+          "deliverable_id": "D3",
+          "description": "Review-ready PR with rollback and handoff note",
+          "evidence_requirement": "PR URL, exact head SHA, exact-head required CI and checkpoint"
+        }
       ]
     }
   },
