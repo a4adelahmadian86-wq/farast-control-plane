@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "revision": 5556,
-  "next_fencing_token": 243,
+  "revision": 5557,
+  "next_fencing_token": 244,
   "locks": [
     {
       "resource_key": "file:public/js/editor-core.js",
@@ -49,6 +49,22 @@
       "heartbeat_at_utc": "2026-11-28T16:02:27.459Z",
       "lease_expires_at_utc": "2026-11-28T16:32:27.459Z",
       "fencing_token": 239,
+      "status": "ACTIVE"
+    },
+    {
+      "resource_key": "analysis:exp-07-delta-20261128",
+      "issue_number": 149,
+      "task_id": "GH-149",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "farast-pr07-revalidation-20261128-c",
+      "chat_id": "farast-pr07-revalidation-20261128-c",
+      "run_id": "RUN-PR07-EXP07-DELTA-REVIEW-20261128-07",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": null,
+      "acquired_at_utc": "2026-11-28T16:02:51.577Z",
+      "heartbeat_at_utc": "2026-11-28T16:02:51.577Z",
+      "lease_expires_at_utc": "2026-11-28T16:32:51.577Z",
+      "fencing_token": 243,
       "status": "ACTIVE"
     }
   ],
@@ -21488,6 +21504,23 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-11-28T16:32:27.459Z",
       "at_utc": "2026-11-28T16:02:27.459Z"
+    },
+    {
+      "event": "ACQUIRED",
+      "issue_number": 149,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "farast-pr07-revalidation-20261128-c",
+      "run_id": "RUN-PR07-EXP07-DELTA-REVIEW-20261128-07",
+      "resource_keys": [
+        "analysis:exp-07-delta-20261128"
+      ],
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": null,
+      "previous_branch": null,
+      "previous_target_repository": null,
+      "previous_run_id": null,
+      "fencing_token": 243,
+      "at_utc": "2026-11-28T16:02:51.577Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -44932,6 +44965,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T16:02:27.459Z"
+    },
+    "7241928477": {
+      "response": "CLAIM GRANTED. TASK=GH-149; WORK_ITEM_ID=WI-EXP07-GAP-DELTA-REVALIDATION-20261128-001; verified_steps=S0_BASELINE,S1_FINDING_MAP,S2_REMEDIATION_STATUS,S3_LOCAL_AI_REASSESSMENT,S4_ROOT_CAUSE_AND_RISK,S5_REMEDIATION_ROUTING,S6_REPORT_VERIFY; remaining_steps=; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; actor=@a4adelahmadian86-wq; chat=farast-pr07-revalidation-20261128-c; run=RUN-PR07-EXP07-DELTA-REVIEW-20261128-07; resource_keys=analysis:exp-07-delta-20261128; target_repository=a4adelahmadian86-wq/non; write_policy=READ_ONLY; branch=none; previous_run=none; fencing_token=243; lease_expires=2026-11-28T16:32:51.577Z. این Work Item با سیاست READ_ONLY است؛ در target_repository هیچ branch، file، commit یا PR ایجاد/تغییر نده. شواهد را فقط در Issue thread یا محل مجاز control-plane ثبت کن؛ برای WRITE_REQUIRES_OWNER_APPROVAL فقط proposal ارائه بده.",
+      "response_posted": false,
+      "issue_number": 149,
+      "actor": "a4adelahmadian86-wq",
+      "command": "claim",
+      "next_status": "locked",
+      "at_utc": "2026-11-28T16:02:51.578Z"
     }
   },
   "work_items": {
@@ -57693,7 +57735,7 @@
       "parent_exp_ids": [
         "EXP-07"
       ],
-      "status": "READY",
+      "status": "CLAIMED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "analysis:exp-07-delta-20261128"
