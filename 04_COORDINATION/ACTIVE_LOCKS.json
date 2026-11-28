@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5451,
+  "revision": 5452,
   "next_fencing_token": 238,
   "locks": [
     {
@@ -44009,6 +44009,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T12:23:26.569Z"
+    },
+    "7239198804": {
+      "response": "فرمان رد شد: تخصیص این Work Item با lease معتبر Issue #11 قابل اثبات نیست؛ Invalid Work item specification JSON in Issue #150: NON WRITE_ALLOWED Work Items must include product_implementation as their base write scope. ابتدا فقط از مسیر allocator مجاز و با provenance دقیق اقدام کنید.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "unblock",
+      "next_status": "blocked",
+      "at_utc": "2026-11-28T12:24:00.046Z"
     }
   },
   "work_items": {
