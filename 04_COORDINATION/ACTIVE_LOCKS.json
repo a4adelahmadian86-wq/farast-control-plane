@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5545,
+  "revision": 5546,
   "next_fencing_token": 243,
   "locks": [
     {
@@ -44918,6 +44918,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-11-28T15:58:47.064Z"
+    },
+    "7241899914": {
+      "response": "STEP ثبت شد: S0_AUTH_AND_BASELINE; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=0/7.",
+      "response_posted": false,
+      "issue_number": 151,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-11-28T16:00:41.853Z"
     }
   },
   "work_items": {
@@ -58111,7 +58120,7 @@
         "EXP-02",
         "EXP-22"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:storage-backup-preflight-retention",
@@ -58140,7 +58149,14 @@
           "required": true,
           "expected_output": "Exact baseline, authorization and non-overlap manifest",
           "evidence_requirement": "Owner-created Issue, CLAIM GRANTED, status/registry read-back, main SHA and active PR file lists",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "BLOCKED",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/151#issuecomment-7241898802"
+          ],
+          "validated_at_utc": "2026-11-28T16:00:41.853Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S1_PREFLIGHT_DESIGN",
