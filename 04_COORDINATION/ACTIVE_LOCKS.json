@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5519,
+  "revision": 5520,
   "next_fencing_token": 242,
   "locks": [
     {
@@ -21353,6 +21353,13 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-11-28T16:22:13.464Z",
       "at_utc": "2026-11-28T15:52:13.464Z"
+    },
+    {
+      "event": "WORK_ITEM_ALLOCATION_REJECTED",
+      "issue_number": 151,
+      "work_item_id": null,
+      "reason": "work_item_spec_missing",
+      "at_utc": "2026-11-28T15:52:50.220Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
