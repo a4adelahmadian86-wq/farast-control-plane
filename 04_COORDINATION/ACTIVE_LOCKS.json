@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5536,
+  "revision": 5537,
   "next_fencing_token": 243,
   "locks": [
     {
@@ -44864,7 +44864,7 @@
     },
     "7241853382": {
       "response": "CLAIM GRANTED. TASK=GH-151; WORK_ITEM_ID=WI-NON-BACKUP-PREFLIGHT-RETENTION-RECOVERY-001; verified_steps=; remaining_steps=S0_AUTH_AND_BASELINE,S1_PREFLIGHT_DESIGN,S2_PREFLIGHT_IMPLEMENTATION,S3_RETENTION_RECOVERY,S4_REGRESSION,S5_VERIFY_SCOPE,S6_HANDOFF; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=farast-pr07-revalidation-20261128-c; run=RUN-PR07-BACKUP-REPAIR-20261128-06; resource_keys=file:app/Services/Storage/StorageBackupService.php,file:tests/Feature/StorageBackupPreflightTest.php,file:tests/Feature/StorageBackupRetentionTest.php,module:storage-backup-preflight-retention; target_repository=a4adelahmadian86-wq/non; write_policy=WRITE_ALLOWED; branch=work/GH-151-RUN-PR07-BACKUP-REPAIR-20261128-06; previous_run=none; fencing_token=242; lease_expires=2026-11-28T16:27:39.505Z. این Work Item با سیاست WRITE_ALLOWED است؛ branch را فقط در target_repository ثبت‌شده بساز و قبل از هر write heartbeat/token را دوباره تأیید کن. اگر previous_branch وجود دارد، branch جدید را از آخرین commit تأییدشده آن بساز و branch قبلی را تغییر نده.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 151,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
