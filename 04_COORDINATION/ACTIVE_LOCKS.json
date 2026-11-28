@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5462,
+  "revision": 5463,
   "next_fencing_token": 238,
   "locks": [
     {
@@ -44097,6 +44097,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T12:27:15.945Z"
+    },
+    "7239241691": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-GOAL-ALLOCATOR-001; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; next_action=Owner-created Editor Kernel Work Item #150 WI-EDITOR-KERNEL-POSITION-SELECTION-001 has exact owner_approval_ref, embedded allocator provenance matching token 237, schema-valid spec, and agent:ready after hard-gate validation. Release allocator lease; then claim Issue #150 with fresh RUN_ID, build its dedicated branch from verified NON main SHA 89a3c956cee6e15c121ddaf2c2c895d86af760dd, and implement only module:editor-kernel-position-selection plus public/js/editor-core.js and tests/browser/editor-kernel-position-selection.spec.js.; remaining_steps=.",
+      "response_posted": false,
+      "issue_number": 11,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-11-28T12:27:54.017Z"
     }
   },
   "work_items": {
@@ -57269,9 +57278,9 @@
     },
     "11": {
       "work_item_id": "WI-GOAL-ALLOCATOR-001",
-      "run_id": "RUN-PR07-EXP07-DELTA-REVALIDATION-20261128-01",
+      "run_id": "RUN-EDITOR-KERNEL-ALLOC-20261128-01",
       "checkpoint_version": 1,
-      "created_at_utc": "2026-11-28T11:12:22.630Z",
+      "created_at_utc": "2026-11-28T12:27:54.017Z",
       "last_verified_step_id": "S5_RELEASE",
       "current_step_id": "S5_RELEASE",
       "completed_step_ids": [
@@ -57301,15 +57310,18 @@
         "unknown": 0,
         "not_run": 0
       },
-      "evidence_refs": [],
+      "evidence_refs": [
+        "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/150",
+        "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/150#issuecomment-7239201791"
+      ],
       "blockers": [],
       "owner": {
         "actor": "a4adelahmadian86-wq",
-        "chat_id": "d4f0b8a7e6c14f23a9b51d7c2e8046f1",
-        "fencing_token": 234,
-        "lease_expires_at_utc": "2026-11-28T11:40:47.189Z"
+        "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+        "fencing_token": 237,
+        "lease_expires_at_utc": "2026-11-28T12:57:15.945Z"
       },
-      "next_action": "Issue #149 WI-EXP07-GAP-DELTA-REVALIDATION-20261128-001 was created, its allocation provenance was read-back and WORK_ITEM_ALLOCATED recorded, and it is agent:ready. Release allocator token 234; then claim Issue #149 with a fresh RUN_ID and branch=none, perform only READ_ONLY analysis, and publish the dated delta report there."
+      "next_action": "Owner-created Editor Kernel Work Item #150 WI-EDITOR-KERNEL-POSITION-SELECTION-001 has exact owner_approval_ref, embedded allocator provenance matching token 237, schema-valid spec, and agent:ready after hard-gate validation. Release allocator lease; then claim Issue #150 with fresh RUN_ID, build its dedicated branch from verified NON main SHA 89a3c956cee6e15c121ddaf2c2c895d86af760dd, and implement only module:editor-kernel-position-selection plus public/js/editor-core.js and tests/browser/editor-kernel-position-selection.spec.js."
     },
     "13": {
       "work_item_id": "WI-EXP01-BASELINE-001",
