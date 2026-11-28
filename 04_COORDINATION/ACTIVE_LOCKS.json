@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5516,
+  "revision": 5517,
   "next_fencing_token": 242,
   "locks": [
     {
@@ -44626,7 +44626,7 @@
     },
     "7241789260": {
       "response": "وضعیت: LOCKED؛ مالک @a4adelahmadian86-wq؛ chat=farast-pr07-revalidation-20261128-c؛ run=RUN-PR07-BACKUP-ALLOCATOR-20261128-05؛ token=241؛ expiry=2026-11-28T16:19:51.861Z",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 11,
       "actor": "a4adelahmadian86-wq",
       "command": "status",
