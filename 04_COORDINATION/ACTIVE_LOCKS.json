@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5541,
+  "revision": 5542,
   "next_fencing_token": 243,
   "locks": [
     {
@@ -44900,6 +44900,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T15:58:10.435Z"
+    },
+    "7241870199": {
+      "response": "STEP ثبت شد: S1_CONTRACT; EXECUTION_PROGRESS=28.57%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=2/7.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-11-28T15:58:19.085Z"
     }
   },
   "work_items": {
@@ -57899,7 +57908,7 @@
         "EXP-22",
         "EXP-15"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:editor-kernel-position-selection",
@@ -57933,7 +57942,15 @@
           "required": true,
           "weight": 1,
           "expected_output": "Explicit contract and legacy adapter mapping",
-          "evidence_requirement": "Contract documented in code comments/types and focused assertions for all position fields"
+          "evidence_requirement": "Contract documented in code comments/types and focused assertions for all position fields",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/2eeaaa7128ea5bc105c1b8e2263af93700cea3b4/public/js/editor-core.js",
+            "https://github.com/a4adelahmadian86-wq/non/blob/2eeaaa7128ea5bc105c1b8e2263af93700cea3b4/tests/browser/editor-kernel-position-selection.spec.js"
+          ],
+          "validated_at_utc": "2026-11-28T15:58:19.084Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S2_POSITION_RESOLUTION",
