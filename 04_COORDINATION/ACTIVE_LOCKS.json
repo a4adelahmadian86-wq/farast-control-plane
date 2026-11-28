@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5525,
+  "revision": 5526,
   "next_fencing_token": 242,
   "locks": [
     {
@@ -44709,7 +44709,7 @@
     },
     "7241822725": {
       "response": "بازگشایی/رفع انسداد رد شد؛ گیت سخت پاس نشده یا حل‌نشده است: operation_scope_mismatch:product_implementation:EXP-02",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 151,
       "actor": "a4adelahmadian86-wq",
       "command": "unblock",
