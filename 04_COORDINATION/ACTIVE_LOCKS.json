@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5501,
+  "revision": 5502,
   "next_fencing_token": 241,
   "locks": [
     {
@@ -44496,6 +44496,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T15:46:42.655Z"
+    },
+    "7241734890": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-EXP07-GAP-DELTA-REVALIDATION-20261128-001; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; next_action=EXP-07 supplemental delta report read back at https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/149#issuecomment-7241733176; next, route BAK-01 and BAK-02 through the owner-created allocator-authorized implementation Work Item with explicit product-write scope; do not modify NON under this READ_ONLY lease.; remaining_steps=.",
+      "response_posted": false,
+      "issue_number": 149,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-11-28T15:47:22.412Z"
     }
   },
   "work_items": {
@@ -59273,9 +59282,9 @@
     },
     "149": {
       "work_item_id": "WI-EXP07-GAP-DELTA-REVALIDATION-20261128-001",
-      "run_id": "RUN-PR07-EXP07-DELTA-REVALIDATION-20261128-02",
+      "run_id": "RUN-PR07-EXP07-DELTA-REVALIDATION-20261128-04",
       "checkpoint_version": 1,
-      "created_at_utc": "2026-11-28T11:35:35.658Z",
+      "created_at_utc": "2026-11-28T15:47:22.411Z",
       "last_verified_step_id": "S6_REPORT_VERIFY",
       "current_step_id": "S6_REPORT_VERIFY",
       "completed_step_ids": [
@@ -59311,11 +59320,11 @@
       "blockers": [],
       "owner": {
         "actor": "a4adelahmadian86-wq",
-        "chat_id": "d4f0b8a7e6c14f23a9b51d7c2e8046f1",
-        "fencing_token": 235,
-        "lease_expires_at_utc": "2026-11-28T12:04:42.360Z"
+        "chat_id": "farast-pr07-revalidation-20261128-c",
+        "fencing_token": 240,
+        "lease_expires_at_utc": "2026-11-28T16:16:31.751Z"
       },
-      "next_action": "The dated EXP-07 delta report is published at https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/149#issuecomment-7238553878 and all 7 steps/5 criteria are PASS. Submit Issue #149 for independent review; reviewer must verify source links, local-AI mismatch, GAP classifications and no-write boundary. Do not accept until independent review passes."
+      "next_action": "EXP-07 supplemental delta report read back at https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/149#issuecomment-7241733176; next, route BAK-01 and BAK-02 through the owner-created allocator-authorized implementation Work Item with explicit product-write scope; do not modify NON under this READ_ONLY lease."
     }
   },
   "inbox_scheduler": {
