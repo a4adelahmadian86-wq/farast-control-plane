@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5502,
+  "revision": 5503,
   "next_fencing_token": 241,
   "locks": [
     {
@@ -44499,7 +44499,7 @@
     },
     "7241734890": {
       "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-EXP07-GAP-DELTA-REVALIDATION-20261128-001; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; next_action=EXP-07 supplemental delta report read back at https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/149#issuecomment-7241733176; next, route BAK-01 and BAK-02 through the owner-created allocator-authorized implementation Work Item with explicit product-write scope; do not modify NON under this READ_ONLY lease.; remaining_steps=.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 149,
       "actor": "a4adelahmadian86-wq",
       "command": "checkpoint",
