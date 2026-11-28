@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5458,
+  "revision": 5459,
   "next_fencing_token": 238,
   "locks": [
     {
@@ -44067,6 +44067,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T12:26:02.416Z"
+    },
+    "7239228195": {
+      "response": "وظیفه blocked نیست.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "unblock",
+      "next_status": null,
+      "at_utc": "2026-11-28T12:26:42.214Z"
     }
   },
   "work_items": {
