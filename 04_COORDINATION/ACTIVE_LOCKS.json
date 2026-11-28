@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5530,
+  "revision": 5531,
   "next_fencing_token": 242,
   "locks": [
     {
@@ -44746,7 +44746,7 @@
     },
     "7241836291": {
       "response": "وظیفه blocked نیست.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 151,
       "actor": "a4adelahmadian86-wq",
       "command": "unblock",
