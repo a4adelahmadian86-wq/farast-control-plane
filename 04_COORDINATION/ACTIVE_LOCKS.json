@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5509,
+  "revision": 5510,
   "next_fencing_token": 241,
   "locks": [
     {
@@ -44551,6 +44551,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T15:48:51.863Z"
+    },
+    "7241754193": {
+      "response": "وضعیت: بدون lease فعال.",
+      "response_posted": false,
+      "issue_number": 149,
+      "actor": "a4adelahmadian86-wq",
+      "command": "status",
+      "next_status": null,
+      "at_utc": "2026-11-28T15:49:20.998Z"
     }
   },
   "work_items": {
