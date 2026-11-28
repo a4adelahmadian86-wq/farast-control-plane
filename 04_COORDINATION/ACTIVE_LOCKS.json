@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5487,
+  "revision": 5488,
   "next_fencing_token": 240,
   "locks": [
     {
@@ -44352,6 +44352,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-11-28T15:43:28.525Z"
+    },
+    "7241683295": {
+      "response": "وضعیت: LOCKED؛ مالک @a4adelahmadian86-wq؛ chat=chat-2b973395dc16471e8ddaadf2b609dab5؛ run=RUN-EDITOR-KERNEL-POSITION-20261128-02؛ token=239؛ expiry=2026-11-28T16:13:28.518Z",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "status",
+      "next_status": null,
+      "at_utc": "2026-11-28T15:43:38.182Z"
     }
   },
   "work_items": {
