@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5524,
+  "revision": 5525,
   "next_fencing_token": 242,
   "locks": [
     {
@@ -44706,6 +44706,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T15:53:58.907Z"
+    },
+    "7241822725": {
+      "response": "بازگشایی/رفع انسداد رد شد؛ گیت سخت پاس نشده یا حل‌نشده است: operation_scope_mismatch:product_implementation:EXP-02",
+      "response_posted": false,
+      "issue_number": 151,
+      "actor": "a4adelahmadian86-wq",
+      "command": "unblock",
+      "next_status": null,
+      "at_utc": "2026-11-28T15:54:21.216Z"
     }
   },
   "work_items": {
