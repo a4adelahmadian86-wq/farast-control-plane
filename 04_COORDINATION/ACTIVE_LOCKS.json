@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5474,
+  "revision": 5475,
   "next_fencing_token": 239,
   "locks": [
     {
@@ -44249,6 +44249,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-11-28T12:31:04.319Z"
+    },
+    "7239285498": {
+      "response": "STEP ثبت شد: S0_BASELINE; EXECUTION_PROGRESS=14.28%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=1/7.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-11-28T12:31:41.184Z"
     }
   },
   "work_items": {
@@ -57248,7 +57257,7 @@
         "EXP-22",
         "EXP-15"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:editor-kernel-position-selection",
@@ -57263,7 +57272,18 @@
           "required": true,
           "weight": 1,
           "expected_output": "Exact baseline and non-overlap evidence",
-          "evidence_requirement": "Product main SHA, relevant source excerpts, active PR changed-file list and test entry point"
+          "evidence_requirement": "Product main SHA, relevant source excerpts, active PR changed-file list and test entry point",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/89a3c956cee6e15c121ddaf2c2c895d86af760dd",
+            "https://github.com/a4adelahmadian86-wq/non/blob/89a3c956cee6e15c121ddaf2c2c895d86af760dd/public/js/editor-core.js",
+            "https://github.com/a4adelahmadian86-wq/non/pull/11",
+            "https://github.com/a4adelahmadian86-wq/non/pull/74",
+            "https://github.com/a4adelahmadian86-wq/non/tree/work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261128-01"
+          ],
+          "validated_at_utc": "2026-11-28T12:31:41.183Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S1_CONTRACT",
