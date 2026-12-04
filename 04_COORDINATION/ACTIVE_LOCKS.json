@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5633,
+  "revision": 5634,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45778,6 +45778,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-04T11:36:46.943Z"
+    },
+    "7410307844": {
+      "response": "معیار پذیرش ثبت شد: AC_DATA_PRESERVATION; ACCEPTANCE_PROGRESS=71.42%; OVERALL_COMPLETION=71.42%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:36:57.804Z"
     }
   },
   "work_items": {
@@ -59523,7 +59532,14 @@
           "title": "Existing MySQL records, product downloads, public image delivery and current consumers remain intact; no production migration, deletion or read-path cutover occurs",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Regression tests, diff review and explicit no-production-action record"
+          "evidence_requirement": "Regression tests, diff review and explicit no-production-action record",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/762ef1184d0e02c4040ca268cfbdeb41ba444f0f"
+          ],
+          "validated_at_utc": "2026-12-04T11:36:57.804Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_EXACT_HEAD_CI",
