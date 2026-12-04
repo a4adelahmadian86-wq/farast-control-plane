@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5605,
+  "revision": 5606,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45604,6 +45604,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T11:16:30.549Z"
+    },
+    "7409966095": {
+      "response": "STEP ثبت شد: S0_AUTH_BASELINE; EXECUTION_PROGRESS=12.5%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=1/8.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:20:46.486Z"
     }
   },
   "work_items": {
@@ -59113,7 +59122,7 @@
         "EXP-15",
         "EXP-22"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:knowledge-bundle-publication",
@@ -59179,7 +59188,14 @@
           "weight": 1,
           "expected_output": "Authorized bounded scope and immutable baseline",
           "evidence_requirement": "Owner-created Issue URL, exact allocator lock/provenance, accepted EXP-15 Issue #27, main SHA and PR #777 read-back",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/152"
+          ],
+          "validated_at_utc": "2026-12-04T11:20:46.485Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S1_FRESH_BRANCH",
