@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5759,
+  "revision": 5760,
   "next_fencing_token": 252,
   "locks": [
     {
@@ -62273,9 +62273,9 @@
     "updated_at_utc": "2026-12-04T15:49:12.862Z",
     "issue_errors": {
       "11": {
-        "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=8b8bda786332a2aecccdfe26fc7f0b1b26f3d75d; cause=Update is not a fast forward",
+        "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=fface168cf3d02b894ce2f1b94884ad709bea4f0; cause=Update is not a fast forward",
         "count": 1,
-        "last_seen_at_utc": "2026-12-04T15:25:53.837Z"
+        "last_seen_at_utc": "2026-12-04T15:53:11.959Z"
       },
       "15": {
         "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=28cd6291856934e00d685b3fc5c03a84a76c71c2; cause=Reference cannot be updated",
