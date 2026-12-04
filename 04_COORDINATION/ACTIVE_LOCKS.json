@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5769,
+  "revision": 5770,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -46965,7 +46965,7 @@
     },
     "7416702397": {
       "response": "وضعیت: LOCKED؛ مالک @a4adelahmadian86-wq؛ chat=chat-arvan-kb-20261204-01؛ run=RUN-ARVAN-KB-MYSQL-2CONN-20261204-01؛ token=252؛ expiry=2026-12-04T16:28:38.366Z",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 152,
       "actor": "a4adelahmadian86-wq",
       "command": "status",
