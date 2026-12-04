@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5615,
+  "revision": 5616,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45661,6 +45661,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T11:25:10.063Z"
+    },
+    "7410066008": {
+      "response": "STEP ثبت شد: S3_KNOWLEDGE_PUBLISHER; EXECUTION_PROGRESS=62.5%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=5/8.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:25:21.197Z"
     }
   },
   "work_items": {
@@ -59284,7 +59293,14 @@
           "weight": 1,
           "expected_output": "Idempotent, bounded, integrity-checked knowledge-only publisher",
           "evidence_requirement": "Publisher source diff and tests for approval fingerprint, source identity/hash, completeness, bundle version, checksum and retry behavior",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/92aaafb7dbeb0b5ed5da581267f83fec0cc4361b"
+          ],
+          "validated_at_utc": "2026-12-04T11:25:21.196Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S4_TRANSFER_RETRIEVAL",
