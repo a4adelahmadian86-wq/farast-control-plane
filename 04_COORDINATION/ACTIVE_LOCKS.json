@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5831,
+  "revision": 5832,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47481,6 +47481,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T16:31:59.310Z"
+    },
+    "7417559205": {
+      "response": "معیار پذیرش ثبت شد: AC_SCOPE_AND_CI; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=85.71%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:32:10.194Z"
     }
   },
   "work_items": {
@@ -60786,7 +60795,14 @@
           "criterion_id": "AC_SCOPE_AND_CI",
           "title": "Only declared resource keys change and all focused required checks pass on the exact PR head",
           "required": true,
-          "evidence_requirement": "PR changed-file list, exact-head CI run and diff review"
+          "evidence_requirement": "PR changed-file list, exact-head CI run and diff review",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/781"
+          ],
+          "validated_at_utc": "2026-12-04T16:32:10.194Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         }
       ],
       "priority": 50,
