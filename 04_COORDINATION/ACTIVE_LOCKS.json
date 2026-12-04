@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5631,
+  "revision": 5632,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45769,6 +45769,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-04T11:36:24.514Z"
+    },
+    "7410307092": {
+      "response": "معیار پذیرش ثبت شد: AC_REVIEW_GATE; ACCEPTANCE_PROGRESS=57.14%; OVERALL_COMPLETION=57.14%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:36:46.943Z"
     }
   },
   "work_items": {
@@ -59500,7 +59509,14 @@
           "title": "No knowledge bundle or product metadata is published unless the current persisted source snapshot passes required AI review and integrity checks",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Publisher tests covering stale/missing approval, source changes and incomplete extraction"
+          "evidence_requirement": "Publisher tests covering stale/missing approval, source changes and incomplete extraction",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/work/GH-152-RUN-ARVAN-KB-IMPLEMENT-20261204-01/tests/Feature/PublishProductKnowledgeBundleTest.php"
+          ],
+          "validated_at_utc": "2026-12-04T11:36:46.942Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_DATA_PRESERVATION",
