@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5736,
+  "revision": 5737,
   "next_fencing_token": 251,
   "locks": [
     {
@@ -46671,6 +46671,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T15:48:32.104Z"
+    },
+    "7416437975": {
+      "response": "معیار پذیرش ثبت شد: AC_EXACT_HEAD_CI; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; can_accept=true.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T15:49:19.511Z"
     }
   },
   "work_items": {
@@ -60180,7 +60189,7 @@
         "EXP-15",
         "EXP-22"
       ],
-      "status": "IN_PROGRESS",
+      "status": "REVIEW_REQUIRED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:knowledge-bundle-publication",
@@ -60447,12 +60456,12 @@
           "evidence_requirement": "Exact head SHA, workflow run URLs, commands and exit codes",
           "validation_status": "PASS",
           "evidence_refs": [
-            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47338087056",
-            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47338087364",
-            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47338087210",
-            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47338087084"
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47367198597",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47367124688",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47367124857",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47367124770"
           ],
-          "validated_at_utc": "2026-12-04T12:58:40.989Z",
+          "validated_at_utc": "2026-12-04T15:49:19.510Z",
           "validated_by": "a4adelahmadian86-wq",
           "validation_note": ""
         },
