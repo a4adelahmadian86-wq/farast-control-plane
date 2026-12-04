@@ -1,25 +1,8 @@
 {
   "schema_version": "1.0",
-  "revision": 5583,
+  "revision": 5584,
   "next_fencing_token": 245,
-  "locks": [
-    {
-      "resource_key": "analysis:exp-10",
-      "issue_number": 22,
-      "task_id": "GH-22",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "CHAT-ARVAN-STORAGE-20261203-7F3A",
-      "chat_id": "CHAT-ARVAN-STORAGE-20261203-7F3A",
-      "run_id": "RUN-ARVAN-STORAGE-20261203-EXP10-001",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": null,
-      "acquired_at_utc": "2026-12-03T15:03:51.123Z",
-      "heartbeat_at_utc": "2026-12-03T15:03:51.123Z",
-      "lease_expires_at_utc": "2026-12-03T15:33:51.123Z",
-      "fencing_token": 244,
-      "status": "ACTIVE"
-    }
-  ],
+  "locks": [],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -21590,6 +21573,19 @@
       "previous_run_id": null,
       "fencing_token": 244,
       "at_utc": "2026-12-03T15:03:51.123Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 22,
+      "resource_key": "analysis:exp-10",
+      "task_id": "GH-22",
+      "run_id": "RUN-ARVAN-STORAGE-20261203-EXP10-001",
+      "fencing_token": 244,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "CHAT-ARVAN-STORAGE-20261203-7F3A",
+      "branch": null,
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-04T07:01:35.311Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
