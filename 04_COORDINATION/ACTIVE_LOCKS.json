@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5768,
+  "revision": 5769,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -46962,6 +46962,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-12-04T15:58:38.368Z"
+    },
+    "7416702397": {
+      "response": "وضعیت: LOCKED؛ مالک @a4adelahmadian86-wq؛ chat=chat-arvan-kb-20261204-01؛ run=RUN-ARVAN-KB-MYSQL-2CONN-20261204-01؛ token=252؛ expiry=2026-12-04T16:28:38.366Z",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "status",
+      "next_status": null,
+      "at_utc": "2026-12-04T15:59:06.110Z"
     }
   },
   "work_items": {
