@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5828,
+  "revision": 5829,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -63394,9 +63394,9 @@
         "last_seen_at_utc": "2026-11-28T16:01:10.830Z"
       },
       "152": {
-        "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=9a4e4137f41152c6fe5e6e2247d8090d3ee45745; cause=Update is not a fast forward",
+        "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=e9be64762b826103b67336e551b5e37b6d3a53ba; cause=Update is not a fast forward",
         "count": 1,
-        "last_seen_at_utc": "2026-12-04T16:12:09.646Z"
+        "last_seen_at_utc": "2026-12-04T16:31:46.732Z"
       }
     }
   },
