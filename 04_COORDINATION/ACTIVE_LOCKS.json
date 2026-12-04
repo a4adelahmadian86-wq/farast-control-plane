@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5738,
+  "revision": 5739,
   "next_fencing_token": 251,
   "locks": [
     {
@@ -46680,6 +46680,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-04T15:49:19.511Z"
+    },
+    "7416445578": {
+      "response": "STEP ثبت شد: S7_PR_HANDOFF; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; verified_steps=8/8.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T15:49:31.151Z"
     }
   },
   "work_items": {
@@ -60189,7 +60198,7 @@
         "EXP-15",
         "EXP-22"
       ],
-      "status": "REVIEW_REQUIRED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:knowledge-bundle-publication",
