@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5614,
+  "revision": 5615,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45655,7 +45655,7 @@
     },
     "7410065258": {
       "response": "STEP ثبت شد: S2_STORAGE_BOUNDARY; EXECUTION_PROGRESS=50%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=4/8.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 152,
       "actor": "a4adelahmadian86-wq",
       "command": "step",
