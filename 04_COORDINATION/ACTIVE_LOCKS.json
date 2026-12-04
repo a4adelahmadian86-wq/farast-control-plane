@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5595,
+  "revision": 5596,
   "next_fencing_token": 246,
   "locks": [
     {
@@ -21664,6 +21664,17 @@
       "work_item_id": "WI-ARVAN-KNOWLEDGE-BUNDLE-IMPLEMENTATION-001",
       "preserved_steps": 0,
       "at_utc": "2026-12-04T11:07:49.923Z"
+    },
+    {
+      "event": "WORK_ITEM_REFRESHED",
+      "issue_number": 152,
+      "work_item_id": "WI-ARVAN-KNOWLEDGE-BUNDLE-IMPLEMENTATION-001",
+      "actor": "a4adelahmadian86-wq",
+      "preserved_steps": 0,
+      "preserved_criteria": 0,
+      "hard_gate_ready": true,
+      "hard_gate_blockers": [],
+      "at_utc": "2026-12-04T11:07:59.401Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -45207,6 +45218,15 @@
       "command": "refresh",
       "next_status": "blocked",
       "at_utc": "2026-12-04T11:06:23.143Z"
+    },
+    "7409671762": {
+      "response": "Work Item specification refreshed from Issue body; preserved_steps=0; preserved_criteria=0; hard_gates=PASS; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "refresh",
+      "next_status": "ready",
+      "at_utc": "2026-12-04T11:07:59.401Z"
     }
   },
   "work_items": {
