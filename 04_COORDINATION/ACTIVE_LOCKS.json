@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5677,
+  "revision": 5678,
   "next_fencing_token": 248,
   "locks": [
     {
@@ -46141,6 +46141,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T12:58:52.311Z"
+    },
+    "7412183625": {
+      "response": "معیار پذیرش ثبت شد: AC_NO_MERGE_DEPLOY; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; can_accept=true.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T12:59:11.603Z"
     }
   },
   "work_items": {
@@ -59650,7 +59659,7 @@
         "EXP-15",
         "EXP-22"
       ],
-      "status": "IN_PROGRESS",
+      "status": "REVIEW_REQUIRED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:knowledge-bundle-publication",
@@ -59934,9 +59943,9 @@
           "evidence_requirement": "PR state and explicit execution log",
           "validation_status": "PASS",
           "evidence_refs": [
-            "https://github.com/a4adelahmadian86-wq/non/pull/778"
+            "https://github.com/a4adelahmadian86-wq/non/pull/779"
           ],
-          "validated_at_utc": "2026-12-04T11:40:28.461Z",
+          "validated_at_utc": "2026-12-04T12:59:11.602Z",
           "validated_by": "a4adelahmadian86-wq",
           "validation_note": ""
         }
