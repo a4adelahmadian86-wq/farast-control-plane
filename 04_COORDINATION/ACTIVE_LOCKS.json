@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5815,
+  "revision": 5816,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47352,7 +47352,7 @@
     },
     "7417450146": {
       "response": "معیار پذیرش ثبت شد: AC_DOM_ADAPTER; ACCEPTANCE_PROGRESS=60%; OVERALL_COMPLETION=60%; can_accept=false.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 150,
       "actor": "a4adelahmadian86-wq",
       "command": "criterion",
