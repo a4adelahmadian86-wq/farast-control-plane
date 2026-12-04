@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5594,
+  "revision": 5595,
   "next_fencing_token": 246,
   "locks": [
     {
@@ -21657,6 +21657,13 @@
         "repository_write_scope_mismatch"
       ],
       "at_utc": "2026-12-04T11:06:23.143Z"
+    },
+    {
+      "event": "DEPENDENCY_AUTO_UNBLOCKED",
+      "issue_number": 152,
+      "work_item_id": "WI-ARVAN-KNOWLEDGE-BUNDLE-IMPLEMENTATION-001",
+      "preserved_steps": 0,
+      "at_utc": "2026-12-04T11:07:49.923Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -58689,8 +58696,7 @@
       "operation_scope_version": "1.0",
       "requested_operations": [
         "product_implementation",
-        "architecture_implementation",
-        "repository_write"
+        "architecture_implementation"
       ],
       "write_policy": "WRITE_ALLOWED",
       "priority_source": "DEFAULT_POLICY",
@@ -58700,14 +58706,17 @@
       "title": "Owner-authorized Arvan knowledge-bundle implementation and verification",
       "description": "Rebuild and verify the Arvan-only storage path for validated FARAST AI product-knowledge bundles on a fresh branch from current NON main. PR #777 is an unmerged reference only; do not reuse its branch. Preserve all product binaries and personal/private user data outside Arvan.",
       "parent_goal_ids": [
+        "G-04",
         "G-05",
         "G-06",
-        "G-07"
+        "G-07",
+        "G-08"
       ],
       "parent_exp_ids": [
-        "EXP-15"
+        "EXP-15",
+        "EXP-22"
       ],
-      "status": "BLOCKED",
+      "status": "READY",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:knowledge-bundle-publication",
@@ -58733,11 +58742,23 @@
         {
           "work_item_id": "WI-EXP15-TARGET-ARCHITECTURE-001",
           "status": "ACCEPTED"
+        },
+        {
+          "work_item_id": "WI-EXP21-CHANGE-PACKAGE-001",
+          "status": "ACCEPTED"
+        },
+        {
+          "work_item_id": "WI-EXP22-CONTROLLED-IMPLEMENTATION-001",
+          "status": "ACCEPTED"
+        },
+        {
+          "work_item_id": "WI-EXP23-REGRESSION-001",
+          "status": "ACCEPTED"
         }
       ],
       "hard_gates": [
-        "architecture_implementation",
-        "repository_write"
+        "product_implementation",
+        "architecture_implementation"
       ],
       "soft_inputs": [
         "WI-EXP10-ARCHITECTURE-MAP-001",
