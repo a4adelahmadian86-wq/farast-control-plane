@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5862,
+  "revision": 5863,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47632,6 +47632,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T16:44:10.220Z"
+    },
+    "7417610354": {
+      "response": "STEP ثبت شد: S7_PR_HANDOFF; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; verified_steps=8/8.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:44:23.034Z"
     }
   },
   "work_items": {
