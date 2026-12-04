@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5645,
+  "revision": 5646,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45856,6 +45856,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T11:45:05.327Z"
+    },
+    "7410501988": {
+      "response": "معیار پذیرش ثبت شد: AC_EXACT_HEAD_CI; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; can_accept=true.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:45:16.598Z"
     }
   },
   "work_items": {
@@ -59365,7 +59374,7 @@
         "EXP-15",
         "EXP-22"
       ],
-      "status": "IN_PROGRESS",
+      "status": "REVIEW_REQUIRED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:knowledge-bundle-publication",
@@ -59629,7 +59638,14 @@
           "title": "Relevant tests and CI are read back on the exact PR head; skipped or unrun checks are not reported as PASS",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Exact head SHA, workflow run URLs, commands and exit codes"
+          "evidence_requirement": "Exact head SHA, workflow run URLs, commands and exit codes",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/778"
+          ],
+          "validated_at_utc": "2026-12-04T11:45:16.598Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_NO_MERGE_DEPLOY",
