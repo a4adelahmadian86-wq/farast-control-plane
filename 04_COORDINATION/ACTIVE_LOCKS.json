@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5808,
+  "revision": 5809,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47322,6 +47322,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T16:27:19.763Z"
+    },
+    "7417446864": {
+      "response": "STEP ثبت شد: S4_REGRESSION; EXECUTION_PROGRESS=71.42%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=5/7.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:27:55.265Z"
     }
   },
   "work_items": {
@@ -60537,7 +60546,14 @@
           "required": true,
           "weight": 1,
           "expected_output": "Independent browser test file without edits to active workers' test files",
-          "evidence_requirement": "New tests/browser/editor-kernel-position-selection.spec.js and exact test output"
+          "evidence_requirement": "New tests/browser/editor-kernel-position-selection.spec.js and exact test output",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/47374958695"
+          ],
+          "validated_at_utc": "2026-12-04T16:27:55.264Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S5_QUALITY",
