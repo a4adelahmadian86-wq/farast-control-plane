@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5617,
+  "revision": 5618,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45670,6 +45670,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T11:25:21.197Z"
+    },
+    "7410066939": {
+      "response": "STEP ثبت شد: S4_TRANSFER_RETRIEVAL; EXECUTION_PROGRESS=75%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=6/8.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:25:31.594Z"
     }
   },
   "work_items": {
@@ -59309,7 +59318,14 @@
           "weight": 1,
           "expected_output": "Safe transfer/retrieval lifecycle for knowledge bundles",
           "evidence_requirement": "Automated tests proving correct target drive, checksum, pointer and retrieval; no live upload",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/92aaafb7dbeb0b5ed5da581267f83fec0cc4361b"
+          ],
+          "validated_at_utc": "2026-12-04T11:25:31.594Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S5_REGRESSION",
