@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5739,
+  "revision": 5740,
   "next_fencing_token": 251,
   "locks": [
     {
@@ -46683,7 +46683,7 @@
     },
     "7416445578": {
       "response": "STEP ثبت شد: S7_PR_HANDOFF; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; verified_steps=8/8.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 152,
       "actor": "a4adelahmadian86-wq",
       "command": "step",
