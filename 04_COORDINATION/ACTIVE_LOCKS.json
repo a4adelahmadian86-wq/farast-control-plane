@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5627,
+  "revision": 5628,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45751,6 +45751,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-04T11:36:00.892Z"
+    },
+    "7410305479": {
+      "response": "معیار پذیرش ثبت شد: AC_ARVAN_ONLY_KNOWLEDGE; ACCEPTANCE_PROGRESS=28.57%; OVERALL_COMPLETION=28.57%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:36:12.456Z"
     }
   },
   "work_items": {
@@ -59454,7 +59463,14 @@
           "title": "Arvan receives only derived, validated AI knowledge bundles; no original product file or product asset is routed to Arvan, regardless of classification",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Storage policy source and positive/negative automated tests"
+          "evidence_requirement": "Storage policy source and positive/negative automated tests",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/762ef1184d0e02c4040ca268cfbdeb41ba444f0f"
+          ],
+          "validated_at_utc": "2026-12-04T11:36:12.456Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_PRIVATE_DATA_LOCAL",
