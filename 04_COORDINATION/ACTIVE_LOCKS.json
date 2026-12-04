@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5812,
+  "revision": 5813,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47340,6 +47340,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-04T16:28:05.867Z"
+    },
+    "7417448991": {
+      "response": "معیار پذیرش ثبت شد: AC_RANGE_DIRECTION; ACCEPTANCE_PROGRESS=40%; OVERALL_COMPLETION=40%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:28:15.878Z"
     }
   },
   "work_items": {
@@ -60599,7 +60608,14 @@
           "criterion_id": "AC_RANGE_DIRECTION",
           "title": "DocumentRange preserves anchor/focus direction, backward selection, collapsed selection and ordered endpoints",
           "required": true,
-          "evidence_requirement": "Browser tests proving forward/backward/collapsed selections retain semantic direction"
+          "evidence_requirement": "Browser tests proving forward/backward/collapsed selections retain semantic direction",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/d213bf9fdfe61fe5e725553a92a3ef07a55bab38"
+          ],
+          "validated_at_utc": "2026-12-04T16:28:15.877Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_DOM_ADAPTER",
