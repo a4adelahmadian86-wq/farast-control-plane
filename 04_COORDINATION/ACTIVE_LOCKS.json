@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5688,
+  "revision": 5689,
   "next_fencing_token": 249,
   "locks": [
     {
@@ -45945,7 +45945,7 @@
     },
     "7415820096": {
       "response": "Claim رد شد: وضعیت وظیفه blocked/review/done است؛ ابتدا تصمیم مجاز لازم است.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 152,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
