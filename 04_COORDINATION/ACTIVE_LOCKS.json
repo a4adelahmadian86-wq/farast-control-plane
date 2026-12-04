@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5592,
+  "revision": 5593,
   "next_fencing_token": 246,
   "locks": [
     {
@@ -21627,6 +21627,36 @@
       "work_item_id": null,
       "reason": "Invalid Work item specification JSON in Issue #152: NON WRITE_ALLOWED Work Items must include product_implementation as their base write scope",
       "at_utc": "2026-12-04T11:04:28.806Z"
+    },
+    {
+      "event": "WORK_ITEM_ALLOCATED",
+      "issue_number": 152,
+      "work_item_id": "WI-ARVAN-KNOWLEDGE-BUNDLE-IMPLEMENTATION-001",
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-arvan-kb-20261204-01",
+        "run_id": "RUN-ARVAN-KB-WRITE-AUTH-20261204-01",
+        "fencing_token": 245,
+        "branch": null,
+        "allocated_at_utc": "2026-12-04T11:04:13.325Z"
+      },
+      "at_utc": "2026-12-04T11:06:20.609Z"
+    },
+    {
+      "event": "WORK_ITEM_REFRESHED",
+      "issue_number": 152,
+      "work_item_id": "WI-ARVAN-KNOWLEDGE-BUNDLE-IMPLEMENTATION-001",
+      "actor": "a4adelahmadian86-wq",
+      "preserved_steps": 0,
+      "preserved_criteria": 0,
+      "hard_gate_ready": false,
+      "hard_gate_blockers": [
+        "operation_scope_mismatch:product_implementation:EXP-15",
+        "repository_write_scope_mismatch"
+      ],
+      "at_utc": "2026-12-04T11:06:23.143Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -45161,6 +45191,15 @@
       "command": "refresh",
       "next_status": "blocked",
       "at_utc": "2026-12-04T11:05:41.481Z"
+    },
+    "7409631382": {
+      "response": "Work Item specification refreshed from Issue body; preserved_steps=0; preserved_criteria=0; hard_gates=BLOCKED:operation_scope_mismatch:product_implementation:EXP-15,repository_write_scope_mismatch; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "refresh",
+      "next_status": "blocked",
+      "at_utc": "2026-12-04T11:06:23.143Z"
     }
   },
   "work_items": {
@@ -58644,6 +58683,229 @@
           "evidence_requirement": "PR URL, exact head SHA, exact-head required CI and checkpoint"
         }
       ]
+    },
+    "152": {
+      "schema_version": "1.0",
+      "operation_scope_version": "1.0",
+      "requested_operations": [
+        "product_implementation",
+        "architecture_implementation",
+        "repository_write"
+      ],
+      "write_policy": "WRITE_ALLOWED",
+      "priority_source": "DEFAULT_POLICY",
+      "priority": 40,
+      "created_at_utc": "2026-12-04T11:04:13.325Z",
+      "work_item_id": "WI-ARVAN-KNOWLEDGE-BUNDLE-IMPLEMENTATION-001",
+      "title": "Owner-authorized Arvan knowledge-bundle implementation and verification",
+      "description": "Rebuild and verify the Arvan-only storage path for validated FARAST AI product-knowledge bundles on a fresh branch from current NON main. PR #777 is an unmerged reference only; do not reuse its branch. Preserve all product binaries and personal/private user data outside Arvan.",
+      "parent_goal_ids": [
+        "G-05",
+        "G-06",
+        "G-07"
+      ],
+      "parent_exp_ids": [
+        "EXP-15"
+      ],
+      "status": "BLOCKED",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "resource_keys": [
+        "module:knowledge-bundle-publication",
+        "module:storage-routing-policy",
+        "module:storage-transfer",
+        "file:app/Jobs/PublishProductKnowledgeBundle.php",
+        "file:app/Services/Storage/StorageManager.php",
+        "file:app/Services/Storage/StorageTransferService.php",
+        "file:app/Jobs/ProcessProductDocument.php",
+        "file:app/Http/Controllers/AdminStorageController.php",
+        "file:app/Http/Controllers/ManagedStoragePublicController.php",
+        "file:app/Http/Controllers/AdminProductSupervisorController.php",
+        "file:app/Console/Commands/MigrateLegacyProductAssets.php",
+        "file:tests/Feature/PublishProductKnowledgeBundleTest.php",
+        "file:tests/Feature/StorageCoreTest.php",
+        "file:tests/Feature/StorageFreeTierGuardTest.php",
+        "file:tests/Unit/StorageClassificationTest.php",
+        "file:tests/Unit/StorageDrivePolicyTest.php",
+        "doc:docs/free-only-ai-knowledge-architecture.md",
+        "doc:docs/infrastructure/farast-storage-worklog-2026-11-30.md"
+      ],
+      "dependencies": [
+        {
+          "work_item_id": "WI-EXP15-TARGET-ARCHITECTURE-001",
+          "status": "ACCEPTED"
+        }
+      ],
+      "hard_gates": [
+        "architecture_implementation",
+        "repository_write"
+      ],
+      "soft_inputs": [
+        "WI-EXP10-ARCHITECTURE-MAP-001",
+        "WI-EXP09-AI-SERVICE-CYCLE-001",
+        "NON PR #777"
+      ],
+      "effort_estimate_minutes": 25,
+      "effort_rationale": "Focused code-only implementation and regression pass using the current main baseline and PR #777 as read-only reference; no artificial wait, production mutation or live provider action.",
+      "depth_profile": {
+        "profile_version": "2.0.0",
+        "min_substantive_steps": 7,
+        "min_acceptance_criteria": 5,
+        "min_deliverables": 3,
+        "target_effort_minutes": 25
+      },
+      "steps": [
+        {
+          "step_id": "S0_AUTH_BASELINE",
+          "title": "Verify owner approval, allocator provenance, architecture gate, current NON main and active PR overlap",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Authorized bounded scope and immutable baseline",
+          "evidence_requirement": "Owner-created Issue URL, exact allocator lock/provenance, accepted EXP-15 Issue #27, main SHA and PR #777 read-back",
+          "estimate_minutes": 3
+        },
+        {
+          "step_id": "S1_FRESH_BRANCH",
+          "title": "Create the coordinator-issued dedicated branch from exact current main; inspect PR #777 as reference without reusing its branch",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Fresh branch with verified parent SHA and focused source diff",
+          "evidence_requirement": "Coordinator claim response, branch ref, parent SHA and exact diff",
+          "estimate_minutes": 3
+        },
+        {
+          "step_id": "S2_STORAGE_BOUNDARY",
+          "title": "Implement strict routing: only validated AI knowledge bundles to Arvan; every product binary/cover/image/attachment to foreign storage; private critical non-product data and user profile/memory remain local",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Single enforceable storage policy with safe defaults",
+          "evidence_requirement": "Source diff and unit tests covering every classification and product override",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S3_KNOWLEDGE_PUBLISHER",
+          "title": "Implement or repair versioned derived-knowledge bundle publication behind current document and metadata review gates",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Idempotent, bounded, integrity-checked knowledge-only publisher",
+          "evidence_requirement": "Publisher source diff and tests for approval fingerprint, source identity/hash, completeness, bundle version, checksum and retry behavior",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S4_TRANSFER_RETRIEVAL",
+          "title": "Verify staged transfer, destination preservation, bundle pointer update and read-back integrity without touching production objects",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Safe transfer/retrieval lifecycle for knowledge bundles",
+          "evidence_requirement": "Automated tests proving correct target drive, checksum, pointer and retrieval; no live upload",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S5_REGRESSION",
+          "title": "Run focused storage, publisher, product image delivery and relevant Laravel regression suites",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Reproducible regression report with exact exit codes",
+          "evidence_requirement": "Commands, results, exact-head CI URLs and explicit skipped/not-run checks",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S6_DOCS_RISK",
+          "title": "Update architecture/storage documentation to match owner constraints and record remaining live-connection prerequisites",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Accurate architecture boundary, risk and rollback notes",
+          "evidence_requirement": "Documentation diff/read-back and explicit separation of code tests from live Arvan verification",
+          "estimate_minutes": 3
+        },
+        {
+          "step_id": "S7_PR_HANDOFF",
+          "title": "Open a review-ready PR from the fresh branch, link this Work Item and hand off without merge, deployment or release",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Review-ready PR and evidence-backed handoff",
+          "evidence_requirement": "PR URL, exact head SHA, exact-head CI, risk/rollback note and Work Item checkpoint",
+          "estimate_minutes": 3
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "criterion_id": "AC_OWNER_SCOPE",
+          "title": "All writes occur only under this owner-created WRITE_ALLOWED Work Item, its exact repository/resource scope and a valid coordinator lease/fencing token",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Exact Issue approval reference, claim grant, lock read-back and branch lineage"
+        },
+        {
+          "criterion_id": "AC_ARVAN_ONLY_KNOWLEDGE",
+          "title": "Arvan receives only derived, validated AI knowledge bundles; no original product file or product asset is routed to Arvan, regardless of classification",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Storage policy source and positive/negative automated tests"
+        },
+        {
+          "criterion_id": "AC_PRIVATE_DATA_LOCAL",
+          "title": "Private user files, personal profile, behavioral inferences, conversation memory and critical non-product private data remain outside Arvan",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Routing tests and source review for all relevant paths"
+        },
+        {
+          "criterion_id": "AC_REVIEW_GATE",
+          "title": "No knowledge bundle or product metadata is published unless the current persisted source snapshot passes required AI review and integrity checks",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Publisher tests covering stale/missing approval, source changes and incomplete extraction"
+        },
+        {
+          "criterion_id": "AC_DATA_PRESERVATION",
+          "title": "Existing MySQL records, product downloads, public image delivery and current consumers remain intact; no production migration, deletion or read-path cutover occurs",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Regression tests, diff review and explicit no-production-action record"
+        },
+        {
+          "criterion_id": "AC_EXACT_HEAD_CI",
+          "title": "Relevant tests and CI are read back on the exact PR head; skipped or unrun checks are not reported as PASS",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Exact head SHA, workflow run URLs, commands and exit codes"
+        },
+        {
+          "criterion_id": "AC_NO_MERGE_DEPLOY",
+          "title": "PR is handed off for review only; no merge, deployment, live credential entry, Arvan upload or production release is performed",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "PR state and explicit execution log"
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "D1",
+          "description": "Fresh-branch implementation of Arvan-only validated knowledge-bundle storage boundaries",
+          "evidence_requirement": "Commit and source diff URLs"
+        },
+        {
+          "deliverable_id": "D2",
+          "description": "Automated regression suite and exact-head CI evidence for publisher, routing, transfer and public product asset retrieval",
+          "evidence_requirement": "Test source, command output and workflow run URLs"
+        },
+        {
+          "deliverable_id": "D3",
+          "description": "Updated architecture/storage notes, risk/rollback record and review-ready PR handoff",
+          "evidence_requirement": "Documentation URLs, PR URL and checkpoint"
+        }
+      ],
+      "owner_approval_ref": "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/152",
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-arvan-kb-20261204-01",
+        "run_id": "RUN-ARVAN-KB-WRITE-AUTH-20261204-01",
+        "fencing_token": 245,
+        "branch": null,
+        "allocated_at_utc": "2026-12-04T11:04:13.325Z"
+      }
     }
   },
   "checkpoints": {
