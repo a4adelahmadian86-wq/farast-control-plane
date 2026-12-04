@@ -1,56 +1,8 @@
 {
   "schema_version": "1.0",
-  "revision": 5847,
+  "revision": 5848,
   "next_fencing_token": 253,
   "locks": [
-    {
-      "resource_key": "file:public/js/editor-core.js",
-      "issue_number": 150,
-      "task_id": "GH-150",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261204-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
-      "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T16:38:05.390Z",
-      "lease_expires_at_utc": "2026-12-04T17:08:05.390Z",
-      "fencing_token": 250,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "file:tests/browser/editor-kernel-position-selection.spec.js",
-      "issue_number": 150,
-      "task_id": "GH-150",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261204-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
-      "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T16:38:05.390Z",
-      "lease_expires_at_utc": "2026-12-04T17:08:05.390Z",
-      "fencing_token": 250,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "module:editor-kernel-position-selection",
-      "issue_number": 150,
-      "task_id": "GH-150",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
-      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261204-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
-      "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T16:38:05.390Z",
-      "lease_expires_at_utc": "2026-12-04T17:08:05.390Z",
-      "fencing_token": 250,
-      "status": "ACTIVE"
-    },
     {
       "resource_key": "doc:docs/free-only-ai-knowledge-architecture.md",
       "issue_number": 152,
@@ -22975,6 +22927,17 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-12-04T17:08:05.390Z",
       "at_utc": "2026-12-04T16:38:05.390Z"
+    },
+    {
+      "event": "RELEASE",
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261204-01",
+      "fencing_token": 250,
+      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-04T16:38:51.545Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -47571,6 +47534,15 @@
       "command": "checkpoint",
       "next_status": null,
       "at_utc": "2026-12-04T16:38:16.459Z"
+    },
+    "7417736932": {
+      "response": "Lease آزاد شد؛ وظیفه تکمیل‌شده محسوب نمی‌شود.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "release",
+      "next_status": "ready",
+      "at_utc": "2026-12-04T16:38:51.546Z"
     }
   },
   "work_items": {
