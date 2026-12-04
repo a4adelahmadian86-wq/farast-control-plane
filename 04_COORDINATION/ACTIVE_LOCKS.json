@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5726,
+  "revision": 5727,
   "next_fencing_token": 251,
   "locks": [
     {
@@ -62270,9 +62270,9 @@
         "last_seen_at_utc": "2026-11-28T10:46:30.946Z"
       },
       "150": {
-        "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=07d334d95998a851254256f6cd1d86aaf64c8ed3; cause=Update is not a fast forward",
+        "reason": "Invalid Work item specification JSON in Issue #150: Unexpected non-whitespace character after JSON at position 6864 (line 149 column 1)",
         "count": 1,
-        "last_seen_at_utc": "2026-11-28T16:01:04.529Z"
+        "last_seen_at_utc": "2026-12-04T15:47:04.524Z"
       },
       "151": {
         "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=f5c833fd68c29765dad969054216848adf992716; cause=Update is not a fast forward",
