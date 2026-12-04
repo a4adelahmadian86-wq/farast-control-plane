@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5836,
+  "revision": 5837,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47511,6 +47511,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T16:32:48.785Z"
+    },
+    "7417594509": {
+      "response": "STEP ثبت شد: S6_HANDOFF; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; verified_steps=7/7.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:33:22.851Z"
     }
   },
   "work_items": {
@@ -60756,7 +60765,14 @@
           "required": true,
           "weight": 1,
           "expected_output": "Dedicated branch and PR linked to this Work Item",
-          "evidence_requirement": "PR URL, head SHA, required checks, rollback instructions and durable checkpoint"
+          "evidence_requirement": "PR URL, head SHA, required checks, rollback instructions and durable checkpoint",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/781"
+          ],
+          "validated_at_utc": "2026-12-04T16:33:22.850Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         }
       ],
       "acceptance_criteria": [
