@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5810,
+  "revision": 5811,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47331,6 +47331,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T16:27:55.265Z"
+    },
+    "7417447950": {
+      "response": "معیار پذیرش ثبت شد: AC_POSITION_CONTRACT; ACCEPTANCE_PROGRESS=20%; OVERALL_COMPLETION=20%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:28:05.867Z"
     }
   },
   "work_items": {
@@ -60577,7 +60586,14 @@
           "criterion_id": "AC_POSITION_CONTRACT",
           "title": "DocumentPosition identifies a stable section/block/nested-container location with explicit offset unit and affinity",
           "required": true,
-          "evidence_requirement": "Source contract and unit/browser assertions for paragraph, list item and table cell"
+          "evidence_requirement": "Source contract and unit/browser assertions for paragraph, list item and table cell",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/d213bf9fdfe61fe5e725553a92a3ef07a55bab38"
+          ],
+          "validated_at_utc": "2026-12-04T16:28:05.866Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_RANGE_DIRECTION",
