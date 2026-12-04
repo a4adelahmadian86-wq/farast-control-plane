@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5639,
+  "revision": 5640,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45817,6 +45817,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T11:40:16.993Z"
+    },
+    "7410397708": {
+      "response": "معیار پذیرش ثبت شد: AC_NO_MERGE_DEPLOY; ACCEPTANCE_PROGRESS=85.71%; OVERALL_COMPLETION=85.71%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:40:28.462Z"
     }
   },
   "work_items": {
@@ -59590,7 +59599,14 @@
           "title": "PR is handed off for review only; no merge, deployment, live credential entry, Arvan upload or production release is performed",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "PR state and explicit execution log"
+          "evidence_requirement": "PR state and explicit execution log",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/778"
+          ],
+          "validated_at_utc": "2026-12-04T11:40:28.461Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         }
       ],
       "deliverables": [
