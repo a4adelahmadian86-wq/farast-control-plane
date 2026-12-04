@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5751,
+  "revision": 5752,
   "next_fencing_token": 252,
   "locks": [
     {
@@ -22281,6 +22281,33 @@
       "branch": "work/GH-152-RUN-ARVAN-KB-CONCURRENCY-FIX-20261204-02",
       "target_repository": "a4adelahmadian86-wq/non",
       "at_utc": "2026-12-04T15:50:48.511Z"
+    },
+    {
+      "event": "WORK_ITEM_ALLOCATED",
+      "issue_number": 153,
+      "work_item_id": "WI-DOCUMENT-AUDIO-REQUEST-BODY-BOUND-001",
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-reader-audio-20261204-01",
+        "run_id": "RUN-READER-AUDIO-REQUEST-LIMIT-20261204-01",
+        "fencing_token": 251,
+        "branch": null,
+        "allocated_at_utc": "2026-12-04T15:50:15.789Z"
+      },
+      "at_utc": "2026-12-04T15:51:51.180Z"
+    },
+    {
+      "event": "WORK_ITEM_REFRESHED",
+      "issue_number": 153,
+      "work_item_id": "WI-DOCUMENT-AUDIO-REQUEST-BODY-BOUND-001",
+      "actor": "a4adelahmadian86-wq",
+      "preserved_steps": 0,
+      "preserved_criteria": 0,
+      "hard_gate_ready": true,
+      "hard_gate_blockers": [],
+      "at_utc": "2026-12-04T15:51:51.183Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -46481,6 +46508,15 @@
       "command": "status",
       "next_status": null,
       "at_utc": "2026-12-04T15:51:00.912Z"
+    },
+    "7416514344": {
+      "response": "Work Item specification refreshed from Issue body; preserved_steps=0; preserved_criteria=0; hard_gates=PASS; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%.",
+      "response_posted": false,
+      "issue_number": 153,
+      "actor": "a4adelahmadian86-wq",
+      "command": "refresh",
+      "next_status": "ready",
+      "at_utc": "2026-12-04T15:51:51.183Z"
     }
   },
   "work_items": {
@@ -60309,6 +60345,199 @@
         "branch": null,
         "allocated_at_utc": "2026-12-04T11:04:13.325Z"
       }
+    },
+    "153": {
+      "schema_version": "1.0",
+      "work_item_id": "WI-DOCUMENT-AUDIO-REQUEST-BODY-BOUND-001",
+      "title": "Bound document-audio synthesis request bodies",
+      "description": "Add a bounded ASGI request-body guard to the isolated document-audio POST /v1/synthesize endpoint. Enforce a 96 KiB cap for both declared Content-Length and streamed/chunked request bodies before FastAPI JSON parsing, return a private no-store 413 response, and preserve the existing 6000-character Pydantic limit, bearer-token behavior, model, word alignment and concurrency contract. Add standard-library HTTP smoke regressions for both request framing modes. This is a supporting service-hardening slice; it does not implement source-locator granular Reader playback.",
+      "parent_goal_ids": [
+        "G-08"
+      ],
+      "parent_exp_ids": [
+        "EXP-22",
+        "EXP-23"
+      ],
+      "parent_work_item_id": null,
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-reader-audio-20261204-01",
+        "run_id": "RUN-READER-AUDIO-REQUEST-LIMIT-20261204-01",
+        "fencing_token": 251,
+        "branch": null,
+        "allocated_at_utc": "2026-12-04T15:50:15.789Z"
+      },
+      "status": "READY",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "resource_keys": [
+        "file:services/document-audio/main.py",
+        "file:services/document-audio/smoke_test.py",
+        "module:document-audio-request-boundary"
+      ],
+      "dependencies": [],
+      "priority": 50,
+      "priority_source": "DEFAULT_POLICY",
+      "created_at_utc": "2026-12-04T15:51:12Z",
+      "write_policy": "WRITE_ALLOWED",
+      "owner_approval_ref": "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/153",
+      "effort_estimate_minutes": 25,
+      "effort_rationale": "یک برش محدود ۲۵ دقیقه‌ای شامل افزودن middleware کوچک ASGI و دو مسیر smoke تست استاندارد کتابخانه پایتون؛ بدون تغییر مسیرهای Laravel، مجوز کاربر، مدل داده، سرویس خارجی یا تنظیمات production.",
+      "depth_profile": {
+        "profile_version": "2.0.0",
+        "min_substantive_steps": 6,
+        "min_acceptance_criteria": 4,
+        "min_deliverables": 3,
+        "target_effort_minutes": 25
+      },
+      "weighting": {
+        "version": "1.0"
+      },
+      "acceptance_weighting": {
+        "version": "1.0"
+      },
+      "steps": [
+        {
+          "step_id": "S0_BASELINE",
+          "title": "Freeze exact main and prove isolated file scope.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Live main SHA and complete blob SHA/content for both target files; open PR overlap check.",
+          "evidence_requirement": "GitHub branch ref, file URLs/blob SHAs, current open PR changed-file manifests, active lock registry read-back.",
+          "estimate_minutes": 3,
+          "validation_status": "NOT_RUN",
+          "evidence_refs": []
+        },
+        {
+          "step_id": "S1_BOUNDARY_DESIGN",
+          "title": "Define the request framing and size-limit contract.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A 96 KiB cap that checks Content-Length early and counts actual streamed bytes for chunked bodies, only on POST /v1/synthesize.",
+          "evidence_requirement": "Reviewed middleware design and boundary cases: exact limit, limit+1, missing Content-Length, malformed length, unrelated paths/methods.",
+          "estimate_minutes": 4,
+          "validation_status": "NOT_RUN",
+          "evidence_refs": []
+        },
+        {
+          "step_id": "S2_IMPLEMENT",
+          "title": "Implement the bounded ASGI middleware without changing auth or synthesis semantics.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Oversized requests receive 413 with no-store/nosniff headers before FastAPI parses JSON or calls Piper; buffered request memory is bounded.",
+          "evidence_requirement": "Exact diff limited to services/document-audio/main.py; existing token, MAX_TEXT_CHARS, voice ID, alignment and concurrency logic unchanged.",
+          "estimate_minutes": 5,
+          "validation_status": "NOT_RUN",
+          "evidence_refs": []
+        },
+        {
+          "step_id": "S3_REGRESSION",
+          "title": "Extend the real local HTTP smoke contract for Content-Length and chunked requests.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Smoke test proves both oversized framing modes return 413 before FakeVoice synthesis starts, while a valid small request still returns 200.",
+          "evidence_requirement": "Exact smoke_test.py diff and local execution output for both oversized cases and valid synthesis; standard-library client only.",
+          "estimate_minutes": 5,
+          "validation_status": "NOT_RUN",
+          "evidence_refs": []
+        },
+        {
+          "step_id": "S4_COMPATIBILITY",
+          "title": "Cross-check privacy, resource and backward-compatibility behavior.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "No document text or storage path is logged or returned; only the synthesis route is capped; existing text-field and concurrency limits remain intact.",
+          "evidence_requirement": "Source review plus negative/positive HTTP smoke results; no auth, entitlement, snippet, Laravel route, schema or deployment changes.",
+          "estimate_minutes": 3,
+          "validation_status": "NOT_RUN",
+          "evidence_refs": []
+        },
+        {
+          "step_id": "S5_EXACT_HEAD_CI",
+          "title": "Run exact-head document-audio smoke and repository CI.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Document-audio model/alignment smoke, Laravel, Product Supervisor, voice-service contract and Reader browser regression results tied to one exact head SHA.",
+          "evidence_requirement": "Workflow run and per-job results on exact PR head; report skipped voice-model smoke as SKIPPED, never PASS.",
+          "estimate_minutes": 3,
+          "validation_status": "NOT_RUN",
+          "evidence_refs": []
+        },
+        {
+          "step_id": "S6_HANDOFF",
+          "title": "Open a dedicated review PR and record a no-merge/no-deploy handoff.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Separate PR from a new branch based on freshly read main, exact-head CI evidence, rollback note and remaining Reader locator blocker.",
+          "evidence_requirement": "PR URL/head SHA, changed-file list, CI URLs and confirmation that no teammate branch, main, deployment or merge was modified.",
+          "estimate_minutes": 2,
+          "validation_status": "NOT_RUN",
+          "evidence_refs": []
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "criterion_id": "AC_BODY_LIMIT",
+          "title": "POST /v1/synthesize rejects bodies larger than 96 KiB for both Content-Length and chunked transfer.",
+          "required": true,
+          "weight": 1,
+          "validation_status": "NOT_RUN",
+          "evidence_requirement": "Two local HTTP smoke assertions receive 413; exact 96 KiB boundary is not rejected solely by the cap.",
+          "evidence_refs": []
+        },
+        {
+          "criterion_id": "AC_EARLY_REJECTION",
+          "title": "Oversized requests are rejected before JSON parsing and before voice synthesis starts.",
+          "required": true,
+          "weight": 1,
+          "validation_status": "NOT_RUN",
+          "evidence_requirement": "FakeVoice started event remains unset for both oversized requests; valid request still reaches synthesis.",
+          "evidence_refs": []
+        },
+        {
+          "criterion_id": "AC_COMPATIBILITY_PRIVACY",
+          "title": "Existing 6000-character field validation, bearer-token contract, concurrency limit, alignment behavior and private error headers remain intact.",
+          "required": true,
+          "weight": 1,
+          "validation_status": "NOT_RUN",
+          "evidence_requirement": "Source diff and smoke output; no storage path, document text, token or internal filesystem path in response/logs.",
+          "evidence_refs": []
+        },
+        {
+          "criterion_id": "AC_SCOPE_CI",
+          "title": "Only the two declared service files change and all required exact-head CI jobs pass; no merge or deployment occurs.",
+          "required": true,
+          "weight": 1,
+          "validation_status": "NOT_RUN",
+          "evidence_requirement": "GitHub PR changed-file manifest and per-job workflow results for the exact head; skipped jobs remain explicitly skipped.",
+          "evidence_refs": []
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "D1",
+          "description": "ASGI request-body limit implementation for document-audio synthesis.",
+          "evidence_requirement": "Exact diff and blob SHA for services/document-audio/main.py.",
+          "artifact_path": "services/document-audio/main.py"
+        },
+        {
+          "deliverable_id": "D2",
+          "description": "HTTP smoke regression for declared-length and chunked oversized requests.",
+          "evidence_requirement": "Exact diff and local smoke output for services/document-audio/smoke_test.py.",
+          "artifact_path": "services/document-audio/smoke_test.py"
+        },
+        {
+          "deliverable_id": "D3",
+          "description": "Exact-head CI and review-ready PR handoff.",
+          "evidence_requirement": "PR URL, head SHA, changed-file manifest, workflow URL and per-job results."
+        }
+      ],
+      "requested_operations": [
+        "product_implementation"
+      ],
+      "operation_scope_version": "1.0",
+      "next_action": "After coordinator validates allocation provenance and marks this Issue agent:ready, release allocator, claim this Work Item with a fresh RUN_ID, create its dedicated branch from the freshly read NON main SHA, implement only the two declared files, run exact-head tests and open a separate PR without merging or deploying."
     }
   },
   "checkpoints": {
