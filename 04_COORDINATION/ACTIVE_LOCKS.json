@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5611,
+  "revision": 5612,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45643,6 +45643,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T11:21:54.933Z"
+    },
+    "7410025774": {
+      "response": "STEP ثبت شد: S6_DOCS_RISK; EXECUTION_PROGRESS=37.5%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=3/8.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:23:21.919Z"
     }
   },
   "work_items": {
@@ -59286,7 +59295,14 @@
           "weight": 1,
           "expected_output": "Accurate architecture boundary, risk and rollback notes",
           "evidence_requirement": "Documentation diff/read-back and explicit separation of code tests from live Arvan verification",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/778"
+          ],
+          "validated_at_utc": "2026-12-04T11:23:21.918Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S7_PR_HANDOFF",
