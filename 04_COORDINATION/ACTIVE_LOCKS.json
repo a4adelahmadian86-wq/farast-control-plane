@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5753,
+  "revision": 5754,
   "next_fencing_token": 252,
   "locks": [
     {
@@ -46517,6 +46517,15 @@
       "command": "refresh",
       "next_status": "ready",
       "at_utc": "2026-12-04T15:51:51.183Z"
+    },
+    "7416390426": {
+      "response": "STEP ثبت شد: S3_SELECTION_ADAPTER; EXECUTION_PROGRESS=57.14%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=4/7.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-04T15:52:38.791Z"
     }
   },
   "work_items": {
@@ -59650,7 +59659,7 @@
         "EXP-22",
         "EXP-15"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:editor-kernel-position-selection",
@@ -59716,7 +59725,15 @@
           "required": true,
           "weight": 1,
           "expected_output": "Selection capture and restoration driven by canonical endpoints, with no DOM Range in canonical state",
-          "evidence_requirement": "Diff and browser assertions for forward, backward, collapsed and nested-container selections"
+          "evidence_requirement": "Diff and browser assertions for forward, backward, collapsed and nested-container selections",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/26b8bbb47966cdf2edfe1689df2dac9dd2978d70/public/js/editor-core.js",
+            "https://github.com/a4adelahmadian86-wq/non/pull/781"
+          ],
+          "validated_at_utc": "2026-12-04T15:52:38.790Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S4_REGRESSION",
