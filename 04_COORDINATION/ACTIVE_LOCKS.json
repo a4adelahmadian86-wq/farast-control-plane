@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5651,
+  "revision": 5652,
   "next_fencing_token": 247,
   "locks": [],
   "history": [
@@ -45617,6 +45617,15 @@
       "command": "review",
       "next_status": "review",
       "at_utc": "2026-12-04T11:46:41.699Z"
+    },
+    "7411482528": {
+      "response": "Claim رد شد: وضعیت وظیفه blocked/review/done است؛ ابتدا تصمیم مجاز لازم است.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "claim",
+      "next_status": null,
+      "at_utc": "2026-12-04T12:28:27.057Z"
     }
   },
   "work_items": {
