@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5874,
+  "revision": 5875,
   "next_fencing_token": 253,
   "locks": [],
   "history": [
@@ -47444,6 +47444,15 @@
       "command": "review",
       "next_status": "review",
       "at_utc": "2026-12-04T16:47:31.440Z"
+    },
+    "7417955790": {
+      "response": "فرمان رد شد: actor/chat/run/token با lease فعال تطبیق ندارد؛ هیچ تغییری انجام نشد.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:47:47.133Z"
     }
   },
   "work_items": {
