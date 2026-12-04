@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5590,
+  "revision": 5591,
   "next_fencing_token": 246,
   "locks": [
     {
@@ -45152,6 +45152,15 @@
       "command": "refresh",
       "next_status": "blocked",
       "at_utc": "2026-12-04T11:04:39.420Z"
+    },
+    "7409620627": {
+      "response": "فرمان رد شد: تخصیص این Work Item با lease معتبر Issue #11 قابل اثبات نیست؛ Invalid Work item specification JSON in Issue #152: explicit owner approval statement is missing. ابتدا فقط از مسیر allocator مجاز و با provenance دقیق اقدام کنید.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "refresh",
+      "next_status": "blocked",
+      "at_utc": "2026-12-04T11:05:41.481Z"
     }
   },
   "work_items": {
