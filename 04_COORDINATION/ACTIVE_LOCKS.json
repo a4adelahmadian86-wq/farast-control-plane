@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5814,
+  "revision": 5815,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47349,6 +47349,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-04T16:28:15.878Z"
+    },
+    "7417450146": {
+      "response": "معیار پذیرش ثبت شد: AC_DOM_ADAPTER; ACCEPTANCE_PROGRESS=60%; OVERALL_COMPLETION=60%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:28:39.318Z"
     }
   },
   "work_items": {
@@ -60621,7 +60630,14 @@
           "criterion_id": "AC_DOM_ADAPTER",
           "title": "DOM Range is only a transient adapter and is not required for semantic selection comparison or canonical state",
           "required": true,
-          "evidence_requirement": "Source diff and tests demonstrating capture/restore through canonical endpoints"
+          "evidence_requirement": "Source diff and tests demonstrating capture/restore through canonical endpoints",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/d213bf9fdfe61fe5e725553a92a3ef07a55bab38"
+          ],
+          "validated_at_utc": "2026-12-04T16:28:39.318Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_PERSIAN_NESTED_TEXT",
