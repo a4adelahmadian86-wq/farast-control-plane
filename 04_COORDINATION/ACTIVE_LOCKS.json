@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5846,
+  "revision": 5847,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47565,7 +47565,7 @@
     },
     "7417716714": {
       "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-EDITOR-KERNEL-POSITION-SELECTION-001; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; next_action=PR #781 is review-ready at exact head d213bf9fdfe61fe5e725553a92a3ef07a55bab38, base main 3cdb4345e878b50deddd1f56c06b8d7233613986; exact-head CI run 47374958695 is completed success (158 Playwright passed, 932 PHPUnit feature passed, 5 skipped, all relevant jobs success; voice-model-smoke skipped by policy). PR body contains scope, test evidence and rollback (revert focused PR changes; no schema rollback). After coordinator replays the pending heartbeat and this checkpoint is durably read back, release the active lease with /farast release chat=chat-2b973395dc16471e8ddaadf2b609dab5 run=RUN-EDITOR-KERNEL-POSITION-20261204-01 token=250, then issue /farast review with the same identity/token. Do NOT invoke /farast accept: it auto-merges and this Work Item explicitly forbids merge/deployment. Leave PR #781 open, non-draft, mergeable for human/owner review.; remaining_steps=.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 150,
       "actor": "a4adelahmadian86-wq",
       "command": "checkpoint",
