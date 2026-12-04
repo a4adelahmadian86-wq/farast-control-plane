@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5680,
+  "revision": 5681,
   "next_fencing_token": 248,
   "locks": [],
   "history": [
@@ -45875,7 +45875,7 @@
     },
     "7412205958": {
       "response": "پیاده‌سازی برای اجرای گیت‌های ماشینی و پذیرش خودکار تحویل شد؛ این فرمان به‌تنهایی پذیرش نیست.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 152,
       "actor": "a4adelahmadian86-wq",
       "command": "review",
