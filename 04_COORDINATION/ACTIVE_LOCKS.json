@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5876,
+  "revision": 5877,
   "next_fencing_token": 253,
   "locks": [],
   "history": [
@@ -22731,6 +22731,17 @@
       "branch": "work/GH-152-RUN-ARVAN-KB-MYSQL-2CONN-20261204-01",
       "target_repository": "a4adelahmadian86-wq/non",
       "at_utc": "2026-12-04T16:47:31.438Z"
+    },
+    {
+      "event": "WORK_ITEM_REFRESHED",
+      "issue_number": 152,
+      "work_item_id": "WI-ARVAN-KNOWLEDGE-BUNDLE-IMPLEMENTATION-001",
+      "actor": "a4adelahmadian86-wq",
+      "preserved_steps": 8,
+      "preserved_criteria": 7,
+      "hard_gate_ready": true,
+      "hard_gate_blockers": [],
+      "at_utc": "2026-12-04T16:48:45.031Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -47453,6 +47464,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T16:47:47.133Z"
+    },
+    "7417988393": {
+      "response": "Work Item specification refreshed from Issue body; preserved_steps=8; preserved_criteria=7; hard_gates=PASS; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "refresh",
+      "next_status": "review",
+      "at_utc": "2026-12-04T16:48:45.036Z"
     }
   },
   "work_items": {
