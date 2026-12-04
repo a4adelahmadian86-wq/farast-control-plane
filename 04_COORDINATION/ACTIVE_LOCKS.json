@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5629,
+  "revision": 5630,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45760,6 +45760,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-04T11:36:12.456Z"
+    },
+    "7410306294": {
+      "response": "معیار پذیرش ثبت شد: AC_PRIVATE_DATA_LOCAL; ACCEPTANCE_PROGRESS=42.85%; OVERALL_COMPLETION=42.85%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:36:24.514Z"
     }
   },
   "work_items": {
@@ -59477,7 +59486,14 @@
           "title": "Private user files, personal profile, behavioral inferences, conversation memory and critical non-product private data remain outside Arvan",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Routing tests and source review for all relevant paths"
+          "evidence_requirement": "Routing tests and source review for all relevant paths",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/778"
+          ],
+          "validated_at_utc": "2026-12-04T11:36:24.514Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_REVIEW_GATE",
