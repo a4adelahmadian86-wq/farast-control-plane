@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5625,
+  "revision": 5626,
   "next_fencing_token": 247,
   "locks": [
     {
@@ -45742,6 +45742,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T11:34:30.100Z"
+    },
+    "7410304775": {
+      "response": "معیار پذیرش ثبت شد: AC_OWNER_SCOPE; ACCEPTANCE_PROGRESS=14.28%; OVERALL_COMPLETION=14.28%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-04T11:36:00.892Z"
     }
   },
   "work_items": {
@@ -59431,7 +59440,14 @@
           "title": "All writes occur only under this owner-created WRITE_ALLOWED Work Item, its exact repository/resource scope and a valid coordinator lease/fencing token",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Exact Issue approval reference, claim grant, lock read-back and branch lineage"
+          "evidence_requirement": "Exact Issue approval reference, claim grant, lock read-back and branch lineage",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/152"
+          ],
+          "validated_at_utc": "2026-12-04T11:36:00.891Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_ARVAN_ONLY_KNOWLEDGE",
