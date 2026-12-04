@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5760,
+  "revision": 5761,
   "next_fencing_token": 252,
   "locks": [
     {
@@ -14,8 +14,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
       "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T15:52:57.536Z",
-      "lease_expires_at_utc": "2026-12-04T16:22:57.536Z",
+      "heartbeat_at_utc": "2026-12-04T15:55:26.134Z",
+      "lease_expires_at_utc": "2026-12-04T16:25:26.134Z",
       "fencing_token": 250,
       "status": "ACTIVE"
     },
@@ -30,8 +30,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
       "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T15:52:57.536Z",
-      "lease_expires_at_utc": "2026-12-04T16:22:57.536Z",
+      "heartbeat_at_utc": "2026-12-04T15:55:26.134Z",
+      "lease_expires_at_utc": "2026-12-04T16:25:26.134Z",
       "fencing_token": 250,
       "status": "ACTIVE"
     },
@@ -46,8 +46,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
       "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T15:52:57.536Z",
-      "lease_expires_at_utc": "2026-12-04T16:22:57.536Z",
+      "heartbeat_at_utc": "2026-12-04T15:55:26.134Z",
+      "lease_expires_at_utc": "2026-12-04T16:25:26.134Z",
       "fencing_token": 250,
       "status": "ACTIVE"
     },
@@ -22332,6 +22332,18 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-12-04T16:22:57.536Z",
       "at_utc": "2026-12-04T15:52:57.536Z"
+    },
+    {
+      "event": "HEARTBEAT",
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261204-01",
+      "fencing_token": 250,
+      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "lease_expires_at_utc": "2026-12-04T16:25:26.134Z",
+      "at_utc": "2026-12-04T15:55:26.134Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -46568,6 +46580,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T15:52:57.536Z"
+    },
+    "7416507657": {
+      "response": "Lease تمدید شد تا 2026-12-04T16:25:26.134Z UTC؛ fencing_token=250.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-04T15:55:26.134Z"
     }
   },
   "work_items": {
