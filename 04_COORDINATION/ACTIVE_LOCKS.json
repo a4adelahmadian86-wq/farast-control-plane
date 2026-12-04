@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5845,
+  "revision": 5846,
   "next_fencing_token": 253,
   "locks": [
     {
@@ -47562,6 +47562,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-04T16:38:05.390Z"
+    },
+    "7417716714": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-EDITOR-KERNEL-POSITION-SELECTION-001; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; next_action=PR #781 is review-ready at exact head d213bf9fdfe61fe5e725553a92a3ef07a55bab38, base main 3cdb4345e878b50deddd1f56c06b8d7233613986; exact-head CI run 47374958695 is completed success (158 Playwright passed, 932 PHPUnit feature passed, 5 skipped, all relevant jobs success; voice-model-smoke skipped by policy). PR body contains scope, test evidence and rollback (revert focused PR changes; no schema rollback). After coordinator replays the pending heartbeat and this checkpoint is durably read back, release the active lease with /farast release chat=chat-2b973395dc16471e8ddaadf2b609dab5 run=RUN-EDITOR-KERNEL-POSITION-20261204-01 token=250, then issue /farast review with the same identity/token. Do NOT invoke /farast accept: it auto-merges and this Work Item explicitly forbids merge/deployment. Leave PR #781 open, non-draft, mergeable for human/owner review.; remaining_steps=.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-12-04T16:38:16.459Z"
     }
   },
   "work_items": {
@@ -63318,38 +63327,37 @@
       "work_item_id": "WI-EDITOR-KERNEL-POSITION-SELECTION-001",
       "run_id": "RUN-EDITOR-KERNEL-POSITION-20261204-01",
       "checkpoint_version": 1,
-      "created_at_utc": "2026-12-04T16:26:09.189Z",
-      "last_verified_step_id": "S3_SELECTION_ADAPTER",
-      "current_step_id": "S3_SELECTION_ADAPTER",
+      "created_at_utc": "2026-12-04T16:38:16.458Z",
+      "last_verified_step_id": "S6_HANDOFF",
+      "current_step_id": "S6_HANDOFF",
       "completed_step_ids": [
         "S0_BASELINE",
         "S1_CONTRACT",
         "S2_POSITION_RESOLUTION",
-        "S3_SELECTION_ADAPTER"
-      ],
-      "remaining_step_ids": [
+        "S3_SELECTION_ADAPTER",
         "S4_REGRESSION",
         "S5_QUALITY",
         "S6_HANDOFF"
       ],
-      "progress_percentage": 57.14,
-      "execution_progress_percentage": 57.14,
-      "acceptance_progress_percentage": 0,
-      "overall_completion_percentage": 0,
+      "remaining_step_ids": [],
+      "progress_percentage": 100,
+      "execution_progress_percentage": 100,
+      "acceptance_progress_percentage": 100,
+      "overall_completion_percentage": 100,
       "progress_calculation_version": "PROGRESS_V2",
       "required_step_counts": {
-        "pass": 4,
+        "pass": 7,
         "fail": 0,
         "blocked": 0,
         "unknown": 0,
-        "not_run": 3
+        "not_run": 0
       },
       "acceptance_criteria_counts": {
-        "pass": 0,
+        "pass": 5,
         "fail": 0,
         "blocked": 0,
         "unknown": 0,
-        "not_run": 5
+        "not_run": 0
       },
       "evidence_refs": [],
       "blockers": [],
@@ -63357,9 +63365,9 @@
         "actor": "a4adelahmadian86-wq",
         "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
         "fencing_token": 250,
-        "lease_expires_at_utc": "2026-12-04T16:55:32.954Z"
+        "lease_expires_at_utc": "2026-12-04T17:08:05.390Z"
       },
-      "next_action": "منتظر تکمیل Laravel/Playwright job 145187493078 در workflow run 47374958695 روی SHA d213bf9fdfe61fe5e725553a92a3ef07a55bab38 بمان؛ اگر PASS شد S4_REGRESSION و سپس S5_QUALITY را با evidence دقیق ثبت کن؛ اگر FAIL شد لاگ همان job را بررسی و فقط در دو resource مجاز اصلاح کن، سپس CI دقیق-head را دوباره بررسی کن."
+      "next_action": "PR #781 is review-ready at exact head d213bf9fdfe61fe5e725553a92a3ef07a55bab38, base main 3cdb4345e878b50deddd1f56c06b8d7233613986; exact-head CI run 47374958695 is completed success (158 Playwright passed, 932 PHPUnit feature passed, 5 skipped, all relevant jobs success; voice-model-smoke skipped by policy). PR body contains scope, test evidence and rollback (revert focused PR changes; no schema rollback). After coordinator replays the pending heartbeat and this checkpoint is durably read back, release the active lease with /farast release chat=chat-2b973395dc16471e8ddaadf2b609dab5 run=RUN-EDITOR-KERNEL-POSITION-20261204-01 token=250, then issue /farast review with the same identity/token. Do NOT invoke /farast accept: it auto-merges and this Work Item explicitly forbids merge/deployment. Leave PR #781 open, non-draft, mergeable for human/owner review."
     }
   },
   "inbox_scheduler": {
