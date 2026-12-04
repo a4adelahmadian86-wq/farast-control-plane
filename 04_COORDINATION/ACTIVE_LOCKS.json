@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5755,
+  "revision": 5756,
   "next_fencing_token": 252,
   "locks": [
     {
@@ -14,8 +14,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
       "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T15:46:53.293Z",
-      "lease_expires_at_utc": "2026-12-04T16:16:53.293Z",
+      "heartbeat_at_utc": "2026-12-04T15:52:47.457Z",
+      "lease_expires_at_utc": "2026-12-04T16:22:47.457Z",
       "fencing_token": 250,
       "status": "ACTIVE"
     },
@@ -30,8 +30,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
       "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T15:46:53.293Z",
-      "lease_expires_at_utc": "2026-12-04T16:16:53.293Z",
+      "heartbeat_at_utc": "2026-12-04T15:52:47.457Z",
+      "lease_expires_at_utc": "2026-12-04T16:22:47.457Z",
       "fencing_token": 250,
       "status": "ACTIVE"
     },
@@ -46,8 +46,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
       "acquired_at_utc": "2026-12-04T15:39:55.051Z",
-      "heartbeat_at_utc": "2026-12-04T15:46:53.293Z",
-      "lease_expires_at_utc": "2026-12-04T16:16:53.293Z",
+      "heartbeat_at_utc": "2026-12-04T15:52:47.457Z",
+      "lease_expires_at_utc": "2026-12-04T16:22:47.457Z",
       "fencing_token": 250,
       "status": "ACTIVE"
     },
@@ -22308,6 +22308,18 @@
       "hard_gate_ready": true,
       "hard_gate_blockers": [],
       "at_utc": "2026-12-04T15:51:51.183Z"
+    },
+    {
+      "event": "HEARTBEAT",
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-2b973395dc16471e8ddaadf2b609dab5",
+      "run_id": "RUN-EDITOR-KERNEL-POSITION-20261204-01",
+      "fencing_token": 250,
+      "branch": "work/GH-150-RUN-EDITOR-KERNEL-POSITION-20261204-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "lease_expires_at_utc": "2026-12-04T16:22:47.457Z",
+      "at_utc": "2026-12-04T15:52:47.457Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -46526,6 +46538,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-04T15:52:38.791Z"
+    },
+    "7416392546": {
+      "response": "Lease تمدید شد تا 2026-12-04T16:22:47.457Z UTC؛ fencing_token=250.",
+      "response_posted": false,
+      "issue_number": 150,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-04T15:52:47.457Z"
     }
   },
   "work_items": {
