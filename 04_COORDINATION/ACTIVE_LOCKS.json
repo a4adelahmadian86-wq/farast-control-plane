@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5880,
+  "revision": 5881,
   "next_fencing_token": 253,
   "locks": [],
   "history": [
@@ -47476,7 +47476,7 @@
     },
     "7416548889": {
       "response": "فرمان رد شد: actor/chat/run/token با lease فعال تطبیق ندارد؛ هیچ تغییری انجام نشد.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 11,
       "actor": "a4adelahmadian86-wq",
       "command": "release",
