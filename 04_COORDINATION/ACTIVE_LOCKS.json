@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5887,
+  "revision": 5888,
   "next_fencing_token": 254,
   "locks": [],
   "history": [
@@ -47530,6 +47530,15 @@
       "command": "claim",
       "next_status": null,
       "at_utc": "2026-12-05T10:13:08.785Z"
+    },
+    "7436287195": {
+      "response": "وظیفه به ready بازگشت؛ گیت‌های سخت پاس شده‌اند و برای شروع دوباره claim لازم است.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "reopen",
+      "next_status": "ready",
+      "at_utc": "2026-12-05T10:13:32.416Z"
     }
   },
   "work_items": {
@@ -61103,7 +61112,7 @@
         "EXP-15",
         "EXP-22"
       ],
-      "status": "REVIEW_REQUIRED",
+      "status": "READY",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:knowledge-bundle-publication",
