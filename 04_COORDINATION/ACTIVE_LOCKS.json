@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5888,
+  "revision": 5889,
   "next_fencing_token": 254,
   "locks": [],
   "history": [
@@ -47533,7 +47533,7 @@
     },
     "7436287195": {
       "response": "وظیفه به ready بازگشت؛ گیت‌های سخت پاس شده‌اند و برای شروع دوباره claim لازم است.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 152,
       "actor": "a4adelahmadian86-wq",
       "command": "reopen",
