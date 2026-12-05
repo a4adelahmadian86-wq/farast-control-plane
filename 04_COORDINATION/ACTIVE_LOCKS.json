@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5895,
+  "revision": 5896,
   "next_fencing_token": 255,
   "locks": [
     {
@@ -14,8 +14,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -30,8 +30,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -46,8 +46,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -62,8 +62,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -78,8 +78,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -94,8 +94,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -110,8 +110,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -126,8 +126,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -142,8 +142,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -158,8 +158,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -174,8 +174,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -190,8 +190,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -206,8 +206,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -222,8 +222,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -238,8 +238,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -254,8 +254,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -270,8 +270,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     },
@@ -286,8 +286,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
       "acquired_at_utc": "2026-12-05T10:14:23.640Z",
-      "heartbeat_at_utc": "2026-12-05T10:14:23.640Z",
-      "lease_expires_at_utc": "2026-12-05T10:44:23.640Z",
+      "heartbeat_at_utc": "2026-12-05T10:15:51.893Z",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
       "fencing_token": 254,
       "status": "ACTIVE"
     }
@@ -23095,6 +23095,18 @@
       "previous_run_id": "RUN-ARVAN-KB-MYSQL-2CONN-20261204-01",
       "fencing_token": 254,
       "at_utc": "2026-12-05T10:14:23.640Z"
+    },
+    {
+      "event": "HEARTBEAT",
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-arvan-kb-20261204-01",
+      "run_id": "RUN-ARVAN-KB-REVIEWFIX-20261205-01",
+      "fencing_token": 254,
+      "branch": "work/GH-152-RUN-ARVAN-KB-REVIEWFIX-20261205-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "lease_expires_at_utc": "2026-12-05T10:45:51.893Z",
+      "at_utc": "2026-12-05T10:15:51.893Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -47889,6 +47901,15 @@
       "command": "status",
       "next_status": null,
       "at_utc": "2026-12-05T10:15:32.801Z"
+    },
+    "7436315224": {
+      "response": "Lease تمدید شد تا 2026-12-05T10:45:51.893Z UTC؛ fencing_token=254.",
+      "response_posted": false,
+      "issue_number": 152,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-05T10:15:51.894Z"
     }
   },
   "work_items": {
