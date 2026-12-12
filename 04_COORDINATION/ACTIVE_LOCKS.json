@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5996,
+  "revision": 5997,
   "next_fencing_token": 258,
   "locks": [
     {
@@ -48457,6 +48457,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T11:29:12.890Z"
+    },
+    "7650761097": {
+      "response": "STEP ثبت شد: S0_BASELINE; EXECUTION_PROGRESS=14.28%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=1/7.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-12T11:29:35.300Z"
     }
   },
   "work_items": {
@@ -62556,7 +62565,7 @@
         "EXP-22",
         "EXP-23"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:reader-discussion-navigation",
@@ -62587,7 +62596,14 @@
           "weight": 1,
           "expected_output": "Baseline evidence manifest for the guest-visible discussion list, absent guest compose form, current script guard, and non-overlapping two-file change scope.",
           "evidence_requirement": "Exact main SHA 452ecf8fd08d662fd8f4b8841df83a98a9dcb3f3; blob SHAs for public/js/farast-reader-discussions.js and resources/views/shared/reader-discussions.blade.php; current open Reader PR changed-file lists.",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/154#issuecomment-7650755169"
+          ],
+          "validated_at_utc": "2026-12-12T11:29:35.299Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S1_ROOT_CAUSE",
