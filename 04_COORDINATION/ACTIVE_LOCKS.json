@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6069,
+  "revision": 6070,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49237,7 +49237,7 @@
     },
     "7654388897": {
       "response": "STEP ثبت شد: S4_AUTH_REGRESSION; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; verified_steps=6/7.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 154,
       "actor": "a4adelahmadian86-wq",
       "command": "step",
