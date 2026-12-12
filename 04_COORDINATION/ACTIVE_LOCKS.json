@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6076,
+  "revision": 6077,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -65418,8 +65418,8 @@
       },
       "154": {
         "reason": "unknown_criterion_id",
-        "count": 4,
-        "last_seen_at_utc": "2026-12-12T15:41:55.255Z"
+        "count": 5,
+        "last_seen_at_utc": "2026-12-12T15:43:47.501Z"
       }
     }
   },
