@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6070,
+  "revision": 6071,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49243,6 +49243,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-12T15:32:18.936Z"
+    },
+    "7654390194": {
+      "response": "STEP ثبت شد: S5_SECURITY_SCOPE; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; verified_steps=6/7.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-12T15:36:19.172Z"
     }
   },
   "work_items": {
