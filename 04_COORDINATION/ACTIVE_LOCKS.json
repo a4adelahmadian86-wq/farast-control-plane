@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6134,
+  "revision": 6135,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49780,6 +49780,15 @@
       "command": "checkpoint",
       "next_status": null,
       "at_utc": "2026-12-12T16:46:39.048Z"
+    },
+    "7654942811": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-GUEST-DISCUSSION-NAV-001; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; next_action=Continue on PR #866 branch work/GH-154-RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03 at merge-synced head 1f9101f75b8067d4d6c324c82fcf5b12ce4eba1c (current main parent 3153a758ea82653d576b92bd3f333b20ba8f0c7b). Wait for exact-head GitHub Actions; confirm reader-browser-regression and all required checks; complete S6 and hand off PR #866 without merging. After this Work Item, request a separate authorized task to add the new guest spec to the Reader CI command and handle the discussion script cache-version in Blade.; remaining_steps=S6_EXACT_HEAD_HANDOFF.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-12-12T16:46:48.572Z"
     }
   },
   "work_items": {
@@ -65817,7 +65826,7 @@
       "work_item_id": "WI-READER-GUEST-DISCUSSION-NAV-001",
       "run_id": "RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03",
       "checkpoint_version": 1,
-      "created_at_utc": "2026-12-12T16:46:39.047Z",
+      "created_at_utc": "2026-12-12T16:46:48.572Z",
       "last_verified_step_id": "S5_SECURITY_SCOPE",
       "current_step_id": "S6_EXACT_HEAD_HANDOFF",
       "completed_step_ids": [
@@ -65858,7 +65867,7 @@
         "fencing_token": 261,
         "lease_expires_at_utc": "2026-12-12T17:14:17.796Z"
       },
-      "next_action": "Continue on PR #866 at head 1f9101f75b8067d4d6c324c82fcf5b12ce4eba1c. This head merges current main 3153a758ea82653d576b92bd3f333b20ba8f0c7b; direct compare current main to head shows only the two Reader Work Item files, while PR's original base snapshot lists three inherited wallet files unchanged from main. The Reader source blobs are identical to the locally smoke-tested head 1f63dc0a5b9bb8601b9af5136d784e2cbece74b4. Wait for exact-head FARAST CI and Reader browser regression; confirm Phase 3/4 and all required checks; complete S6 and hand off PR #866 without merging. After this Work Item, request a separate authorized task to add the new guest spec to the dedicated Reader CI command and handle the discussion script cache-version in Blade."
+      "next_action": "Continue on PR #866 branch work/GH-154-RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03 at merge-synced head 1f9101f75b8067d4d6c324c82fcf5b12ce4eba1c (current main parent 3153a758ea82653d576b92bd3f333b20ba8f0c7b). Wait for exact-head GitHub Actions; confirm reader-browser-regression and all required checks; complete S6 and hand off PR #866 without merging. After this Work Item, request a separate authorized task to add the new guest spec to the Reader CI command and handle the discussion script cache-version in Blade."
     }
   },
   "inbox_scheduler": {
