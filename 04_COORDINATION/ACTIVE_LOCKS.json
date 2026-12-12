@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6167,
+  "revision": 6168,
   "next_fencing_token": 264,
   "locks": [
     {
@@ -50101,7 +50101,7 @@
     },
     "7656216315": {
       "response": "CLAIM GRANTED. TASK=GH-155; WORK_ITEM_ID=WI-READER-SAMPLE-PAGE-MAPPER-001; verified_steps=; remaining_steps=S0_BASELINE,S1_CONTRACT,S2_IMPLEMENT,S3_UNIT_REGRESSION,S4_CONTRACT_REVIEW,S5_EXACT_HEAD_HANDOFF; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=chat-reader-integration-20261212-01; run=RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01; resource_keys=file:app/Services/ReaderSamplePageMapper.php,file:tests/Unit/ReaderSamplePageMapperTest.php,module:reader-sample-page-mapping; target_repository=a4adelahmadian86-wq/non; write_policy=WRITE_ALLOWED; branch=work/GH-155-RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01; previous_run=none; fencing_token=263; lease_expires=2026-12-12T17:41:10.646Z. این Work Item با سیاست WRITE_ALLOWED است؛ branch را فقط در target_repository ثبت‌شده بساز و قبل از هر write heartbeat/token را دوباره تأیید کن. اگر previous_branch وجود دارد، branch جدید را از آخرین commit تأییدشده آن بساز و branch قبلی را تغییر نده.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 155,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
