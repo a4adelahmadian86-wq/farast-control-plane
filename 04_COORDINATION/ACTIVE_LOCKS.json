@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6056,
+  "revision": 6057,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49120,6 +49120,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T15:27:28.422Z"
+    },
+    "7654305233": {
+      "response": "STEP ثبت شد: S3_GUEST_REGRESSION; EXECUTION_PROGRESS=71.42%; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; verified_steps=5/7.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-12T15:28:01.525Z"
     }
   },
   "work_items": {
@@ -63219,7 +63228,7 @@
         "EXP-22",
         "EXP-23"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:reader-discussion-navigation",
@@ -63298,7 +63307,14 @@
           "weight": 1,
           "expected_output": "A new browser test that fails on the current early-return behavior and passes after the fix.",
           "evidence_requirement": "New test path tests/browser/reader-guest-discussion-navigation.spec.js and exact Playwright output tied to the task branch head.",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/866#issuecomment-7654299222"
+          ],
+          "validated_at_utc": "2026-12-12T15:28:01.524Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S4_AUTH_REGRESSION",
