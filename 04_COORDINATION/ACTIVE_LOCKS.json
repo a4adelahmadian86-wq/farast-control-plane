@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6000,
+  "revision": 6001,
   "next_fencing_token": 258,
   "locks": [
     {
@@ -48487,6 +48487,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T11:29:59.670Z"
+    },
+    "7650771626": {
+      "response": "STEP ثبت شد: S1_ROOT_CAUSE; EXECUTION_PROGRESS=28.57%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=2/7.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-12T11:31:19.132Z"
     }
   },
   "work_items": {
@@ -62633,7 +62642,14 @@
           "weight": 1,
           "expected_output": "A source-backed control-flow map showing which code requires the compose form and which code must work for all readers.",
           "evidence_requirement": "Exact source lines and behavior comparison for guest versus authenticated markup; no assumption about backend permissions.",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/d15ec5da64925a5253f677b8fe1cd6968ef0aa72/public/js/farast-reader-discussions.js"
+          ],
+          "validated_at_utc": "2026-12-12T11:31:19.131Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S2_IMPLEMENT",
