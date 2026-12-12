@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6010,
+  "revision": 6011,
   "next_fencing_token": 258,
   "locks": [
     {
@@ -14,8 +14,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
       "acquired_at_utc": "2026-12-12T11:21:37.806Z",
-      "heartbeat_at_utc": "2026-12-12T11:34:47.555Z",
-      "lease_expires_at_utc": "2026-12-12T12:04:47.555Z",
+      "heartbeat_at_utc": "2026-12-12T11:37:40.562Z",
+      "lease_expires_at_utc": "2026-12-12T12:07:40.562Z",
       "fencing_token": 257,
       "status": "ACTIVE"
     },
@@ -30,8 +30,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
       "acquired_at_utc": "2026-12-12T11:21:37.806Z",
-      "heartbeat_at_utc": "2026-12-12T11:34:47.555Z",
-      "lease_expires_at_utc": "2026-12-12T12:04:47.555Z",
+      "heartbeat_at_utc": "2026-12-12T11:37:40.562Z",
+      "lease_expires_at_utc": "2026-12-12T12:07:40.562Z",
       "fencing_token": 257,
       "status": "ACTIVE"
     },
@@ -46,8 +46,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
       "acquired_at_utc": "2026-12-12T11:21:37.806Z",
-      "heartbeat_at_utc": "2026-12-12T11:34:47.555Z",
-      "lease_expires_at_utc": "2026-12-12T12:04:47.555Z",
+      "heartbeat_at_utc": "2026-12-12T11:37:40.562Z",
+      "lease_expires_at_utc": "2026-12-12T12:07:40.562Z",
       "fencing_token": 257,
       "status": "ACTIVE"
     }
@@ -23330,6 +23330,18 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-12-12T12:04:47.555Z",
       "at_utc": "2026-12-12T11:34:47.555Z"
+    },
+    {
+      "event": "HEARTBEAT",
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "run_id": "RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "fencing_token": 257,
+      "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "lease_expires_at_utc": "2026-12-12T12:07:40.562Z",
+      "at_utc": "2026-12-12T11:37:40.562Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -48556,6 +48568,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-12T11:36:01.951Z"
+    },
+    "7650866615": {
+      "response": "Lease تمدید شد تا 2026-12-12T12:07:40.562Z UTC؛ fencing_token=257.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-12T11:37:40.562Z"
     }
   },
   "work_items": {
