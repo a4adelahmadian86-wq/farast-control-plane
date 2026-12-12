@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5974,
+  "revision": 5975,
   "next_fencing_token": 257,
   "locks": [
     {
@@ -48193,7 +48193,7 @@
     },
     "7650530802": {
       "response": "وضعیت: LOCKED؛ مالک @a4adelahmadian86-wq؛ chat=chat-reader-integration-20261212-01؛ run=RUN-READER-INTEGRATION-AUDIT-20261212-01؛ token=256؛ expiry=2026-12-12T11:43:45.989Z",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 11,
       "actor": "a4adelahmadian86-wq",
       "command": "status",
