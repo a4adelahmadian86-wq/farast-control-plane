@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6082,
+  "revision": 6083,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49282,6 +49282,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T15:49:07.075Z"
+    },
+    "7654410982": {
+      "response": "معیار پذیرش ثبت شد: AC_GUEST_ANCHOR_NAV; ACCEPTANCE_PROGRESS=50%; OVERALL_COMPLETION=50%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-12T15:49:16.765Z"
     }
   },
   "work_items": {
@@ -63517,7 +63526,15 @@
           "title": "A guest reader without #reader-discussion-form can use every public data-reader-jump control to navigate to the correct Reader section/page and select/scroll to its anchored quote.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Passing Playwright regression against guest markup with no compose form, including cross-section navigation and exact quote selection."
+          "evidence_requirement": "Passing Playwright regression against guest markup with no compose form, including cross-section navigation and exact quote selection.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/866#issuecomment-7654299222",
+            "https://github.com/a4adelahmadian86-wq/non/blob/ad0fdceb7b93c0114a8e01033b40e12c30161884/tests/browser/reader-guest-discussion-navigation.spec.js"
+          ],
+          "validated_at_utc": "2026-12-12T15:49:16.764Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_AUTH_COMPOSE_PRESERVED",
