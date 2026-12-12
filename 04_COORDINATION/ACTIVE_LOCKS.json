@@ -1,8 +1,57 @@
 {
   "schema_version": "1.0",
-  "revision": 5986,
-  "next_fencing_token": 257,
-  "locks": [],
+  "revision": 5987,
+  "next_fencing_token": 258,
+  "locks": [
+    {
+      "resource_key": "file:public/js/farast-reader-discussions.js",
+      "issue_number": 154,
+      "task_id": "GH-154",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "chat-reader-integration-20261212-01",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "run_id": "RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "acquired_at_utc": "2026-12-12T11:21:37.806Z",
+      "heartbeat_at_utc": "2026-12-12T11:21:37.806Z",
+      "lease_expires_at_utc": "2026-12-12T11:51:37.806Z",
+      "fencing_token": 257,
+      "status": "ACTIVE"
+    },
+    {
+      "resource_key": "file:tests/browser/reader-guest-discussion-navigation.spec.js",
+      "issue_number": 154,
+      "task_id": "GH-154",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "chat-reader-integration-20261212-01",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "run_id": "RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "acquired_at_utc": "2026-12-12T11:21:37.806Z",
+      "heartbeat_at_utc": "2026-12-12T11:21:37.806Z",
+      "lease_expires_at_utc": "2026-12-12T11:51:37.806Z",
+      "fencing_token": 257,
+      "status": "ACTIVE"
+    },
+    {
+      "resource_key": "module:reader-discussion-navigation",
+      "issue_number": 154,
+      "task_id": "GH-154",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "chat-reader-integration-20261212-01",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "run_id": "RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "acquired_at_utc": "2026-12-12T11:21:37.806Z",
+      "heartbeat_at_utc": "2026-12-12T11:21:37.806Z",
+      "lease_expires_at_utc": "2026-12-12T11:51:37.806Z",
+      "fencing_token": 257,
+      "status": "ACTIVE"
+    }
+  ],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -23178,6 +23227,25 @@
       "branch": null,
       "target_repository": "a4adelahmadian86-wq/farast-control-plane",
       "at_utc": "2026-12-12T11:20:51.592Z"
+    },
+    {
+      "event": "ACQUIRED",
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "run_id": "RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "resource_keys": [
+        "file:public/js/farast-reader-discussions.js",
+        "file:tests/browser/reader-guest-discussion-navigation.spec.js",
+        "module:reader-discussion-navigation"
+      ],
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01",
+      "previous_branch": null,
+      "previous_target_repository": null,
+      "previous_run_id": null,
+      "fencing_token": 257,
+      "at_utc": "2026-12-12T11:21:37.806Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -48296,6 +48364,15 @@
       "command": "release",
       "next_status": "ready",
       "at_utc": "2026-12-12T11:20:51.592Z"
+    },
+    "7650648499": {
+      "response": "CLAIM GRANTED. TASK=GH-154; WORK_ITEM_ID=WI-READER-GUEST-DISCUSSION-NAV-001; verified_steps=; remaining_steps=S0_BASELINE,S1_ROOT_CAUSE,S2_IMPLEMENT,S3_GUEST_REGRESSION,S4_AUTH_REGRESSION,S5_SECURITY_SCOPE,S6_EXACT_HEAD_HANDOFF; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=chat-reader-integration-20261212-01; run=RUN-READER-GUEST-DISCUSSION-20261212-01; resource_keys=file:public/js/farast-reader-discussions.js,file:tests/browser/reader-guest-discussion-navigation.spec.js,module:reader-discussion-navigation; target_repository=a4adelahmadian86-wq/non; write_policy=WRITE_ALLOWED; branch=work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01; previous_run=none; fencing_token=257; lease_expires=2026-12-12T11:51:37.806Z. این Work Item با سیاست WRITE_ALLOWED است؛ branch را فقط در target_repository ثبت‌شده بساز و قبل از هر write heartbeat/token را دوباره تأیید کن. اگر previous_branch وجود دارد، branch جدید را از آخرین commit تأییدشده آن بساز و branch قبلی را تغییر نده.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "claim",
+      "next_status": "locked",
+      "at_utc": "2026-12-12T11:21:37.908Z"
     }
   },
   "work_items": {
@@ -62395,7 +62472,7 @@
         "EXP-22",
         "EXP-23"
       ],
-      "status": "READY",
+      "status": "CLAIMED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:reader-discussion-navigation",
