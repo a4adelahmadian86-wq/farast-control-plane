@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6068,
+  "revision": 6069,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49234,6 +49234,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T15:32:09.064Z"
+    },
+    "7654388897": {
+      "response": "STEP ثبت شد: S4_AUTH_REGRESSION; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; verified_steps=6/7.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-12T15:32:18.936Z"
     }
   },
   "work_items": {
@@ -63428,7 +63437,14 @@
           "weight": 1,
           "expected_output": "Regression coverage or verified existing test evidence for the authenticated compose flow, including no loss of anchored discussion behavior.",
           "evidence_requirement": "Existing reader-experience anchored discussion test plus new test assertions or focused browser output; exact test names and SHA.",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/866#issuecomment-7654332622"
+          ],
+          "validated_at_utc": "2026-12-12T15:32:18.935Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S5_SECURITY_SCOPE",
