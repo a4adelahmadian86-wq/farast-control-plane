@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6158,
+  "revision": 6159,
   "next_fencing_token": 263,
   "locks": [
     {
@@ -14,8 +14,8 @@
       "target_repository": "a4adelahmadian86-wq/farast-control-plane",
       "branch": null,
       "acquired_at_utc": "2026-12-12T17:04:56.883Z",
-      "heartbeat_at_utc": "2026-12-12T17:04:56.883Z",
-      "lease_expires_at_utc": "2026-12-12T17:34:56.883Z",
+      "heartbeat_at_utc": "2026-12-12T17:06:41.757Z",
+      "lease_expires_at_utc": "2026-12-12T17:36:41.757Z",
       "fencing_token": 262,
       "status": "ACTIVE"
     }
@@ -24100,6 +24100,18 @@
       "previous_run_id": null,
       "fencing_token": 262,
       "at_utc": "2026-12-12T17:04:56.883Z"
+    },
+    {
+      "event": "HEARTBEAT",
+      "issue_number": 11,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "run_id": "RUN-READER-SAMPLE-MAPPING-ALLOC-20261212-01",
+      "fencing_token": 262,
+      "branch": null,
+      "target_repository": "a4adelahmadian86-wq/farast-control-plane",
+      "lease_expires_at_utc": "2026-12-12T17:36:41.757Z",
+      "at_utc": "2026-12-12T17:06:41.757Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -49956,6 +49968,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-12-12T17:04:56.888Z"
+    },
+    "7656142544": {
+      "response": "Lease تمدید شد تا 2026-12-12T17:36:41.757Z UTC؛ fencing_token=262.",
+      "response_posted": false,
+      "issue_number": 11,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-12T17:06:41.757Z"
     }
   },
   "work_items": {
