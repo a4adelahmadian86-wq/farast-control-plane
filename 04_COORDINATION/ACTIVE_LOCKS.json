@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6078,
+  "revision": 6079,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49252,6 +49252,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-12T15:36:19.172Z"
+    },
+    "7654391442": {
+      "response": "معیار پذیرش ثبت شد: AC_NO_AUTH_BYPASS; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-12T15:48:56.177Z"
     }
   },
   "work_items": {
@@ -63504,9 +63513,10 @@
           "evidence_requirement": "Guest DOM assertions and exact changed-file manifest limited to the declared JavaScript and new test file.",
           "validation_status": "PASS",
           "evidence_refs": [
-            "https://github.com/a4adelahmadian86-wq/non/pull/854/files"
+            "https://github.com/a4adelahmadian86-wq/non/pull/866#issuecomment-7654299222",
+            "https://github.com/a4adelahmadian86-wq/non/blob/ad0fdceb7b93c0114a8e01033b40e12c30161884/tests/browser/reader-guest-discussion-navigation.spec.js"
           ],
-          "validated_at_utc": "2026-12-12T11:39:46.852Z",
+          "validated_at_utc": "2026-12-12T15:48:56.176Z",
           "validated_by": "a4adelahmadian86-wq",
           "validation_note": ""
         },
