@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6026,
+  "revision": 6027,
   "next_fencing_token": 260,
   "locks": [
     {
@@ -48756,7 +48756,7 @@
     },
     "7651908572": {
       "response": "CLAIM GRANTED. TASK=GH-154; WORK_ITEM_ID=WI-READER-GUEST-DISCUSSION-NAV-001; verified_steps=S0_BASELINE,S1_ROOT_CAUSE,S2_IMPLEMENT,S5_SECURITY_SCOPE; remaining_steps=S3_GUEST_REGRESSION,S4_AUTH_REGRESSION,S6_EXACT_HEAD_HANDOFF; EXECUTION_PROGRESS=57.14%; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; actor=@a4adelahmadian86-wq; chat=chat-reader-integration-20261212-01; run=RUN-READER-GUEST-DISCUSSION-RESUME-20261212-02; resource_keys=file:public/js/farast-reader-discussions.js,file:tests/browser/reader-guest-discussion-navigation.spec.js,module:reader-discussion-navigation; target_repository=a4adelahmadian86-wq/non; write_policy=WRITE_ALLOWED; branch=work/GH-154-RUN-READER-GUEST-DISCUSSION-RESUME-20261212-02; previous_run=RUN-READER-GUEST-DISCUSSION-20261212-01; previous_target_repository=a4adelahmadian86-wq/non; previous_branch=work/GH-154-RUN-READER-GUEST-DISCUSSION-20261212-01; fencing_token=259; lease_expires=2026-12-12T13:24:59.324Z. این Work Item با سیاست WRITE_ALLOWED است؛ branch را فقط در target_repository ثبت‌شده بساز و قبل از هر write heartbeat/token را دوباره تأیید کن. اگر previous_branch وجود دارد، branch جدید را از آخرین commit تأییدشده آن بساز و branch قبلی را تغییر نده.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 154,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
