@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6008,
+  "revision": 6009,
   "next_fencing_token": 258,
   "locks": [
     {
@@ -48547,6 +48547,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T11:34:47.555Z"
+    },
+    "7650836006": {
+      "response": "STEP ثبت شد: S5_SECURITY_SCOPE; EXECUTION_PROGRESS=57.14%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=4/7.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-12T11:36:01.951Z"
     }
   },
   "work_items": {
@@ -62743,7 +62752,14 @@
           "weight": 1,
           "expected_output": "A scope/security compatibility record confirming guest navigation only and authenticated posting unchanged.",
           "evidence_requirement": "Exact branch diff and changed-file manifest; no changes outside the two declared files.",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/854/files"
+          ],
+          "validated_at_utc": "2026-12-12T11:36:01.950Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S6_EXACT_HEAD_HANDOFF",
