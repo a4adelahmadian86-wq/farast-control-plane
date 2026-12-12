@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6161,
+  "revision": 6162,
   "next_fencing_token": 263,
   "locks": [
     {
@@ -24119,6 +24119,29 @@
       "work_item_id": null,
       "reason": "Invalid Work item specification JSON in Issue #155: explicit owner approval statement is missing",
       "at_utc": "2026-12-12T17:08:23.006Z"
+    },
+    {
+      "event": "WORK_ITEM_ALLOCATED",
+      "issue_number": 155,
+      "work_item_id": "WI-READER-SAMPLE-PAGE-MAPPER-001",
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-reader-integration-20261212-01",
+        "run_id": "RUN-READER-SAMPLE-MAPPING-ALLOC-20261212-01",
+        "fencing_token": 262,
+        "branch": null,
+        "allocated_at_utc": "2026-12-12T17:07:52.686Z"
+      },
+      "at_utc": "2026-12-12T17:09:16.148Z"
+    },
+    {
+      "event": "DEPENDENCY_AUTO_UNBLOCKED",
+      "issue_number": 155,
+      "work_item_id": "WI-READER-SAMPLE-PAGE-MAPPER-001",
+      "preserved_steps": 0,
+      "at_utc": "2026-12-12T17:09:16.150Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -64303,6 +64326,166 @@
         "allocated_at_utc": "2026-12-12T11:09:03Z"
       },
       "next_action": "After the coordinator validates allocation provenance and marks this Issue agent:ready, release the allocator; claim this Work Item with a fresh RUN_ID; create its dedicated work/GH-ISSUE-RUN branch from the exact current NON main SHA; implement only the declared two files; run exact-head browser tests; open a PR without merging."
+    },
+    "155": {
+      "schema_version": "1.0",
+      "work_item_id": "WI-READER-SAMPLE-PAGE-MAPPER-001",
+      "title": "Build deterministic source-to-sample page mapping for Reader",
+      "description": "Create a small, pure Reader service that maps original source PDF page numbers to their one-based positions in the persisted AI-selected sample PDF page order. This is a prerequisite building block for the separately scoped guest discussion visibility and navigation integration; it does not change rendering, controller queries, Blade output, entitlements, or access policy.",
+      "parent_goal_ids": [
+        "G-02",
+        "G-08"
+      ],
+      "parent_exp_ids": [
+        "EXP-22",
+        "EXP-23"
+      ],
+      "status": "READY",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "resource_keys": [
+        "module:reader-sample-page-mapping",
+        "file:app/Services/ReaderSamplePageMapper.php",
+        "file:tests/Unit/ReaderSamplePageMapperTest.php"
+      ],
+      "dependencies": [],
+      "effort_estimate_minutes": 25,
+      "effort_rationale": "A conflict-free pure mapping primitive and focused unit tests. Integration points StoreController.php, reader-discussions.blade.php and StoreReaderAccessTest.php are intentionally excluded while open teammate PRs own those files.",
+      "depth_profile": {
+        "profile_version": "2.0.0",
+        "min_substantive_steps": 6,
+        "min_acceptance_criteria": 4,
+        "min_deliverables": 3,
+        "target_effort_minutes": 25
+      },
+      "weighting": {
+        "version": "1.0"
+      },
+      "acceptance_weighting": {
+        "version": "1.0"
+      },
+      "steps": [
+        {
+          "step_id": "S0_BASELINE",
+          "title": "Freeze exact NON main and verify sample-page metadata provenance, ordering semantics, and all open Reader PR file overlaps.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A source-backed contract showing that sample_page_numbers is the exact ordered source-page list returned by build_pdf_sample and persisted with the sample artifact.",
+          "evidence_requirement": "Current main SHA, exact file/blob refs for product-supervisor main.py, file_pipeline.py, ProcessProductDocument.php, and open PR changed-file manifest.",
+          "estimate_minutes": 3
+        },
+        {
+          "step_id": "S1_CONTRACT",
+          "title": "Define the pure mapping contract for valid positive integer source pages, stable first-occurrence ordering, duplicate handling, and missing-page behavior.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Documented method signatures and explicit one-based source-to-sample mapping semantics.",
+          "evidence_requirement": "Source-backed mapping examples including [4,2] => source page 4 maps to sample page 1 and source page 2 maps to sample page 2.",
+          "estimate_minutes": 3
+        },
+        {
+          "step_id": "S2_IMPLEMENT",
+          "title": "Implement ReaderSamplePageMapper as a pure service with no database, storage, PDF, network, or entitlement dependencies.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A deterministic normalizer and source-page-to-sample-page mapper preserving selected page order.",
+          "evidence_requirement": "Exact diff and read-back blob SHA for app/Services/ReaderSamplePageMapper.php.",
+          "estimate_minutes": 5
+        },
+        {
+          "step_id": "S3_UNIT_REGRESSION",
+          "title": "Add unit tests for sparse and reordered pages, duplicate entries, invalid/non-positive values, empty selections, and unselected source pages.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Focused regression coverage proving exact one-based mapping and safe null behavior for pages absent from the sample.",
+          "evidence_requirement": "Exact test names and passing PHPUnit output for tests/Unit/ReaderSamplePageMapperTest.php.",
+          "estimate_minutes": 5
+        },
+        {
+          "step_id": "S4_CONTRACT_REVIEW",
+          "title": "Review the service for deterministic behavior, strict input handling, and zero access-policy or content-disclosure side effects.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A reviewed pure mapping boundary suitable for later controller integration.",
+          "evidence_requirement": "Changed-file manifest limited to the two authorized files and source inspection proving no I/O, DB, controller, view, or permission changes.",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S5_EXACT_HEAD_HANDOFF",
+          "title": "Run focused and relevant PHP checks on the exact branch head, then open a review-ready PR and checkpoint without merging.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "Review-ready implementation PR with exact-head test evidence and a precise downstream integration handoff.",
+          "evidence_requirement": "PR URL/head SHA, focused test output, PHP lint result, changed-file list, checkpoint URL, and no-merge confirmation.",
+          "estimate_minutes": 5
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "criterion_id": "AC_ORDER_PRESERVED",
+          "title": "The mapper preserves the exact selected-page order and returns one-based sample positions; for [4,2], source page 4 maps to sample page 1 and source page 2 maps to sample page 2.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Passing unit tests for sparse and reordered source pages."
+        },
+        {
+          "criterion_id": "AC_INVALID_AND_DUPLICATE_SAFE",
+          "title": "Duplicate, non-integer, boolean, zero, and negative page entries are handled deterministically without shifting valid selected-page order.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Unit tests covering duplicate and invalid selected-page entries, including stable first-occurrence behavior."
+        },
+        {
+          "criterion_id": "AC_UNSELECTED_PAGE_NULL",
+          "title": "A source page absent from the selected sample page list returns null; the mapper never guesses a nearby page or falls back to the original page number.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Unit test proving an unselected source page returns null."
+        },
+        {
+          "criterion_id": "AC_PURE_SCOPE",
+          "title": "The service is pure and isolated: it performs no file/storage/database/PDF/network/entitlement operations and changes only the two declared files.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Exact changed-file manifest, code review, and passing focused PHPUnit test."
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "D1",
+          "description": "Source-backed source-page/sample-page mapping contract",
+          "evidence_requirement": "Exact source references and explicit sparse/reordered mapping examples."
+        },
+        {
+          "deliverable_id": "D2",
+          "description": "Pure ReaderSamplePageMapper service",
+          "evidence_requirement": "Read-back blob SHA and diff for app/Services/ReaderSamplePageMapper.php."
+        },
+        {
+          "deliverable_id": "D3",
+          "description": "Focused regression tests and downstream integration handoff",
+          "evidence_requirement": "Passing PHPUnit output, exact branch/PR head, changed-file manifest, and note that StoreController/Blade integration remains a separate Work Item."
+        }
+      ],
+      "priority": 50,
+      "created_at_utc": "2026-12-12T17:07:52.686Z",
+      "write_policy": "WRITE_ALLOWED",
+      "priority_source": "DEFAULT_POLICY",
+      "owner_approval_ref": "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/155",
+      "operation_scope_version": "1.0",
+      "requested_operations": [
+        "product_implementation"
+      ],
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-reader-integration-20261212-01",
+        "run_id": "RUN-READER-SAMPLE-MAPPING-ALLOC-20261212-01",
+        "fencing_token": 262,
+        "branch": null,
+        "allocated_at_utc": "2026-12-12T17:07:52.686Z"
+      },
+      "next_action": "After coordinator validates allocation provenance and marks this Issue agent:ready, release allocator. Claim this Work Item with a fresh RUN_ID, create the dedicated product branch from the verified current NON main SHA, implement only the two declared files, run exact-head tests, and hand off an unmerged PR. Do not integrate into StoreController.php, reader-discussions.blade.php, or StoreReaderAccessTest.php while open teammate PRs own those files."
     }
   },
   "checkpoints": {
