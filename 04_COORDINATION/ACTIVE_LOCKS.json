@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6162,
+  "revision": 6163,
   "next_fencing_token": 263,
   "locks": [
     {
@@ -24142,6 +24142,17 @@
       "work_item_id": "WI-READER-SAMPLE-PAGE-MAPPER-001",
       "preserved_steps": 0,
       "at_utc": "2026-12-12T17:09:16.150Z"
+    },
+    {
+      "event": "WORK_ITEM_REFRESHED",
+      "issue_number": 155,
+      "work_item_id": "WI-READER-SAMPLE-PAGE-MAPPER-001",
+      "actor": "a4adelahmadian86-wq",
+      "preserved_steps": 0,
+      "preserved_criteria": 0,
+      "hard_gate_ready": true,
+      "hard_gate_blockers": [],
+      "at_utc": "2026-12-12T17:09:24.526Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -50007,6 +50018,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T17:06:41.757Z"
+    },
+    "7656187018": {
+      "response": "Work Item specification refreshed from Issue body; preserved_steps=0; preserved_criteria=0; hard_gates=PASS; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "refresh",
+      "next_status": "ready",
+      "at_utc": "2026-12-12T17:09:24.526Z"
     }
   },
   "work_items": {
