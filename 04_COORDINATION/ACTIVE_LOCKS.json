@@ -1,57 +1,8 @@
 {
   "schema_version": "1.0",
-  "revision": 6176,
+  "revision": 6177,
   "next_fencing_token": 264,
-  "locks": [
-    {
-      "resource_key": "file:app/Services/ReaderSamplePageMapper.php",
-      "issue_number": 155,
-      "task_id": "GH-155",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-reader-integration-20261212-01",
-      "chat_id": "chat-reader-integration-20261212-01",
-      "run_id": "RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-155-RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
-      "acquired_at_utc": "2026-12-12T17:11:10.646Z",
-      "heartbeat_at_utc": "2026-12-12T17:19:42.653Z",
-      "lease_expires_at_utc": "2026-12-12T17:49:42.653Z",
-      "fencing_token": 263,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "file:tests/Unit/ReaderSamplePageMapperTest.php",
-      "issue_number": 155,
-      "task_id": "GH-155",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-reader-integration-20261212-01",
-      "chat_id": "chat-reader-integration-20261212-01",
-      "run_id": "RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-155-RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
-      "acquired_at_utc": "2026-12-12T17:11:10.646Z",
-      "heartbeat_at_utc": "2026-12-12T17:19:42.653Z",
-      "lease_expires_at_utc": "2026-12-12T17:49:42.653Z",
-      "fencing_token": 263,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "module:reader-sample-page-mapping",
-      "issue_number": 155,
-      "task_id": "GH-155",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "chat-reader-integration-20261212-01",
-      "chat_id": "chat-reader-integration-20261212-01",
-      "run_id": "RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-155-RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
-      "acquired_at_utc": "2026-12-12T17:11:10.646Z",
-      "heartbeat_at_utc": "2026-12-12T17:19:42.653Z",
-      "lease_expires_at_utc": "2026-12-12T17:49:42.653Z",
-      "fencing_token": 263,
-      "status": "ACTIVE"
-    }
-  ],
+  "locks": [],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -24263,6 +24214,45 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-12-12T17:49:42.653Z",
       "at_utc": "2026-12-12T17:19:42.653Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 155,
+      "resource_key": "file:app/Services/ReaderSamplePageMapper.php",
+      "task_id": "GH-155",
+      "run_id": "RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
+      "fencing_token": 263,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "branch": "work/GH-155-RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-12T23:25:27.860Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 155,
+      "resource_key": "file:tests/Unit/ReaderSamplePageMapperTest.php",
+      "task_id": "GH-155",
+      "run_id": "RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
+      "fencing_token": 263,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "branch": "work/GH-155-RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-12T23:25:27.860Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 155,
+      "resource_key": "module:reader-sample-page-mapping",
+      "task_id": "GH-155",
+      "run_id": "RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
+      "fencing_token": 263,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "chat-reader-integration-20261212-01",
+      "branch": "work/GH-155-RUN-READER-SAMPLE-PAGE-MAPPER-20261212-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-12T23:25:27.860Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
