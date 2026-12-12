@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6088,
+  "revision": 6089,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49333,6 +49333,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T15:50:48.909Z"
+    },
+    "7654491640": {
+      "response": "معیار پذیرش ثبت شد: AC_AUTH_COMPOSE_PRESERVED; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-12T15:50:59.102Z"
     }
   },
   "work_items": {
@@ -63583,7 +63592,15 @@
           "title": "Authenticated readers retain selected-text capture, quote/context/page/section offsets, anchored jump-back, and existing form validation.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Passing existing anchored discussion browser test and authenticated regression assertions on exact head."
+          "evidence_requirement": "Passing existing anchored discussion browser test and authenticated regression assertions on exact head.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/866#issuecomment-7654332622",
+            "https://github.com/a4adelahmadian86-wq/non/blob/1f63dc0a5b9bb8601b9af5136d784e2cbece74b4/tests/browser/reader-guest-discussion-navigation.spec.js"
+          ],
+          "validated_at_utc": "2026-12-12T15:50:59.101Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_NO_AUTH_BYPASS",
