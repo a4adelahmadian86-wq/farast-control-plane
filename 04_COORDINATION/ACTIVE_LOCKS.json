@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6098,
+  "revision": 6099,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49426,6 +49426,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T16:02:07.592Z"
+    },
+    "7654590497": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-GUEST-DISCUSSION-NAV-001; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; next_action=Continue on PR #866 branch work/GH-154-RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03 at head 1f63dc0a5b9bb8601b9af5136d784e2cbece74b4. Wait for exact-head GitHub Actions; confirm reader-browser-regression and all required checks; refresh AC_GUEST_ANCHOR_NAV, AC_AUTH_COMPOSE_PRESERVED, and AC_NO_AUTH_BYPASS evidence against this latest head; complete S6 and hand off PR #866 without merging. After this Work Item, request a separate authorized task to add the new guest spec to the Reader CI command and handle the discussion script cache-version in Blade.; remaining_steps=S6_EXACT_HEAD_HANDOFF.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-12-12T16:02:18.860Z"
     }
   },
   "work_items": {
@@ -65458,6 +65467,53 @@
         "lease_expires_at_utc": "2026-12-04T17:08:05.390Z"
       },
       "next_action": "PR #781 is review-ready at exact head d213bf9fdfe61fe5e725553a92a3ef07a55bab38, base main 3cdb4345e878b50deddd1f56c06b8d7233613986; exact-head CI run 47374958695 is completed success (158 Playwright passed, 932 PHPUnit feature passed, 5 skipped, all relevant jobs success; voice-model-smoke skipped by policy). PR body contains scope, test evidence and rollback (revert focused PR changes; no schema rollback). After coordinator replays the pending heartbeat and this checkpoint is durably read back, release the active lease with /farast release chat=chat-2b973395dc16471e8ddaadf2b609dab5 run=RUN-EDITOR-KERNEL-POSITION-20261204-01 token=250, then issue /farast review with the same identity/token. Do NOT invoke /farast accept: it auto-merges and this Work Item explicitly forbids merge/deployment. Leave PR #781 open, non-draft, mergeable for human/owner review."
+    },
+    "154": {
+      "work_item_id": "WI-READER-GUEST-DISCUSSION-NAV-001",
+      "run_id": "RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03",
+      "checkpoint_version": 1,
+      "created_at_utc": "2026-12-12T16:02:18.859Z",
+      "last_verified_step_id": "S5_SECURITY_SCOPE",
+      "current_step_id": "S6_EXACT_HEAD_HANDOFF",
+      "completed_step_ids": [
+        "S0_BASELINE",
+        "S1_ROOT_CAUSE",
+        "S2_IMPLEMENT",
+        "S3_GUEST_REGRESSION",
+        "S4_AUTH_REGRESSION",
+        "S5_SECURITY_SCOPE"
+      ],
+      "remaining_step_ids": [
+        "S6_EXACT_HEAD_HANDOFF"
+      ],
+      "progress_percentage": 85.71,
+      "execution_progress_percentage": 85.71,
+      "acceptance_progress_percentage": 75,
+      "overall_completion_percentage": 75,
+      "progress_calculation_version": "PROGRESS_V2",
+      "required_step_counts": {
+        "pass": 6,
+        "fail": 0,
+        "blocked": 0,
+        "unknown": 0,
+        "not_run": 1
+      },
+      "acceptance_criteria_counts": {
+        "pass": 3,
+        "fail": 0,
+        "blocked": 0,
+        "unknown": 0,
+        "not_run": 1
+      },
+      "evidence_refs": [],
+      "blockers": [],
+      "owner": {
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "chat-reader-integration-20261212-01",
+        "fencing_token": 261,
+        "lease_expires_at_utc": "2026-12-12T16:32:07.592Z"
+      },
+      "next_action": "Continue on PR #866 branch work/GH-154-RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03 at head 1f63dc0a5b9bb8601b9af5136d784e2cbece74b4. Wait for exact-head GitHub Actions; confirm reader-browser-regression and all required checks; refresh AC_GUEST_ANCHOR_NAV, AC_AUTH_COMPOSE_PRESERVED, and AC_NO_AUTH_BYPASS evidence against this latest head; complete S6 and hand off PR #866 without merging. After this Work Item, request a separate authorized task to add the new guest spec to the Reader CI command and handle the discussion script cache-version in Blade."
     }
   },
   "inbox_scheduler": {
