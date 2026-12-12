@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6153,
+  "revision": 6154,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49936,7 +49936,7 @@
     },
     "7655981816": {
       "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-GUEST-DISCUSSION-NAV-001; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=50%; OVERALL_COMPLETION=50%; next_action=Do not accept or merge PR #866 yet. Await completed exact-head CI run 48997512585 and reader-browser-regression. In parallel, use the allocator after this lease is released to create a new owner-authorized Reader Work Item for guest sample-page anchor mapping and guest discussion visibility/privacy. That new scope must inspect StoreController, persisted structure_json.sample.selected_pages and Blade rendering; implement source-page-to-sample-page mapping, suppress anchors/quotes for unselected source pages for guests, preserve entitled-user full-document behavior, and add sparse/reordered page regressions. The broader Reader unified-workspace PR #839 must be rebased/reconciled against main 3153a758ea82653d576b92bd3f333b20ba8f0c7b and independently validated; do not assume it is ready or merge it. Also ensure discussion JS cache-busting is reconciled. Resume this item only when exact-head checks finish.; remaining_steps=S6_EXACT_HEAD_HANDOFF.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 154,
       "actor": "a4adelahmadian86-wq",
       "command": "checkpoint",
