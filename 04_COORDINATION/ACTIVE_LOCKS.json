@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6012,
+  "revision": 6013,
   "next_fencing_token": 258,
   "locks": [
     {
@@ -48577,6 +48577,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T11:37:40.562Z"
+    },
+    "7650876088": {
+      "response": "معیار پذیرش ثبت شد: AC_NO_AUTH_BYPASS; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-12T11:39:46.853Z"
     }
   },
   "work_items": {
@@ -62812,7 +62821,14 @@
           "title": "The change does not create a guest compose form, submit control, or unauthenticated posting path; backend authorization and routes remain unchanged.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Guest DOM assertions and exact changed-file manifest limited to the declared JavaScript and new test file."
+          "evidence_requirement": "Guest DOM assertions and exact changed-file manifest limited to the declared JavaScript and new test file.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/854/files"
+          ],
+          "validated_at_utc": "2026-12-12T11:39:46.852Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_SCOPE_AND_CI",
