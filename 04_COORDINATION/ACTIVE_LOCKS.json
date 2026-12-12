@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6150,
+  "revision": 6151,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49924,6 +49924,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T17:00:58.692Z"
+    },
+    "7655981226": {
+      "response": "معیار پذیرش ثبت شد: AC_GUEST_ANCHOR_NAV; ACCEPTANCE_PROGRESS=50%; OVERALL_COMPLETION=50%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-12T17:01:37.890Z"
     }
   },
   "work_items": {
@@ -64160,12 +64169,11 @@
           "required": true,
           "weight": 1,
           "evidence_requirement": "Passing Playwright regression against guest markup with no compose form, including cross-section navigation and exact quote selection.",
-          "validation_status": "PASS",
+          "validation_status": "BLOCKED",
           "evidence_refs": [
-            "https://github.com/a4adelahmadian86-wq/non/pull/866#issuecomment-7654299222",
-            "https://github.com/a4adelahmadian86-wq/non/blob/ad0fdceb7b93c0114a8e01033b40e12c30161884/tests/browser/reader-guest-discussion-navigation.spec.js"
+            "https://github.com/a4adelahmadian86-wq/non/pull/866"
           ],
-          "validated_at_utc": "2026-12-12T15:49:16.764Z",
+          "validated_at_utc": "2026-12-12T17:01:37.890Z",
           "validated_by": "a4adelahmadian86-wq",
           "validation_note": ""
         },
