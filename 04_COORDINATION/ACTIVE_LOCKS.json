@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6152,
+  "revision": 6153,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49933,6 +49933,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-12T17:01:37.890Z"
+    },
+    "7655981816": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-GUEST-DISCUSSION-NAV-001; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=50%; OVERALL_COMPLETION=50%; next_action=Do not accept or merge PR #866 yet. Await completed exact-head CI run 48997512585 and reader-browser-regression. In parallel, use the allocator after this lease is released to create a new owner-authorized Reader Work Item for guest sample-page anchor mapping and guest discussion visibility/privacy. That new scope must inspect StoreController, persisted structure_json.sample.selected_pages and Blade rendering; implement source-page-to-sample-page mapping, suppress anchors/quotes for unselected source pages for guests, preserve entitled-user full-document behavior, and add sparse/reordered page regressions. The broader Reader unified-workspace PR #839 must be rebased/reconciled against main 3153a758ea82653d576b92bd3f333b20ba8f0c7b and independently validated; do not assume it is ready or merge it. Also ensure discussion JS cache-busting is reconciled. Resume this item only when exact-head checks finish.; remaining_steps=S6_EXACT_HEAD_HANDOFF.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-12-12T17:01:47.297Z"
     }
   },
   "work_items": {
@@ -65969,7 +65978,7 @@
       "work_item_id": "WI-READER-GUEST-DISCUSSION-NAV-001",
       "run_id": "RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03",
       "checkpoint_version": 1,
-      "created_at_utc": "2026-12-12T16:54:36.413Z",
+      "created_at_utc": "2026-12-12T17:01:47.296Z",
       "last_verified_step_id": "S5_SECURITY_SCOPE",
       "current_step_id": "S6_EXACT_HEAD_HANDOFF",
       "completed_step_ids": [
@@ -65985,8 +65994,8 @@
       ],
       "progress_percentage": 85.71,
       "execution_progress_percentage": 85.71,
-      "acceptance_progress_percentage": 75,
-      "overall_completion_percentage": 75,
+      "acceptance_progress_percentage": 50,
+      "overall_completion_percentage": 50,
       "progress_calculation_version": "PROGRESS_V2",
       "required_step_counts": {
         "pass": 6,
@@ -65996,9 +66005,9 @@
         "not_run": 1
       },
       "acceptance_criteria_counts": {
-        "pass": 3,
+        "pass": 2,
         "fail": 0,
-        "blocked": 0,
+        "blocked": 1,
         "unknown": 0,
         "not_run": 1
       },
@@ -66008,9 +66017,9 @@
         "actor": "a4adelahmadian86-wq",
         "chat_id": "chat-reader-integration-20261212-01",
         "fencing_token": 261,
-        "lease_expires_at_utc": "2026-12-12T17:24:25.580Z"
+        "lease_expires_at_utc": "2026-12-12T17:30:58.692Z"
       },
-      "next_action": "Resume PR #866 only on branch work/GH-154-RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03, exact head ea5a8ca81475b35df5b60d4b0e92cb1f93e3a7d7, base/current main 3153a758ea82653d576b92bd3f333b20ba8f0c7b. Current source blobs: public/js/farast-reader-discussions.js ff18e7e5c0b8e75c170c812e084d4cf78cb0937a; tests/browser/reader-guest-discussion-navigation.spec.js 2d04399b066b920ae161cb52b45afdf71a89402b. Changed-file manifest is exactly those two files; branch is 24 commits ahead and 0 behind main. Exact-head Phase 3 run 48997512596 passed 1,159 tests / 6,442 assertions / 5 skipped. Exact-head FARAST CI 48997512585 and Phase 4 Agent 48997512567 remain QUEUED; its Laravel full Playwright and established Reader regression checks have not run yet. Do not mark AC_SCOPE_AND_CI or S6 PASS until exact-head jobs complete. Prior full Playwright on 1f9101f75b8067d4d6c324c82fcf5b12ce4eba1c had 162 passed / 1 failed; fixed the input assertion in ea5a8ca from toContainText to toHaveValue. Current main still references /js/farast-reader-discussions.js?v=20261109anchor3; this Work Item excludes Blade, so PR #866 alone does not solve cache invalidation. Integration audit for follow-on: PR #839 workspace is Draft, based at a142ef10 (merge of #838), 11 commits behind current main and 49 ahead; its discussion tab only offers a jump button to the lower discussion section, and study tab is a placeholder, so it is not complete unified Reader. PR #836 is based 12 commits behind and overlaps PR #167 on ProcessProductDocument.php / StoreProductDocumentPageBuilder.php. PR #218/#210/#167/#153/#222 are very stale/dirty and share reader.blade or reader JS/CSS; do not merge/cherry-pick blindly. PR #781 (Editor Position/Selection from architecture next step) is 23 commits behind current main; PR #763 is 21 behind. PR #854 is an older duplicate of this guest-navigation fix, 6 behind; PR #866 supersedes it and is current-main-based. After exact-head checks pass, refresh current evidence, complete S6, and hand off PR #866 without merge/deploy. Then resume MASTER-00 discovery; allocator #11 registry status is CLAIMED but currently has no active lock entries, so reconcile it via coordinator before creating any new Work Item. Do not claim whole Reader or Editor is integrated; a separately authorized integration task must consolidate and revalidate the stale PR portfolio while preserving existing capabilities."
+      "next_action": "Do not accept or merge PR #866 yet. Await completed exact-head CI run 48997512585 and reader-browser-regression. In parallel, use the allocator after this lease is released to create a new owner-authorized Reader Work Item for guest sample-page anchor mapping and guest discussion visibility/privacy. That new scope must inspect StoreController, persisted structure_json.sample.selected_pages and Blade rendering; implement source-page-to-sample-page mapping, suppress anchors/quotes for unselected source pages for guests, preserve entitled-user full-document behavior, and add sparse/reordered page regressions. The broader Reader unified-workspace PR #839 must be rebased/reconciled against main 3153a758ea82653d576b92bd3f333b20ba8f0c7b and independently validated; do not assume it is ready or merge it. Also ensure discussion JS cache-busting is reconciled. Resume this item only when exact-head checks finish."
     }
   },
   "inbox_scheduler": {
