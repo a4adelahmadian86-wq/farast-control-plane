@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6179,
+  "revision": 6180,
   "next_fencing_token": 264,
   "locks": [],
   "history": [
@@ -50191,7 +50191,7 @@
     },
     "7656019257": {
       "response": "فرمان رد شد: lease معتبر نیست.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 154,
       "actor": "a4adelahmadian86-wq",
       "command": "criterion",
