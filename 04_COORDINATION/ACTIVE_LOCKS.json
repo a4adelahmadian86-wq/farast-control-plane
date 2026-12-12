@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6099,
+  "revision": 6100,
   "next_fencing_token": 262,
   "locks": [
     {
@@ -49429,7 +49429,7 @@
     },
     "7654590497": {
       "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-GUEST-DISCUSSION-NAV-001; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; next_action=Continue on PR #866 branch work/GH-154-RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03 at head 1f63dc0a5b9bb8601b9af5136d784e2cbece74b4. Wait for exact-head GitHub Actions; confirm reader-browser-regression and all required checks; refresh AC_GUEST_ANCHOR_NAV, AC_AUTH_COMPOSE_PRESERVED, and AC_NO_AUTH_BYPASS evidence against this latest head; complete S6 and hand off PR #866 without merging. After this Work Item, request a separate authorized task to add the new guest spec to the Reader CI command and handle the discussion script cache-version in Blade.; remaining_steps=S6_EXACT_HEAD_HANDOFF.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 154,
       "actor": "a4adelahmadian86-wq",
       "command": "checkpoint",
