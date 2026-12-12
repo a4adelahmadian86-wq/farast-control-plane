@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5973,
+  "revision": 5974,
   "next_fencing_token": 257,
   "locks": [
     {
@@ -48190,6 +48190,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-12T11:13:45.989Z"
+    },
+    "7650530802": {
+      "response": "وضعیت: LOCKED؛ مالک @a4adelahmadian86-wq؛ chat=chat-reader-integration-20261212-01؛ run=RUN-READER-INTEGRATION-AUDIT-20261212-01؛ token=256؛ expiry=2026-12-12T11:43:45.989Z",
+      "response_posted": false,
+      "issue_number": 11,
+      "actor": "a4adelahmadian86-wq",
+      "command": "status",
+      "next_status": null,
+      "at_utc": "2026-12-12T11:13:56.602Z"
     }
   },
   "work_items": {
