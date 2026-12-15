@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6273,
+  "revision": 6274,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -51013,6 +51013,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-15T18:02:30.776Z"
+    },
+    "7744758194": {
+      "response": "معیار پذیرش ثبت شد: AC_INVALID_AND_DUPLICATE_SAFE; ACCEPTANCE_PROGRESS=50%; OVERALL_COMPLETION=50%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:02:41.174Z"
     }
   },
   "work_items": {
@@ -65487,7 +65496,14 @@
           "title": "Duplicate, non-integer, boolean, zero, and negative page entries are handled deterministically without shifting valid selected-page order.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Unit tests covering duplicate and invalid selected-page entries, including stable first-occurrence behavior."
+          "evidence_requirement": "Unit tests covering duplicate and invalid selected-page entries, including stable first-occurrence behavior.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/b8e39e10fe0814b71a503090e3cbc81c5cd74259/tests/Unit/ReaderSamplePageMapperTest.php#L20-L44"
+          ],
+          "validated_at_utc": "2026-12-15T18:02:41.174Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_UNSELECTED_PAGE_NULL",
