@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6327,
+  "revision": 6328,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51444,7 +51444,7 @@
     },
     "7746341047": {
       "response": "STEP ثبت شد: S1_MAP_PR_OWNERSHIP; EXECUTION_PROGRESS=28.57%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=2/7.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 157,
       "actor": "a4adelahmadian86-wq",
       "command": "step",
