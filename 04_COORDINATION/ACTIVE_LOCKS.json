@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6197,
+  "revision": 6198,
   "next_fencing_token": 266,
   "locks": [
     {
@@ -24336,6 +24336,13 @@
       "previous_run_id": null,
       "fencing_token": 265,
       "at_utc": "2026-12-15T07:35:33.540Z"
+    },
+    {
+      "event": "WORK_ITEM_ALLOCATION_REJECTED",
+      "issue_number": 156,
+      "work_item_id": null,
+      "reason": "Invalid Work item specification JSON in Issue #156: owner_approval_ref must exactly reference the owner-created Issue",
+      "at_utc": "2026-12-15T07:40:10.120Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
