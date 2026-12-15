@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6326,
+  "revision": 6327,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51441,6 +51441,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T18:59:21.007Z"
+    },
+    "7746341047": {
+      "response": "STEP ثبت شد: S1_MAP_PR_OWNERSHIP; EXECUTION_PROGRESS=28.57%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=2/7.",
+      "response_posted": false,
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:59:32.097Z"
     }
   },
   "work_items": {
@@ -66285,7 +66294,17 @@
           "weight": 1,
           "expected_output": "A deduplicated PR-to-Work-Item ownership matrix.",
           "evidence_requirement": "Exact PR file manifests, Issue IDs/labels and owner-approval boundaries; note unmapped PRs explicitly.",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/154",
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/155",
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/156",
+            "https://github.com/a4adelahmadian86-wq/farast-control-plane/issues/148"
+          ],
+          "validated_at_utc": "2026-12-15T18:59:32.097Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S2_VERIFY_LINEAGE",
