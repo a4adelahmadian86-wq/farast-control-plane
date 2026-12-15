@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6233,
+  "revision": 6234,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50674,6 +50674,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T07:52:16.030Z"
+    },
+    "7727743027": {
+      "response": "معیار پذیرش ثبت شد: AC_SELECTED_MAPPING; ACCEPTANCE_PROGRESS=20%; OVERALL_COMPLETION=20%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 156,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T07:52:36.567Z"
     }
   },
   "work_items": {
@@ -65305,7 +65314,14 @@
           "title": "Selected source-page anchors map to the correct sample-page positions.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Ordered/reordered selection tests."
+          "evidence_requirement": "Ordered/reordered selection tests.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/79003a655c4d6a3ffbb3179748e439d137a86afd/tests/Unit/ReaderSamplePageMapperTest.php"
+          ],
+          "validated_at_utc": "2026-12-15T07:52:36.566Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_UNSELECTED_PRIVACY",
