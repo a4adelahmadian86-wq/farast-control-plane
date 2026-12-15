@@ -1,8 +1,25 @@
 {
   "schema_version": "1.0",
-  "revision": 6318,
-  "next_fencing_token": 274,
-  "locks": [],
+  "revision": 6319,
+  "next_fencing_token": 275,
+  "locks": [
+    {
+      "resource_key": "analysis:reader-pr-integration-portfolio",
+      "issue_number": 157,
+      "task_id": "GH-157",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "09872d52fb68423b8e6267850c7785e1",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-PR-INTEGRATION-READINESS-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": null,
+      "acquired_at_utc": "2026-12-15T18:52:55.446Z",
+      "heartbeat_at_utc": "2026-12-15T18:52:55.446Z",
+      "lease_expires_at_utc": "2026-12-15T19:22:55.446Z",
+      "fencing_token": 274,
+      "status": "ACTIVE"
+    }
+  ],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -24852,6 +24869,23 @@
       "branch": null,
       "target_repository": "a4adelahmadian86-wq/farast-control-plane",
       "at_utc": "2026-12-15T18:52:10.450Z"
+    },
+    {
+      "event": "ACQUIRED",
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-PR-INTEGRATION-READINESS-20261215-01",
+      "resource_keys": [
+        "analysis:reader-pr-integration-portfolio"
+      ],
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": null,
+      "previous_branch": null,
+      "previous_target_repository": null,
+      "previous_run_id": null,
+      "fencing_token": 274,
+      "at_utc": "2026-12-15T18:52:55.446Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -51347,6 +51381,15 @@
       "command": "release",
       "next_status": "ready",
       "at_utc": "2026-12-15T18:52:10.450Z"
+    },
+    "7746160373": {
+      "response": "CLAIM GRANTED. TASK=GH-157; WORK_ITEM_ID=WI-READER-PR-INTEGRATION-READINESS-AUDIT-20261215-001; verified_steps=; remaining_steps=S0_FREEZE_BASELINE,S1_MAP_PR_OWNERSHIP,S2_VERIFY_LINEAGE,S3_AUDIT_FILE_OVERLAPS,S4_AUDIT_EXACT_HEAD_CI,S5_MAP_DEPENDENCIES,S6_HANDOFF_SEQUENCE; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=09872d52fb68423b8e6267850c7785e1; run=RUN-READER-PR-INTEGRATION-READINESS-20261215-01; resource_keys=analysis:reader-pr-integration-portfolio; target_repository=a4adelahmadian86-wq/non; write_policy=READ_ONLY; branch=none; previous_run=none; fencing_token=274; lease_expires=2026-12-15T19:22:55.446Z. این Work Item با سیاست READ_ONLY است؛ در target_repository هیچ branch، file، commit یا PR ایجاد/تغییر نده. شواهد را فقط در Issue thread یا محل مجاز control-plane ثبت کن؛ برای WRITE_REQUIRES_OWNER_APPROVAL فقط proposal ارائه بده.",
+      "response_posted": false,
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "command": "claim",
+      "next_status": "locked",
+      "at_utc": "2026-12-15T18:52:55.452Z"
     }
   },
   "work_items": {
@@ -66146,6 +66189,173 @@
       "requested_operations": [
         "product_implementation"
       ]
+    },
+    "157": {
+      "schema_version": "1.0",
+      "work_item_id": "WI-READER-PR-INTEGRATION-READINESS-AUDIT-20261215-001",
+      "title": "Audit Reader PR integration readiness and safe mainline reconciliation",
+      "description": "Read-only, evidence-backed audit of the currently open Reader pull-request portfolio against live NON main. Produce an exact-head readiness matrix, resource-overlap/dependency graph, lineage and CI evidence, and a safe integration sequence. This Work Item must not change product code, branches, PRs, CI, data, or release state.",
+      "parent_goal_ids": [
+        "G-02",
+        "G-08"
+      ],
+      "parent_exp_ids": [
+        "EXP-22",
+        "EXP-23"
+      ],
+      "status": "CLAIMED",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "resource_keys": [
+        "analysis:reader-pr-integration-portfolio"
+      ],
+      "dependencies": [],
+      "steps": [
+        {
+          "step_id": "S0_FREEZE_BASELINE",
+          "title": "Freeze live NON main SHA and capture the complete open Reader PR inventory, issue ownership and current lock snapshot.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A dated baseline with exact current main SHA and open Reader PR/head/base refs.",
+          "evidence_requirement": "GitHub read-back of main ref, all matching open PRs, linked control-plane Issues and active lock registry.",
+          "estimate_minutes": 3
+        },
+        {
+          "step_id": "S1_MAP_PR_OWNERSHIP",
+          "title": "Map every open Reader PR to its canonical Work Item, owner approval, exact files, and current work-item status.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A deduplicated PR-to-Work-Item ownership matrix.",
+          "evidence_requirement": "Exact PR file manifests, Issue IDs/labels and owner-approval boundaries; note unmapped PRs explicitly.",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S2_VERIFY_LINEAGE",
+          "title": "Compare every candidate PR head against current main and verify branch ancestry, merge-base, divergence, and missing-branch/checkpoint anomalies.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A lineage verdict for each PR, distinguishing current, stale, divergent, merged replacement, and ambiguous cases.",
+          "evidence_requirement": "GitHub Compare base/head refs with exact ahead/behind/status/base SHA/merge-base values and branch-existence read-back.",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S3_AUDIT_FILE_OVERLAPS",
+          "title": "Build a file/module overlap graph across Reader PRs and identify conflicts in shared Blade, JS, CSS, route, service, test and CI files.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A conflict graph with exclusive ownership boundaries and safe non-overlapping work areas.",
+          "evidence_requirement": "Changed-file lists for all open Reader PRs plus targeted current-main source read-back for shared integration points.",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S4_AUDIT_EXACT_HEAD_CI",
+          "title": "Audit CI/Phase 3/Phase 4/Reader Browser runs for each PR on its exact current head, separating stale runs, skipped checks and failures.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "An exact-head CI evidence matrix with failures and skipped checks clearly differentiated.",
+          "evidence_requirement": "Workflow-run head_sha equality, completed conclusions, job-level outcomes and selected failing log excerpts.",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S5_MAP_DEPENDENCIES",
+          "title": "Trace the feature dependencies among unified workspace/lazy-loaded tools, guest discussion navigation, sample-page privacy mapping, zoom/accessibility, native PDF fallback, audio, annotations and storage.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A source-backed dependency graph and explicit hard blockers, including guest sample-page disclosure risks.",
+          "evidence_requirement": "Current-main source contracts, PR diffs, linked Work Item acceptance criteria and relevant browser-test evidence.",
+          "estimate_minutes": 4
+        },
+        {
+          "step_id": "S6_HANDOFF_SEQUENCE",
+          "title": "Produce a deterministic, non-destructive integration/readiness sequence with prerequisites, exact next Work Items, rollback boundaries and no-merge verdicts.",
+          "required": true,
+          "weight": 1,
+          "expected_output": "A ranked safe integration plan that preserves teammate-owned changes and never treats stale CI as current evidence.",
+          "evidence_requirement": "Evidence-linked decision matrix, no-overlap proof for proposed next work, and explicit blockers/unknowns.",
+          "estimate_minutes": 3
+        }
+      ],
+      "weighting": {
+        "version": "1.0"
+      },
+      "acceptance_weighting": {
+        "version": "1.0"
+      },
+      "acceptance_criteria": [
+        {
+          "criterion_id": "AC_READER_PR_COVERAGE",
+          "title": "Every currently open Reader-related PR is represented exactly once with its canonical Work Item/owner scope, head/base and exact changed-file manifest.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "A complete GitHub-backed PR/Issue matrix tied to the frozen main SHA."
+        },
+        {
+          "criterion_id": "AC_LINEAGE_AND_OVERLAP_PROVEN",
+          "title": "Branch lineage, merge-base/divergence and file/module overlaps are proven from GitHub; missing or ambiguous lineage is fail-closed.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Per-PR GitHub Compare evidence and branch-existence read-back; no guessed rebase, cherry-pick or replacement ancestry."
+        },
+        {
+          "criterion_id": "AC_EXACT_HEAD_CI_MATRIX",
+          "title": "All reported CI outcomes are tied to the exact current PR head, with skipped, queued, stale and failed checks distinguished.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "Exact head SHA equality plus completed workflow/job conclusions and logs for any failure."
+        },
+        {
+          "criterion_id": "AC_SAFE_INTEGRATION_SEQUENCE",
+          "title": "The final sequence preserves owner/team boundaries, identifies hard privacy/access blockers, and proposes no merge or product write outside a separately authorized Work Item.",
+          "required": true,
+          "weight": 1,
+          "evidence_requirement": "A source-backed dependency/overlap graph, ranked actions, rollback notes and explicit no-write/no-merge statement."
+        }
+      ],
+      "deliverables": [
+        {
+          "deliverable_id": "D1_READER_PR_READINESS_MATRIX",
+          "description": "Dated PR/Work Item readiness matrix for all open Reader PRs.",
+          "evidence_requirement": "Exact GitHub PR/Issue refs, head/base SHAs, changed files, owner scopes and CI status."
+        },
+        {
+          "deliverable_id": "D2_LINEAGE_OVERLAP_DEPENDENCY_GRAPH",
+          "description": "Branch-lineage, changed-file overlap and functional dependency graph.",
+          "evidence_requirement": "GitHub Compare outputs, branch read-backs and source/test references."
+        },
+        {
+          "deliverable_id": "D3_SAFE_INTEGRATION_HANDOFF",
+          "description": "Deterministic safe integration order, blockers, rollback boundaries and next authorized action.",
+          "evidence_requirement": "A ranked evidence-linked plan that preserves teammate changes and does not infer merge readiness."
+        }
+      ],
+      "priority": 50,
+      "created_at_utc": "2026-12-15T18:50:29.000Z",
+      "ready_at_utc": "2026-12-15T18:50:29.000Z",
+      "write_policy": "READ_ONLY",
+      "priority_source": "DEFAULT_POLICY",
+      "effort_estimate_minutes": 25,
+      "effort_rationale": "A focused audit of the small but interdependent Reader PR portfolio, requiring exact-head CI, branch lineage and changed-file evidence; the output is an integration plan, not product code.",
+      "depth_profile": {
+        "profile_version": "2.0.0",
+        "min_substantive_steps": 6,
+        "min_acceptance_criteria": 4,
+        "min_deliverables": 3,
+        "target_effort_minutes": 25
+      },
+      "allocation_provenance": {
+        "allocator_work_item_id": "WI-GOAL-ALLOCATOR-001",
+        "allocator_issue_number": 11,
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "09872d52fb68423b8e6267850c7785e1",
+        "run_id": "RUN-READER-NEXT-WORK-ALLOC-20261215-02",
+        "fencing_token": 273,
+        "branch": null,
+        "allocated_at_utc": "2026-12-15T18:50:29.000Z"
+      },
+      "operation_scope_version": "1.0",
+      "requested_operations": [
+        "analysis"
+      ],
+      "next_action": "After the coordinator validates allocation provenance and marks the Issue agent:ready, claim this READ_ONLY Work Item and complete the evidence matrix in the Issue thread. Do not create a product branch or modify the NON repository."
     }
   },
   "checkpoints": {
