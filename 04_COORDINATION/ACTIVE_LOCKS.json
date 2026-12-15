@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6255,
+  "revision": 6256,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -14,8 +14,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
       "acquired_at_utc": "2026-12-15T17:58:52.482Z",
-      "heartbeat_at_utc": "2026-12-15T17:58:52.482Z",
-      "lease_expires_at_utc": "2026-12-15T18:28:52.482Z",
+      "heartbeat_at_utc": "2026-12-15T17:59:26.130Z",
+      "lease_expires_at_utc": "2026-12-15T18:29:26.130Z",
       "fencing_token": 270,
       "status": "ACTIVE"
     },
@@ -30,8 +30,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
       "acquired_at_utc": "2026-12-15T17:58:52.482Z",
-      "heartbeat_at_utc": "2026-12-15T17:58:52.482Z",
-      "lease_expires_at_utc": "2026-12-15T18:28:52.482Z",
+      "heartbeat_at_utc": "2026-12-15T17:59:26.130Z",
+      "lease_expires_at_utc": "2026-12-15T18:29:26.130Z",
       "fencing_token": 270,
       "status": "ACTIVE"
     },
@@ -46,8 +46,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
       "acquired_at_utc": "2026-12-15T17:58:52.482Z",
-      "heartbeat_at_utc": "2026-12-15T17:58:52.482Z",
-      "lease_expires_at_utc": "2026-12-15T18:28:52.482Z",
+      "heartbeat_at_utc": "2026-12-15T17:59:26.130Z",
+      "lease_expires_at_utc": "2026-12-15T18:29:26.130Z",
       "fencing_token": 270,
       "status": "ACTIVE"
     }
@@ -24692,6 +24692,18 @@
       "previous_run_id": "RUN-READER-MAP-20261215-01",
       "fencing_token": 270,
       "at_utc": "2026-12-15T17:58:52.482Z"
+    },
+    {
+      "event": "HEARTBEAT",
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "fencing_token": 270,
+      "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "lease_expires_at_utc": "2026-12-15T18:29:26.130Z",
+      "at_utc": "2026-12-15T17:59:26.130Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -50908,6 +50920,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-12-15T17:58:52.487Z"
+    },
+    "7744668846": {
+      "response": "Lease تمدید شد تا 2026-12-15T18:29:26.130Z UTC؛ fencing_token=270.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-15T17:59:26.130Z"
     }
   },
   "work_items": {
