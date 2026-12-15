@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6267,
+  "revision": 6268,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -50986,6 +50986,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T18:01:49.173Z"
+    },
+    "7744739110": {
+      "response": "STEP ثبت شد: S4_CONTRACT_REVIEW; EXECUTION_PROGRESS=83.33%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=5/6.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:01:58.860Z"
     }
   },
   "work_items": {
@@ -65414,7 +65423,14 @@
           "weight": 1,
           "expected_output": "A reviewed pure mapping boundary suitable for later controller integration.",
           "evidence_requirement": "Changed-file manifest limited to the two authorized files and source inspection proving no I/O, DB, controller, view, or permission changes.",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/888"
+          ],
+          "validated_at_utc": "2026-12-15T18:01:58.860Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S5_EXACT_HEAD_HANDOFF",
