@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6237,
+  "revision": 6238,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50692,6 +50692,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-15T07:52:46.521Z"
+    },
+    "7727744734": {
+      "response": "معیار پذیرش ثبت شد: AC_PURE_DETERMINISM; ACCEPTANCE_PROGRESS=60%; OVERALL_COMPLETION=60%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 156,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T07:52:55.130Z"
     }
   },
   "work_items": {
@@ -65351,7 +65360,14 @@
           "title": "The mapping is pure, deterministic, immutable and I/O-free.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Exact diff and tests."
+          "evidence_requirement": "Exact diff and tests.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/9b33f847097250179a49bf81439e401641ada746"
+          ],
+          "validated_at_utc": "2026-12-15T07:52:55.130Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_BACKWARD_COMPATIBILITY",
