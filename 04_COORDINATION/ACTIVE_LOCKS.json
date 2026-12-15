@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6259,
+  "revision": 6260,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -50938,6 +50938,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T18:00:20.650Z"
+    },
+    "7744698190": {
+      "response": "STEP ثبت شد: S1_CONTRACT; EXECUTION_PROGRESS=33.33%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=2/6.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:00:30.453Z"
     }
   },
   "work_items": {
@@ -65318,7 +65327,14 @@
           "weight": 1,
           "expected_output": "Documented method signatures and explicit one-based source-to-sample mapping semantics.",
           "evidence_requirement": "Source-backed mapping examples including [4,2] => source page 4 maps to sample page 1 and source page 2 maps to sample page 2.",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/b8e39e10fe0814b71a503090e3cbc81c5cd74259/services/product-supervisor/file_pipeline.py#L802-L834"
+          ],
+          "validated_at_utc": "2026-12-15T18:00:30.452Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S2_IMPLEMENT",
