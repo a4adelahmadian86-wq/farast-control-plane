@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6210,
+  "revision": 6211,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50497,7 +50497,7 @@
     },
     "7727553291": {
       "response": "CLAIM GRANTED. TASK=GH-156; WORK_ITEM_ID=WI-READER-SAMPLE-DISCUSSION-ANCHOR-PRIVACY-001; verified_steps=; remaining_steps=S0_BASELINE,S1_PRESENTATION_CONTRACT,S2_IMPLEMENT,S3_UNIT_REGRESSION,S4_CONTRACT_REVIEW,S5_EXACT_HEAD_VALIDATION,S6_HANDOFF; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=d43f0ca1b73c4216ba9f072f6e32a1c9; run=RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01; resource_keys=file:app/Services/ReaderSamplePageMapper.php,file:tests/Unit/ReaderSamplePageMapperTest.php,module:reader-sample-discussion-anchor-presentation; target_repository=a4adelahmadian86-wq/non; write_policy=WRITE_ALLOWED; branch=work/GH-156-RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01; previous_run=none; fencing_token=267; lease_expires=2026-12-15T08:14:06.311Z. این Work Item با سیاست WRITE_ALLOWED است؛ branch را فقط در target_repository ثبت‌شده بساز و قبل از هر write heartbeat/token را دوباره تأیید کن. اگر previous_branch وجود دارد، branch جدید را از آخرین commit تأییدشده آن بساز و branch قبلی را تغییر نده.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 156,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
