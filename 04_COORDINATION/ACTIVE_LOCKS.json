@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6332,
+  "revision": 6333,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51468,6 +51468,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T19:00:06.969Z"
+    },
+    "7746344691": {
+      "response": "STEP ثبت شد: S4_AUDIT_EXACT_HEAD_CI; EXECUTION_PROGRESS=71.42%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=5/7.",
+      "response_posted": false,
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T19:00:19.136Z"
     }
   },
   "work_items": {
@@ -66369,7 +66378,18 @@
           "weight": 1,
           "expected_output": "An exact-head CI evidence matrix with failures and skipped checks clearly differentiated.",
           "evidence_requirement": "Workflow-run head_sha equality, completed conclusions, job-level outcomes and selected failing log excerpts.",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49616298395",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49616298066",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49616297118",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49366984265",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/42809792844"
+          ],
+          "validated_at_utc": "2026-12-15T19:00:19.135Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S5_MAP_DEPENDENCIES",
