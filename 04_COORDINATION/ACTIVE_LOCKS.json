@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6229,
+  "revision": 6230,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50656,6 +50656,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-15T07:51:33.095Z"
+    },
+    "7727725306": {
+      "response": "STEP ثبت شد: S3_UNIT_REGRESSION; EXECUTION_PROGRESS=57.14%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=4/7.",
+      "response_posted": false,
+      "issue_number": 156,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T07:51:52.301Z"
     }
   },
   "work_items": {
@@ -65238,7 +65247,15 @@
           "required": true,
           "weight": 1,
           "expected_output": "Focused unit regressions.",
-          "evidence_requirement": "Test source and command output."
+          "evidence_requirement": "Test source and command output.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49491406175",
+            "https://github.com/a4adelahmadian86-wq/non/blob/79003a655c4d6a3ffbb3179748e439d137a86afd/tests/Unit/ReaderSamplePageMapperTest.php"
+          ],
+          "validated_at_utc": "2026-12-15T07:51:52.300Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S4_CONTRACT_REVIEW",
