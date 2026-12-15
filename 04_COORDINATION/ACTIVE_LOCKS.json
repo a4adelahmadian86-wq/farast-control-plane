@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6319,
+  "revision": 6320,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51384,7 +51384,7 @@
     },
     "7746160373": {
       "response": "CLAIM GRANTED. TASK=GH-157; WORK_ITEM_ID=WI-READER-PR-INTEGRATION-READINESS-AUDIT-20261215-001; verified_steps=; remaining_steps=S0_FREEZE_BASELINE,S1_MAP_PR_OWNERSHIP,S2_VERIFY_LINEAGE,S3_AUDIT_FILE_OVERLAPS,S4_AUDIT_EXACT_HEAD_CI,S5_MAP_DEPENDENCIES,S6_HANDOFF_SEQUENCE; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=09872d52fb68423b8e6267850c7785e1; run=RUN-READER-PR-INTEGRATION-READINESS-20261215-01; resource_keys=analysis:reader-pr-integration-portfolio; target_repository=a4adelahmadian86-wq/non; write_policy=READ_ONLY; branch=none; previous_run=none; fencing_token=274; lease_expires=2026-12-15T19:22:55.446Z. این Work Item با سیاست READ_ONLY است؛ در target_repository هیچ branch، file، commit یا PR ایجاد/تغییر نده. شواهد را فقط در Issue thread یا محل مجاز control-plane ثبت کن؛ برای WRITE_REQUIRES_OWNER_APPROVAL فقط proposal ارائه بده.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 157,
       "actor": "a4adelahmadian86-wq",
       "command": "claim",
