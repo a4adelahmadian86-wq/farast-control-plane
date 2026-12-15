@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6221,
+  "revision": 6222,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50608,6 +50608,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-15T07:48:25.952Z"
+    },
+    "7727657336": {
+      "response": "STEP ثبت شد: S0_BASELINE; EXECUTION_PROGRESS=14.28%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=1/7.",
+      "response_posted": false,
+      "issue_number": 156,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T07:48:51.939Z"
     }
   },
   "work_items": {
@@ -65115,7 +65124,7 @@
         "branch": null,
         "allocated_at_utc": "2026-12-15T07:41:54Z"
       },
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:reader-sample-discussion-anchor-presentation",
@@ -65141,7 +65150,16 @@
           "required": true,
           "weight": 1,
           "expected_output": "Evidence-backed two-file baseline.",
-          "evidence_requirement": "Exact main SHA, blob SHAs and open PR manifest."
+          "evidence_requirement": "Exact main SHA, blob SHAs and open PR manifest.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/da4253a41b4c32b3e13614039f2c54fb8851f9c4",
+            "https://github.com/a4adelahmadian86-wq/non/blob/da4253a41b4c32b3e13614039f2c54fb8851f9c4/app/Services/ReaderSamplePageMapper.php",
+            "https://github.com/a4adelahmadian86-wq/non/blob/da4253a41b4c32b3e13614039f2c54fb8851f9c4/tests/Unit/ReaderSamplePageMapperTest.php"
+          ],
+          "validated_at_utc": "2026-12-15T07:48:51.938Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S1_PRESENTATION_CONTRACT",
