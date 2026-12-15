@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6261,
+  "revision": 6262,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -50947,6 +50947,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T18:00:30.453Z"
+    },
+    "7744699230": {
+      "response": "STEP ثبت شد: S2_IMPLEMENT; EXECUTION_PROGRESS=50%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=3/6.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:00:42.128Z"
     }
   },
   "work_items": {
@@ -65343,7 +65352,14 @@
           "weight": 1,
           "expected_output": "A deterministic normalizer and source-page-to-sample-page mapper preserving selected page order.",
           "evidence_requirement": "Exact diff and read-back blob SHA for app/Services/ReaderSamplePageMapper.php.",
-          "estimate_minutes": 5
+          "estimate_minutes": 5,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/888"
+          ],
+          "validated_at_utc": "2026-12-15T18:00:42.128Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S3_UNIT_REGRESSION",
