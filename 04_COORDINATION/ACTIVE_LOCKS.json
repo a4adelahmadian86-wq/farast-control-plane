@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6320,
+  "revision": 6321,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -14,8 +14,8 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "branch": null,
       "acquired_at_utc": "2026-12-15T18:52:55.446Z",
-      "heartbeat_at_utc": "2026-12-15T18:52:55.446Z",
-      "lease_expires_at_utc": "2026-12-15T19:22:55.446Z",
+      "heartbeat_at_utc": "2026-12-15T18:56:52.929Z",
+      "lease_expires_at_utc": "2026-12-15T19:26:52.929Z",
       "fencing_token": 274,
       "status": "ACTIVE"
     }
@@ -24886,6 +24886,18 @@
       "previous_run_id": null,
       "fencing_token": 274,
       "at_utc": "2026-12-15T18:52:55.446Z"
+    },
+    {
+      "event": "HEARTBEAT",
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-PR-INTEGRATION-READINESS-20261215-01",
+      "fencing_token": 274,
+      "branch": null,
+      "target_repository": "a4adelahmadian86-wq/non",
+      "lease_expires_at_utc": "2026-12-15T19:26:52.929Z",
+      "at_utc": "2026-12-15T18:56:52.929Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -51390,6 +51402,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-12-15T18:52:55.452Z"
+    },
+    "7746271004": {
+      "response": "Lease تمدید شد تا 2026-12-15T19:26:52.929Z UTC؛ fencing_token=274.",
+      "response_posted": false,
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "command": "heartbeat",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:56:52.929Z"
     }
   },
   "work_items": {
