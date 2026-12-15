@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6334,
+  "revision": 6335,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51477,6 +51477,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T19:00:19.136Z"
+    },
+    "7746345814": {
+      "response": "STEP ثبت شد: S5_MAP_DEPENDENCIES; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=6/7.",
+      "response_posted": false,
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T19:00:29.756Z"
     }
   },
   "work_items": {
@@ -66398,7 +66407,18 @@
           "weight": 1,
           "expected_output": "A source-backed dependency graph and explicit hard blockers, including guest sample-page disclosure risks.",
           "evidence_requirement": "Current-main source contracts, PR diffs, linked Work Item acceptance criteria and relevant browser-test evidence.",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/aa6fb19c5039b445c1fcb8f63335acd4f8daebab/services/product-supervisor/main.py#L527-L607",
+            "https://github.com/a4adelahmadian86-wq/non/blob/aa6fb19c5039b445c1fcb8f63335acd4f8daebab/services/product-supervisor/file_pipeline.py#L802-L834",
+            "https://github.com/a4adelahmadian86-wq/non/blob/aa6fb19c5039b445c1fcb8f63335acd4f8daebab/app/Http/Controllers/StoreController.php#L697-L730",
+            "https://github.com/a4adelahmadian86-wq/non/blob/aa6fb19c5039b445c1fcb8f63335acd4f8daebab/resources/views/shared/reader-discussions.blade.php#L51-L57",
+            "https://github.com/a4adelahmadian86-wq/non/pull/914/files"
+          ],
+          "validated_at_utc": "2026-12-15T19:00:29.756Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S6_HANDOFF_SEQUENCE",
