@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6307,
+  "revision": 6308,
   "next_fencing_token": 273,
   "locks": [
     {
@@ -51284,6 +51284,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-15T18:42:20.093Z"
+    },
+    "7745880584": {
+      "response": "STEP ثبت شد: S6_EXACT_HEAD_HANDOFF; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; verified_steps=7/7.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:42:46.630Z"
     }
   },
   "work_items": {
@@ -65383,7 +65392,7 @@
         "EXP-22",
         "EXP-23"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:reader-discussion-navigation",
@@ -65510,7 +65519,15 @@
           "weight": 1,
           "expected_output": "Review-ready PR with exact-head test evidence, rollback note, and next action.",
           "evidence_requirement": "PR URL/head SHA, browser CI run URL and completed conclusions, changed-file list, checkpoint URL, and confirmation no merge/deployment occurred.",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/934",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49616298395"
+          ],
+          "validated_at_utc": "2026-12-15T18:42:46.630Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         }
       ],
       "acceptance_criteria": [
