@@ -1,57 +1,8 @@
 {
   "schema_version": "1.0",
-  "revision": 6241,
+  "revision": 6242,
   "next_fencing_token": 268,
-  "locks": [
-    {
-      "resource_key": "file:app/Services/ReaderSamplePageMapper.php",
-      "issue_number": 156,
-      "task_id": "GH-156",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "d43f0ca1b73c4216ba9f072f6e32a1c9",
-      "chat_id": "d43f0ca1b73c4216ba9f072f6e32a1c9",
-      "run_id": "RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-156-RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
-      "acquired_at_utc": "2026-12-15T07:44:06.311Z",
-      "heartbeat_at_utc": "2026-12-15T07:51:33.095Z",
-      "lease_expires_at_utc": "2026-12-15T08:21:33.095Z",
-      "fencing_token": 267,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "file:tests/Unit/ReaderSamplePageMapperTest.php",
-      "issue_number": 156,
-      "task_id": "GH-156",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "d43f0ca1b73c4216ba9f072f6e32a1c9",
-      "chat_id": "d43f0ca1b73c4216ba9f072f6e32a1c9",
-      "run_id": "RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-156-RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
-      "acquired_at_utc": "2026-12-15T07:44:06.311Z",
-      "heartbeat_at_utc": "2026-12-15T07:51:33.095Z",
-      "lease_expires_at_utc": "2026-12-15T08:21:33.095Z",
-      "fencing_token": 267,
-      "status": "ACTIVE"
-    },
-    {
-      "resource_key": "module:reader-sample-discussion-anchor-presentation",
-      "issue_number": 156,
-      "task_id": "GH-156",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "d43f0ca1b73c4216ba9f072f6e32a1c9",
-      "chat_id": "d43f0ca1b73c4216ba9f072f6e32a1c9",
-      "run_id": "RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": "work/GH-156-RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
-      "acquired_at_utc": "2026-12-15T07:44:06.311Z",
-      "heartbeat_at_utc": "2026-12-15T07:51:33.095Z",
-      "lease_expires_at_utc": "2026-12-15T08:21:33.095Z",
-      "fencing_token": 267,
-      "status": "ACTIVE"
-    }
-  ],
+  "locks": [],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -24539,6 +24490,45 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-12-15T08:21:33.095Z",
       "at_utc": "2026-12-15T07:51:33.095Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 156,
+      "resource_key": "file:app/Services/ReaderSamplePageMapper.php",
+      "task_id": "GH-156",
+      "run_id": "RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
+      "fencing_token": 267,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "d43f0ca1b73c4216ba9f072f6e32a1c9",
+      "branch": "work/GH-156-RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-15T12:53:53.075Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 156,
+      "resource_key": "file:tests/Unit/ReaderSamplePageMapperTest.php",
+      "task_id": "GH-156",
+      "run_id": "RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
+      "fencing_token": 267,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "d43f0ca1b73c4216ba9f072f6e32a1c9",
+      "branch": "work/GH-156-RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-15T12:53:53.075Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 156,
+      "resource_key": "module:reader-sample-discussion-anchor-presentation",
+      "task_id": "GH-156",
+      "run_id": "RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
+      "fencing_token": 267,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "d43f0ca1b73c4216ba9f072f6e32a1c9",
+      "branch": "work/GH-156-RUN-READER-SAMPLE-DISC-ANCHOR-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-15T12:53:53.075Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
