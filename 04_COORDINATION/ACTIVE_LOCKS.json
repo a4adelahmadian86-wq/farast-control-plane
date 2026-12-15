@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6220,
+  "revision": 6221,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50602,7 +50602,7 @@
     },
     "7727651140": {
       "response": "Lease تمدید شد تا 2026-12-15T08:18:25.952Z UTC؛ fencing_token=267.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 156,
       "actor": "a4adelahmadian86-wq",
       "command": "heartbeat",
