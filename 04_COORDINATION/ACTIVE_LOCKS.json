@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6235,
+  "revision": 6236,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50683,6 +50683,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-15T07:52:36.567Z"
+    },
+    "7727743732": {
+      "response": "معیار پذیرش ثبت شد: AC_UNSELECTED_PRIVACY; ACCEPTANCE_PROGRESS=40%; OVERALL_COMPLETION=40%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 156,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T07:52:46.521Z"
     }
   },
   "work_items": {
@@ -65328,7 +65337,14 @@
           "title": "Unselected source pages expose no quote, page number, offsets or context.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Negative privacy tests."
+          "evidence_requirement": "Negative privacy tests.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/79003a655c4d6a3ffbb3179748e439d137a86afd/tests/Unit/ReaderSamplePageMapperTest.php"
+          ],
+          "validated_at_utc": "2026-12-15T07:52:46.521Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_PURE_DETERMINISM",
