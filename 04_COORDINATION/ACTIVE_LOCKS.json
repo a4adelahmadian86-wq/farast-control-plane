@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6271,
+  "revision": 6272,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -51004,6 +51004,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T18:02:08.991Z"
+    },
+    "7744757395": {
+      "response": "معیار پذیرش ثبت شد: AC_ORDER_PRESERVED; ACCEPTANCE_PROGRESS=25%; OVERALL_COMPLETION=25%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:02:30.776Z"
     }
   },
   "work_items": {
@@ -65464,7 +65473,14 @@
           "title": "The mapper preserves the exact selected-page order and returns one-based sample positions; for [4,2], source page 4 maps to sample page 1 and source page 2 maps to sample page 2.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Passing unit tests for sparse and reordered source pages."
+          "evidence_requirement": "Passing unit tests for sparse and reordered source pages.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/b8e39e10fe0814b71a503090e3cbc81c5cd74259/tests/Unit/ReaderSamplePageMapperTest.php#L12-L16"
+          ],
+          "validated_at_utc": "2026-12-15T18:02:30.775Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_INVALID_AND_DUPLICATE_SAFE",
