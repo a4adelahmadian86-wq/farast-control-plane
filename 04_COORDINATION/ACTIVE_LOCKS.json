@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6269,
+  "revision": 6270,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -50995,6 +50995,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T18:01:58.860Z"
+    },
+    "7744740175": {
+      "response": "STEP ثبت شد: S5_EXACT_HEAD_HANDOFF; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=6/6.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:02:08.991Z"
     }
   },
   "work_items": {
@@ -65439,7 +65448,14 @@
           "weight": 1,
           "expected_output": "Review-ready implementation PR with exact-head test evidence and a precise downstream integration handoff.",
           "evidence_requirement": "PR URL/head SHA, focused test output, PHP lint result, changed-file list, checkpoint URL, and no-merge confirmation.",
-          "estimate_minutes": 5
+          "estimate_minutes": 5,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49004553927"
+          ],
+          "validated_at_utc": "2026-12-15T18:02:08.991Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         }
       ],
       "acceptance_criteria": [
