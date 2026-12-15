@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6282,
+  "revision": 6283,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -51064,7 +51064,7 @@
     },
     "7744825657": {
       "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-SAMPLE-PAGE-MAPPER-001; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; next_action=This Work Item is complete as verification only: the deterministic sample-page mapper and unit tests already exist on current NON main via merged PR #888 (merge commit 62f15f3112f4311cdbe095144bc0b6fcacecdf4a, verified ancestor of main b8e39e10fe0814b71a503090e3cbc81c5cd74259). All six execution steps and four acceptance criteria passed with exact-head evidence from workflow run 49004553927; no product files were changed in this verification run. Continue Reader objective with separately authorized work: GH-156 remains blocked for missing prior-branch lineage and open PR #914; PR #913 has exact-head zoom test failures caused by an inconsistent test fixture and .reader-zoom-label min-width collision; create/claim a narrowly scoped owner-approved Work Item through allocator before touching its files. Do not merge or deploy.; remaining_steps=.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 155,
       "actor": "a4adelahmadian86-wq",
       "command": "checkpoint",
