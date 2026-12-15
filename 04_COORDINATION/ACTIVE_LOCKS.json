@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6308,
+  "revision": 6309,
   "next_fencing_token": 273,
   "locks": [
     {
@@ -51287,7 +51287,7 @@
     },
     "7745880584": {
       "response": "STEP ثبت شد: S6_EXACT_HEAD_HANDOFF; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; verified_steps=7/7.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 154,
       "actor": "a4adelahmadian86-wq",
       "command": "step",
