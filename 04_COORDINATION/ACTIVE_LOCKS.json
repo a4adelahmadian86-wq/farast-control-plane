@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6281,
+  "revision": 6282,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -51061,6 +51061,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-15T18:04:24.748Z"
+    },
+    "7744825657": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-SAMPLE-PAGE-MAPPER-001; EXECUTION_PROGRESS=100%; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; next_action=This Work Item is complete as verification only: the deterministic sample-page mapper and unit tests already exist on current NON main via merged PR #888 (merge commit 62f15f3112f4311cdbe095144bc0b6fcacecdf4a, verified ancestor of main b8e39e10fe0814b71a503090e3cbc81c5cd74259). All six execution steps and four acceptance criteria passed with exact-head evidence from workflow run 49004553927; no product files were changed in this verification run. Continue Reader objective with separately authorized work: GH-156 remains blocked for missing prior-branch lineage and open PR #914; PR #913 has exact-head zoom test failures caused by an inconsistent test fixture and .reader-zoom-label min-width collision; create/claim a narrowly scoped owner-approved Work Item through allocator before touching its files. Do not merge or deploy.; remaining_steps=.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:04:57.442Z"
     }
   },
   "work_items": {
@@ -67601,6 +67610,51 @@
         "lease_expires_at_utc": "2026-12-12T17:30:58.692Z"
       },
       "next_action": "Do not accept or merge PR #866 yet. Await completed exact-head CI run 48997512585 and reader-browser-regression. In parallel, use the allocator after this lease is released to create a new owner-authorized Reader Work Item for guest sample-page anchor mapping and guest discussion visibility/privacy. That new scope must inspect StoreController, persisted structure_json.sample.selected_pages and Blade rendering; implement source-page-to-sample-page mapping, suppress anchors/quotes for unselected source pages for guests, preserve entitled-user full-document behavior, and add sparse/reordered page regressions. The broader Reader unified-workspace PR #839 must be rebased/reconciled against main 3153a758ea82653d576b92bd3f333b20ba8f0c7b and independently validated; do not assume it is ready or merge it. Also ensure discussion JS cache-busting is reconciled. Resume this item only when exact-head checks finish."
+    },
+    "155": {
+      "work_item_id": "WI-READER-SAMPLE-PAGE-MAPPER-001",
+      "run_id": "RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "checkpoint_version": 1,
+      "created_at_utc": "2026-12-15T18:04:57.441Z",
+      "last_verified_step_id": "S5_EXACT_HEAD_HANDOFF",
+      "current_step_id": "S5_EXACT_HEAD_HANDOFF",
+      "completed_step_ids": [
+        "S0_BASELINE",
+        "S1_CONTRACT",
+        "S2_IMPLEMENT",
+        "S3_UNIT_REGRESSION",
+        "S4_CONTRACT_REVIEW",
+        "S5_EXACT_HEAD_HANDOFF"
+      ],
+      "remaining_step_ids": [],
+      "progress_percentage": 100,
+      "execution_progress_percentage": 100,
+      "acceptance_progress_percentage": 100,
+      "overall_completion_percentage": 100,
+      "progress_calculation_version": "PROGRESS_V2",
+      "required_step_counts": {
+        "pass": 6,
+        "fail": 0,
+        "blocked": 0,
+        "unknown": 0,
+        "not_run": 0
+      },
+      "acceptance_criteria_counts": {
+        "pass": 4,
+        "fail": 0,
+        "blocked": 0,
+        "unknown": 0,
+        "not_run": 0
+      },
+      "evidence_refs": [],
+      "blockers": [],
+      "owner": {
+        "actor": "a4adelahmadian86-wq",
+        "chat_id": "09872d52fb68423b8e6267850c7785e1",
+        "fencing_token": 270,
+        "lease_expires_at_utc": "2026-12-15T18:34:24.748Z"
+      },
+      "next_action": "This Work Item is complete as verification only: the deterministic sample-page mapper and unit tests already exist on current NON main via merged PR #888 (merge commit 62f15f3112f4311cdbe095144bc0b6fcacecdf4a, verified ancestor of main b8e39e10fe0814b71a503090e3cbc81c5cd74259). All six execution steps and four acceptance criteria passed with exact-head evidence from workflow run 49004553927; no product files were changed in this verification run. Continue Reader objective with separately authorized work: GH-156 remains blocked for missing prior-branch lineage and open PR #914; PR #913 has exact-head zoom test failures caused by an inconsistent test fixture and .reader-zoom-label min-width collision; create/claim a narrowly scoped owner-approved Work Item through allocator before touching its files. Do not merge or deploy."
     }
   },
   "inbox_scheduler": {
