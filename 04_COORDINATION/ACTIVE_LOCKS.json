@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6205,
+  "revision": 6206,
   "next_fencing_token": 267,
   "locks": [
     {
@@ -24394,6 +24394,17 @@
       "work_item_id": "WI-READER-SAMPLE-DISCUSSION-ANCHOR-PRIVACY-001",
       "preserved_steps": 0,
       "at_utc": "2026-12-15T07:42:46.591Z"
+    },
+    {
+      "event": "WORK_ITEM_REFRESHED",
+      "issue_number": 156,
+      "work_item_id": "WI-READER-SAMPLE-DISCUSSION-ANCHOR-PRIVACY-001",
+      "actor": "a4adelahmadian86-wq",
+      "preserved_steps": 0,
+      "preserved_criteria": 0,
+      "hard_gate_ready": true,
+      "hard_gate_blockers": [],
+      "at_utc": "2026-12-15T07:42:59.557Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -50403,6 +50414,15 @@
       "command": "claim",
       "next_status": "locked",
       "at_utc": "2026-12-15T07:41:44.248Z"
+    },
+    "7727523737": {
+      "response": "Work Item specification refreshed from Issue body; preserved_steps=0; preserved_criteria=0; hard_gates=PASS; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%.",
+      "response_posted": false,
+      "issue_number": 156,
+      "actor": "a4adelahmadian86-wq",
+      "command": "refresh",
+      "next_status": "ready",
+      "at_utc": "2026-12-15T07:42:59.557Z"
     }
   },
   "work_items": {
