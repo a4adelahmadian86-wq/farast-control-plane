@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6277,
+  "revision": 6278,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -51031,6 +51031,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-15T18:02:50.690Z"
+    },
+    "7744760258": {
+      "response": "معیار پذیرش ثبت شد: AC_PURE_SCOPE; ACCEPTANCE_PROGRESS=100%; OVERALL_COMPLETION=100%; can_accept=true.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:03:11.224Z"
     }
   },
   "work_items": {
@@ -65364,7 +65373,7 @@
         "EXP-22",
         "EXP-23"
       ],
-      "status": "IN_PROGRESS",
+      "status": "REVIEW_REQUIRED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:reader-sample-page-mapping",
@@ -65533,7 +65542,14 @@
           "title": "The service is pure and isolated: it performs no file/storage/database/PDF/network/entitlement operations and changes only the two declared files.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Exact changed-file manifest, code review, and passing focused PHPUnit test."
+          "evidence_requirement": "Exact changed-file manifest, code review, and passing focused PHPUnit test.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/888"
+          ],
+          "validated_at_utc": "2026-12-15T18:03:11.224Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         }
       ],
       "deliverables": [
