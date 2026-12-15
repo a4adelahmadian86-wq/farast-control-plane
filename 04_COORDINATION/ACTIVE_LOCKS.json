@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6300,
+  "revision": 6301,
   "next_fencing_token": 273,
   "locks": [
     {
@@ -51251,7 +51251,7 @@
     },
     "7745692726": {
       "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-GUEST-DISCUSSION-NAV-001; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=50%; OVERALL_COMPLETION=50%; next_action=PR #934 is the current-main replacement for PR #866 on exact head 13e7e878a992d94aa0a839d56a4d65a555f7186d. Compare is ahead 25 / behind 0 with exactly the two authorized files. Phase 4 run 49616297118 and Phase 3 run 49616298066 are successful; Phase 3 reports 1305 passed, 6 skipped, 7168 assertions. FARAST CI run 49616298395 is still in progress: Laravel PHPUnit feature and full Playwright, Product Supervisor contract tests, and MySQL integrity are not yet complete. Re-read exact-head run 49616298395 and complete reader-browser evidence, then record S6 and AC_SCOPE_AND_CI only if all required jobs pass. Keep AC_GUEST_ANCHOR_NAV blocked because source-to-sample page mapping and hiding anchors outside guest sample previews remain unresolved in Issue #156; do not accept or merge PR #934. After GH-154 handoff, proceed only with a separately authorized Reader Work Item; do not edit PR #913-owned zoom/accessibility files without a separate claim.; remaining_steps=S6_EXACT_HEAD_HANDOFF.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 154,
       "actor": "a4adelahmadian86-wq",
       "command": "checkpoint",
