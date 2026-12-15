@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6299,
+  "revision": 6300,
   "next_fencing_token": 273,
   "locks": [
     {
@@ -51248,6 +51248,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-15T18:36:44.471Z"
+    },
+    "7745692726": {
+      "response": "CHECKPOINT ذخیره شد: WORK_ITEM=WI-READER-GUEST-DISCUSSION-NAV-001; EXECUTION_PROGRESS=85.71%; ACCEPTANCE_PROGRESS=50%; OVERALL_COMPLETION=50%; next_action=PR #934 is the current-main replacement for PR #866 on exact head 13e7e878a992d94aa0a839d56a4d65a555f7186d. Compare is ahead 25 / behind 0 with exactly the two authorized files. Phase 4 run 49616297118 and Phase 3 run 49616298066 are successful; Phase 3 reports 1305 passed, 6 skipped, 7168 assertions. FARAST CI run 49616298395 is still in progress: Laravel PHPUnit feature and full Playwright, Product Supervisor contract tests, and MySQL integrity are not yet complete. Re-read exact-head run 49616298395 and complete reader-browser evidence, then record S6 and AC_SCOPE_AND_CI only if all required jobs pass. Keep AC_GUEST_ANCHOR_NAV blocked because source-to-sample page mapping and hiding anchors outside guest sample previews remain unresolved in Issue #156; do not accept or merge PR #934. After GH-154 handoff, proceed only with a separately authorized Reader Work Item; do not edit PR #913-owned zoom/accessibility files without a separate claim.; remaining_steps=S6_EXACT_HEAD_HANDOFF.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "checkpoint",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:36:54.794Z"
     }
   },
   "work_items": {
@@ -67744,9 +67753,9 @@
     },
     "154": {
       "work_item_id": "WI-READER-GUEST-DISCUSSION-NAV-001",
-      "run_id": "RUN-READER-GUEST-DISCUSSION-RESUME-20261212-03",
+      "run_id": "RUN-READER-GUEST-DISCUSSION-RESUME-20261215-04",
       "checkpoint_version": 1,
-      "created_at_utc": "2026-12-12T17:01:47.296Z",
+      "created_at_utc": "2026-12-15T18:36:54.793Z",
       "last_verified_step_id": "S5_SECURITY_SCOPE",
       "current_step_id": "S6_EXACT_HEAD_HANDOFF",
       "completed_step_ids": [
@@ -67783,11 +67792,11 @@
       "blockers": [],
       "owner": {
         "actor": "a4adelahmadian86-wq",
-        "chat_id": "chat-reader-integration-20261212-01",
-        "fencing_token": 261,
-        "lease_expires_at_utc": "2026-12-12T17:30:58.692Z"
+        "chat_id": "09872d52fb68423b8e6267850c7785e1",
+        "fencing_token": 272,
+        "lease_expires_at_utc": "2026-12-15T19:06:44.471Z"
       },
-      "next_action": "Do not accept or merge PR #866 yet. Await completed exact-head CI run 48997512585 and reader-browser-regression. In parallel, use the allocator after this lease is released to create a new owner-authorized Reader Work Item for guest sample-page anchor mapping and guest discussion visibility/privacy. That new scope must inspect StoreController, persisted structure_json.sample.selected_pages and Blade rendering; implement source-page-to-sample-page mapping, suppress anchors/quotes for unselected source pages for guests, preserve entitled-user full-document behavior, and add sparse/reordered page regressions. The broader Reader unified-workspace PR #839 must be rebased/reconciled against main 3153a758ea82653d576b92bd3f333b20ba8f0c7b and independently validated; do not assume it is ready or merge it. Also ensure discussion JS cache-busting is reconciled. Resume this item only when exact-head checks finish."
+      "next_action": "PR #934 is the current-main replacement for PR #866 on exact head 13e7e878a992d94aa0a839d56a4d65a555f7186d. Compare is ahead 25 / behind 0 with exactly the two authorized files. Phase 4 run 49616297118 and Phase 3 run 49616298066 are successful; Phase 3 reports 1305 passed, 6 skipped, 7168 assertions. FARAST CI run 49616298395 is still in progress: Laravel PHPUnit feature and full Playwright, Product Supervisor contract tests, and MySQL integrity are not yet complete. Re-read exact-head run 49616298395 and complete reader-browser evidence, then record S6 and AC_SCOPE_AND_CI only if all required jobs pass. Keep AC_GUEST_ANCHOR_NAV blocked because source-to-sample page mapping and hiding anchors outside guest sample previews remain unresolved in Issue #156; do not accept or merge PR #934. After GH-154 handoff, proceed only with a separately authorized Reader Work Item; do not edit PR #913-owned zoom/accessibility files without a separate claim."
     },
     "155": {
       "work_item_id": "WI-READER-SAMPLE-PAGE-MAPPER-001",
