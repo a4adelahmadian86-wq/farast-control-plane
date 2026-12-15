@@ -1,8 +1,57 @@
 {
   "schema_version": "1.0",
-  "revision": 6253,
-  "next_fencing_token": 270,
-  "locks": [],
+  "revision": 6254,
+  "next_fencing_token": 271,
+  "locks": [
+    {
+      "resource_key": "file:app/Services/ReaderSamplePageMapper.php",
+      "issue_number": 155,
+      "task_id": "GH-155",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "09872d52fb68423b8e6267850c7785e1",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "acquired_at_utc": "2026-12-15T17:58:52.482Z",
+      "heartbeat_at_utc": "2026-12-15T17:58:52.482Z",
+      "lease_expires_at_utc": "2026-12-15T18:28:52.482Z",
+      "fencing_token": 270,
+      "status": "ACTIVE"
+    },
+    {
+      "resource_key": "file:tests/Unit/ReaderSamplePageMapperTest.php",
+      "issue_number": 155,
+      "task_id": "GH-155",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "09872d52fb68423b8e6267850c7785e1",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "acquired_at_utc": "2026-12-15T17:58:52.482Z",
+      "heartbeat_at_utc": "2026-12-15T17:58:52.482Z",
+      "lease_expires_at_utc": "2026-12-15T18:28:52.482Z",
+      "fencing_token": 270,
+      "status": "ACTIVE"
+    },
+    {
+      "resource_key": "module:reader-sample-page-mapping",
+      "issue_number": 155,
+      "task_id": "GH-155",
+      "actor": "a4adelahmadian86-wq",
+      "agent_alias": "09872d52fb68423b8e6267850c7785e1",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "acquired_at_utc": "2026-12-15T17:58:52.482Z",
+      "heartbeat_at_utc": "2026-12-15T17:58:52.482Z",
+      "lease_expires_at_utc": "2026-12-15T18:28:52.482Z",
+      "fencing_token": 270,
+      "status": "ACTIVE"
+    }
+  ],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -24624,6 +24673,25 @@
       "work_item_id": "WI-READER-SAMPLE-DISCUSSION-ANCHOR-PRIVACY-001",
       "preserved_steps": 5,
       "at_utc": "2026-12-15T17:54:28.223Z"
+    },
+    {
+      "event": "ACQUIRED",
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "run_id": "RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "resource_keys": [
+        "file:app/Services/ReaderSamplePageMapper.php",
+        "file:tests/Unit/ReaderSamplePageMapperTest.php",
+        "module:reader-sample-page-mapping"
+      ],
+      "target_repository": "a4adelahmadian86-wq/non",
+      "branch": "work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01",
+      "previous_branch": "work/GH-155-RUN-READER-MAP-20261215-01",
+      "previous_target_repository": "a4adelahmadian86-wq/non",
+      "previous_run_id": "RUN-READER-MAP-20261215-01",
+      "fencing_token": 270,
+      "at_utc": "2026-12-15T17:58:52.482Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
@@ -50831,6 +50899,15 @@
       "command": "block",
       "next_status": "blocked",
       "at_utc": "2026-12-15T17:54:01.613Z"
+    },
+    "7744655306": {
+      "response": "CLAIM GRANTED. TASK=GH-155; WORK_ITEM_ID=WI-READER-SAMPLE-PAGE-MAPPER-001; verified_steps=; remaining_steps=S0_BASELINE,S1_CONTRACT,S2_IMPLEMENT,S3_UNIT_REGRESSION,S4_CONTRACT_REVIEW,S5_EXACT_HEAD_HANDOFF; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; actor=@a4adelahmadian86-wq; chat=09872d52fb68423b8e6267850c7785e1; run=RUN-READER-SAMPLE-MAP-VERIFY-20261215-01; resource_keys=file:app/Services/ReaderSamplePageMapper.php,file:tests/Unit/ReaderSamplePageMapperTest.php,module:reader-sample-page-mapping; target_repository=a4adelahmadian86-wq/non; write_policy=WRITE_ALLOWED; branch=work/GH-155-RUN-READER-SAMPLE-MAP-VERIFY-20261215-01; previous_run=RUN-READER-MAP-20261215-01; previous_target_repository=a4adelahmadian86-wq/non; previous_branch=work/GH-155-RUN-READER-MAP-20261215-01; fencing_token=270; lease_expires=2026-12-15T18:28:52.482Z. این Work Item با سیاست WRITE_ALLOWED است؛ branch را فقط در target_repository ثبت‌شده بساز و قبل از هر write heartbeat/token را دوباره تأیید کن. اگر previous_branch وجود دارد، branch جدید را از آخرین commit تأییدشده آن بساز و branch قبلی را تغییر نده.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "claim",
+      "next_status": "locked",
+      "at_utc": "2026-12-15T17:58:52.487Z"
     }
   },
   "work_items": {
@@ -65164,7 +65241,7 @@
         "EXP-22",
         "EXP-23"
       ],
-      "status": "READY",
+      "status": "CLAIMED",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "module:reader-sample-page-mapping",
