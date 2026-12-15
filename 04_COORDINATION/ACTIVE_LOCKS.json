@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6275,
+  "revision": 6276,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -51022,6 +51022,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-15T18:02:41.174Z"
+    },
+    "7744758967": {
+      "response": "معیار پذیرش ثبت شد: AC_UNSELECTED_PAGE_NULL; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:02:50.690Z"
     }
   },
   "work_items": {
@@ -65510,7 +65519,14 @@
           "title": "A source page absent from the selected sample page list returns null; the mapper never guesses a nearby page or falls back to the original page number.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "Unit test proving an unselected source page returns null."
+          "evidence_requirement": "Unit test proving an unselected source page returns null.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/b8e39e10fe0814b71a503090e3cbc81c5cd74259/tests/Unit/ReaderSamplePageMapperTest.php#L46-L50"
+          ],
+          "validated_at_utc": "2026-12-15T18:02:50.690Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "criterion_id": "AC_PURE_SCOPE",
