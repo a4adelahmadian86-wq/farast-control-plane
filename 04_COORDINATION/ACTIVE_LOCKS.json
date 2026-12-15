@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6305,
+  "revision": 6306,
   "next_fencing_token": 273,
   "locks": [
     {
@@ -51275,6 +51275,15 @@
       "command": "criterion",
       "next_status": null,
       "at_utc": "2026-12-15T18:41:57.729Z"
+    },
+    "7745879503": {
+      "response": "معیار پذیرش ثبت شد: AC_SCOPE_AND_CI; ACCEPTANCE_PROGRESS=75%; OVERALL_COMPLETION=75%; can_accept=false.",
+      "response_posted": false,
+      "issue_number": 154,
+      "actor": "a4adelahmadian86-wq",
+      "command": "criterion",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:42:20.093Z"
     }
   },
   "work_items": {
@@ -65554,7 +65563,17 @@
           "title": "Only the declared two files change and the new plus relevant existing Reader browser tests pass on the exact PR head.",
           "required": true,
           "weight": 1,
-          "evidence_requirement": "GitHub changed-file list and completed Playwright workflow run tied to exact head SHA."
+          "evidence_requirement": "GitHub changed-file list and completed Playwright workflow run tied to exact head SHA.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/pull/934/files",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49616298395",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49616298066",
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49616297118"
+          ],
+          "validated_at_utc": "2026-12-15T18:42:20.092Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         }
       ],
       "deliverables": [
