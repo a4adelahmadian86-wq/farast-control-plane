@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6208,
+  "revision": 6209,
   "next_fencing_token": 267,
   "locks": [],
   "history": [
@@ -50420,7 +50420,7 @@
     },
     "7727537004": {
       "response": "Lease آزاد شد؛ وظیفه تکمیل‌شده محسوب نمی‌شود.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 11,
       "actor": "a4adelahmadian86-wq",
       "command": "release",
