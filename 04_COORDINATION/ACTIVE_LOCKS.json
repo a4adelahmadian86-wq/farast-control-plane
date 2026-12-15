@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6324,
+  "revision": 6325,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51432,6 +51432,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-15T18:57:28.180Z"
+    },
+    "7746339849": {
+      "response": "STEP ثبت شد: S0_FREEZE_BASELINE; EXECUTION_PROGRESS=14.28%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=1/7.",
+      "response_posted": false,
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:59:21.007Z"
     }
   },
   "work_items": {
@@ -66245,7 +66254,7 @@
         "EXP-22",
         "EXP-23"
       ],
-      "status": "CLAIMED",
+      "status": "IN_PROGRESS",
       "target_repository": "a4adelahmadian86-wq/non",
       "resource_keys": [
         "analysis:reader-pr-integration-portfolio"
@@ -66259,7 +66268,15 @@
           "weight": 1,
           "expected_output": "A dated baseline with exact current main SHA and open Reader PR/head/base refs.",
           "evidence_requirement": "GitHub read-back of main ref, all matching open PRs, linked control-plane Issues and active lock registry.",
-          "estimate_minutes": 3
+          "estimate_minutes": 3,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/commit/aa6fb19c5039b445c1fcb8f63335acd4f8daebab",
+            "https://github.com/a4adelahmadian86-wq/non/pull/934"
+          ],
+          "validated_at_utc": "2026-12-15T18:59:21.007Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S1_MAP_PR_OWNERSHIP",
