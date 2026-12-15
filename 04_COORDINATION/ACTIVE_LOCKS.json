@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6223,
+  "revision": 6224,
   "next_fencing_token": 268,
   "locks": [
     {
@@ -50617,6 +50617,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T07:48:51.939Z"
+    },
+    "7727673982": {
+      "response": "STEP ثبت شد: S1_PRESENTATION_CONTRACT; EXECUTION_PROGRESS=28.57%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=2/7.",
+      "response_posted": false,
+      "issue_number": 156,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T07:49:27.971Z"
     }
   },
   "work_items": {
@@ -65167,7 +65176,15 @@
           "required": true,
           "weight": 1,
           "expected_output": "Mapping and privacy contract.",
-          "evidence_requirement": "Contract and behavior tests."
+          "evidence_requirement": "Contract and behavior tests.",
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/blob/79003a655c4d6a3ffbb3179748e439d137a86afd/app/Services/ReaderSamplePageMapper.php",
+            "https://github.com/a4adelahmadian86-wq/non/blob/79003a655c4d6a3ffbb3179748e439d137a86afd/tests/Unit/ReaderSamplePageMapperTest.php"
+          ],
+          "validated_at_utc": "2026-12-15T07:49:27.970Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S2_IMPLEMENT",
