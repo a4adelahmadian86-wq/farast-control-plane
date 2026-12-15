@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6333,
+  "revision": 6334,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51471,7 +51471,7 @@
     },
     "7746344691": {
       "response": "STEP ثبت شد: S4_AUDIT_EXACT_HEAD_CI; EXECUTION_PROGRESS=71.42%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=5/7.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 157,
       "actor": "a4adelahmadian86-wq",
       "command": "step",
