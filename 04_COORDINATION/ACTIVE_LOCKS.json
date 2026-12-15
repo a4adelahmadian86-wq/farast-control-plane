@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6328,
+  "revision": 6329,
   "next_fencing_token": 275,
   "locks": [
     {
@@ -51450,6 +51450,15 @@
       "command": "step",
       "next_status": null,
       "at_utc": "2026-12-15T18:59:32.097Z"
+    },
+    "7746342708": {
+      "response": "STEP ثبت شد: S2_VERIFY_LINEAGE; EXECUTION_PROGRESS=42.85%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=3/7.",
+      "response_posted": false,
+      "issue_number": 157,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:59:41.826Z"
     }
   },
   "work_items": {
@@ -66313,7 +66322,16 @@
           "weight": 1,
           "expected_output": "A lineage verdict for each PR, distinguishing current, stale, divergent, merged replacement, and ambiguous cases.",
           "evidence_requirement": "GitHub Compare base/head refs with exact ahead/behind/status/base SHA/merge-base values and branch-existence read-back.",
-          "estimate_minutes": 4
+          "estimate_minutes": 4,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/compare/aa6fb19c5039b445c1fcb8f63335acd4f8daebab...13e7e878a992d94aa0a839d56a4d65a555f7186d",
+            "https://github.com/a4adelahmadian86-wq/non/compare/aa6fb19c5039b445c1fcb8f63335acd4f8daebab...79003a655c4d6a3ffbb3179748e439d137a86afd",
+            "https://github.com/a4adelahmadian86-wq/non/compare/aa6fb19c5039b445c1fcb8f63335acd4f8daebab...c92b5734b5ce8dcdc45fb6ece0f9b892ffd93e43"
+          ],
+          "validated_at_utc": "2026-12-15T18:59:41.826Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S3_AUDIT_FILE_OVERLAPS",
