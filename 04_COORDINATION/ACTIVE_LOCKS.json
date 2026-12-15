@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6206,
+  "revision": 6207,
   "next_fencing_token": 267,
   "locks": [
     {
@@ -50417,7 +50417,7 @@
     },
     "7727523737": {
       "response": "Work Item specification refreshed from Issue body; preserved_steps=0; preserved_criteria=0; hard_gates=PASS; EXECUTION_PROGRESS=0%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 156,
       "actor": "a4adelahmadian86-wq",
       "command": "refresh",
