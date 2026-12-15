@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6265,
+  "revision": 6266,
   "next_fencing_token": 271,
   "locks": [
     {
@@ -50977,6 +50977,15 @@
       "command": "heartbeat",
       "next_status": null,
       "at_utc": "2026-12-15T18:01:28.079Z"
+    },
+    "7744737890": {
+      "response": "STEP ثبت شد: S3_UNIT_REGRESSION; EXECUTION_PROGRESS=66.66%; ACCEPTANCE_PROGRESS=0%; OVERALL_COMPLETION=0%; verified_steps=4/6.",
+      "response_posted": false,
+      "issue_number": 155,
+      "actor": "a4adelahmadian86-wq",
+      "command": "step",
+      "next_status": null,
+      "at_utc": "2026-12-15T18:01:49.173Z"
     }
   },
   "work_items": {
@@ -65389,7 +65398,14 @@
           "weight": 1,
           "expected_output": "Focused regression coverage proving exact one-based mapping and safe null behavior for pages absent from the sample.",
           "evidence_requirement": "Exact test names and passing PHPUnit output for tests/Unit/ReaderSamplePageMapperTest.php.",
-          "estimate_minutes": 5
+          "estimate_minutes": 5,
+          "validation_status": "PASS",
+          "evidence_refs": [
+            "https://github.com/a4adelahmadian86-wq/non/actions/runs/49004553927"
+          ],
+          "validated_at_utc": "2026-12-15T18:01:49.173Z",
+          "validated_by": "a4adelahmadian86-wq",
+          "validation_note": ""
         },
         {
           "step_id": "S4_CONTRACT_REVIEW",
