@@ -1,25 +1,8 @@
 {
   "schema_version": "1.0",
-  "revision": 6336,
+  "revision": 6337,
   "next_fencing_token": 275,
-  "locks": [
-    {
-      "resource_key": "analysis:reader-pr-integration-portfolio",
-      "issue_number": 157,
-      "task_id": "GH-157",
-      "actor": "a4adelahmadian86-wq",
-      "agent_alias": "09872d52fb68423b8e6267850c7785e1",
-      "chat_id": "09872d52fb68423b8e6267850c7785e1",
-      "run_id": "RUN-READER-PR-INTEGRATION-READINESS-20261215-01",
-      "target_repository": "a4adelahmadian86-wq/non",
-      "branch": null,
-      "acquired_at_utc": "2026-12-15T18:52:55.446Z",
-      "heartbeat_at_utc": "2026-12-15T18:57:28.180Z",
-      "lease_expires_at_utc": "2026-12-15T19:27:28.180Z",
-      "fencing_token": 274,
-      "status": "ACTIVE"
-    }
-  ],
+  "locks": [],
   "history": [
     {
       "event": "LOCK_CAS_SELF_TEST",
@@ -24910,6 +24893,19 @@
       "target_repository": "a4adelahmadian86-wq/non",
       "lease_expires_at_utc": "2026-12-15T19:27:28.180Z",
       "at_utc": "2026-12-15T18:57:28.180Z"
+    },
+    {
+      "event": "LEASE_EXPIRED",
+      "issue_number": 157,
+      "resource_key": "analysis:reader-pr-integration-portfolio",
+      "task_id": "GH-157",
+      "run_id": "RUN-READER-PR-INTEGRATION-READINESS-20261215-01",
+      "fencing_token": 274,
+      "actor": "a4adelahmadian86-wq",
+      "chat_id": "09872d52fb68423b8e6267850c7785e1",
+      "branch": null,
+      "target_repository": "a4adelahmadian86-wq/non",
+      "at_utc": "2026-12-16T06:11:19.257Z"
     }
   ],
   "policy": "Atomic compare-and-swap updates on this branch ref.",
