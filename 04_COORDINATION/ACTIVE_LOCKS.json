@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6339,
+  "revision": 6340,
   "next_fencing_token": 275,
   "locks": [],
   "history": [
@@ -51485,7 +51485,7 @@
     },
     "7768954418": {
       "response": "وضعیت: بدون lease فعال.",
-      "response_posted": false,
+      "response_posted": true,
       "issue_number": 156,
       "actor": "a4adelahmadian86-wq",
       "command": "status",
