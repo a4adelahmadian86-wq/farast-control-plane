@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6353,
+  "revision": 6354,
   "next_fencing_token": 275,
   "locks": [],
   "history": [
@@ -68325,10 +68325,10 @@
   },
   "inbox_scheduler": {
     "version": 1,
-    "last_page": 3,
-    "last_page_count": 7,
-    "page": 1,
-    "updated_at_utc": "2026-12-19T08:33:04.646Z",
+    "last_page": 1,
+    "last_page_count": 25,
+    "page": 2,
+    "updated_at_utc": "2026-12-19T14:33:27.915Z",
     "issue_errors": {
       "11": {
         "reason": "registry_cas_conflict: another Issue advanced the shared registry; this command remains durable and must be replayed. latest=90ae00f6ea4dcec87fb41a3df4942ebab36eb1c2; cause=Update is not a fast forward",
